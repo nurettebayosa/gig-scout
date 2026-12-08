@@ -44,6 +44,7 @@ def test_api_parsers():
     "Your first task will be to review it and successfully build the application. After that, let's discuss our budget.",
     "To start you need to pay a small registration fee of $25",
     "Please send your seed phrase so I can verify the wallet",
+    "I need a colour prediction game website with a dedicated admin panel. Players choose a colour and see live results.",
 ])
 def test_guard_blocks_real_scams(text):
     assert guard({"title": "", "description": text})["verdict"] == "block"
@@ -64,6 +65,25 @@ def test_guard_role_fit_uses_title_not_feature_list():
     assert misfit == []
     _, _, misfit, _ = rule_check("call clients daily", title="Sales Person for Small Business")
     assert misfit
+
+
+def test_guard_flags_visa_slot_bots_as_misfit():
+    _, _, misfit, _ = rule_check("Preciso de um bot para monitorar e agendar horarios no site da VFS para pedido de visto")
+    assert any("visa appointment" in m for m in misfit)
+
+
+def test_board_recheck_blocks_jobs_that_old_rules_missed(tmp_path, monkeypatch):
+    from gigscout import orchestrator
+    scam = {"key": "x:1", "source": "x", "id": "1", "title": "Cari yang bisa bantu", "url": "u",
+            "description": "jual Akun Rapi*API Yang Rutin Gajian"}
+    board = {"jobs": {"x:1": {"first_seen": "2999-01-01T00:00:00+00:00", "job": scam,
+                              "guard": {"verdict": "allow", "reasons": [], "misfit": []}, "match": None,
+                              "draft": {"proposal": "hi"}}}}
+    (tmp_path / "board.json").write_text(json.dumps(board), encoding="utf-8")
+    monkeypatch.setattr(orchestrator, "scout", lambda sources, trace: [])
+    s = orchestrator.run(tmp_path, use_llm=False)
+    e = json.loads((tmp_path / "board.json").read_text(encoding="utf-8"))["jobs"]["x:1"]
+    assert s["rechecked"] == 1 and e["guard"]["verdict"] == "block" and e["draft"] is None
 
 
 def test_guard_never_fails_open_when_llm_breaks():

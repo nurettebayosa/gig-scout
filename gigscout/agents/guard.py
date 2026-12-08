@@ -55,6 +55,9 @@ SCAM_RULES = [
     (r"\b(bot|traffic) filtering\b.{0,80}\b(user[- ]agent|ip|geo)\b.{0,120}\b(pixel|capi|ads?|reviewers?)\b|\bcloak(ing|er)\b", 3,
      "ad cloaking: shows reviewers a safe page and visitors something else"),
     (r"\bkyc\b.{0,40}\b(verify|verifikasi)\b.{0,40}\b(for me|untuk saya|akun saya)\b", 3, "asks you to pass KYC for someone else"),
+    # Building the platform is the job, but the platform itself is illegal in most of the markets these posts target.
+    (r"\bcolou?r prediction\b|\b(judi|slot gacor|togel|situs slot)\b|\b(betting|casino|gambling)\b.{0,40}\b(website|platform|app|script)\b", 3,
+     "illegal gambling platform (colour prediction, slots, betting)"),
 ]
 
 # Not scams, but jobs this profile should skip (platform locks, wrong field).
@@ -68,6 +71,9 @@ FIT_RULES = [
 # Judged on the full text.
 TERMS_RULES = [
     (r"\b(re)?captcha\b.{0,200}\b(manual|by hand|click)\b|\bi'?m not a robot\b", "paid CAPTCHA solving for someone's scraper (against site terms)"),
+    (r"\b(vfs|bls|tlscontact|visa)\b.{0,80}\b(agendar|appointment|slot|booking|book)\b.{0,80}\b(bot|automat\w*)\b|"
+     r"\b(bot|automat\w*)\b.{0,80}\b(agendar|appointment|slot|booking)\b.{0,80}\b(vfs|bls|tlscontact|visa)\b",
+     "visa appointment slot bot (against the booking site's terms, accounts get banned)"),
 ]
 
 

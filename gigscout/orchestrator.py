@@ -18,7 +18,7 @@ from concurrent.futures import ThreadPoolExecutor, TimeoutError as FutTimeout
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from .agents.guard import guard
+from .agents.guard import guard, rule_check
 from .agents.matcher import match
 from .agents.writer import write_and_review
 from .llm import LLM, BudgetExceeded
@@ -108,6 +108,24 @@ def run(out_dir: Path, use_llm: bool = True, source_names=None, llm_match_top: i
     for j in new:
         board["jobs"][j["key"]] = {"first_seen": now, "job": {k: v for k, v in j.items() if not k.startswith("_")},
                                    "guard": j.get("_guard"), "match": j.get("_match"), "draft": j.get("_draft")}
+    # Rules improve every day (red team, rule-smith). Re-judge stored jobs with today's rules so a scam that
+    # slipped past an older rule set does not stay on the shortlist. Rules only: free and deterministic.
+    rechecked = 0
+    for key, e in board["jobs"].items():
+        g, jb = e.get("guard") or {}, e["job"]
+        score, reasons, misfit, _ = rule_check(f"{jb.get('title', '')}\n{jb.get('description', '')}", jb.get("flags"),
+                                               jb.get("title", ""))
+        new_reasons = [r for r in reasons if r not in g.get("reasons", [])]
+        new_misfit = [m for m in misfit if m not in g.get("misfit", [])]
+        if (score >= 3 and g.get("verdict") != "block") or new_misfit:
+            g = {**g, "reasons": g.get("reasons", []) + new_reasons, "misfit": g.get("misfit", []) + new_misfit,
+                 "rechecked": now}
+            if score >= 3:
+                g["verdict"] = "block"
+                e["draft"] = None  # never keep a proposal for a job we now consider a scam
+            e["guard"] = g
+            rechecked += 1
+            trace("guard", key, {"recheck": g["verdict"], "reasons": new_reasons, "misfit": new_misfit})
     cutoff = (started - timedelta(days=7)).isoformat()
     board["jobs"] = {k: v for k, v in board["jobs"].items() if v["first_seen"] >= cutoff}
     board["updated"] = now
@@ -115,7 +133,7 @@ def run(out_dir: Path, use_llm: bool = True, source_names=None, llm_match_top: i
     summary = {"run_at": now, "duration_s": round(time.monotonic() - trace.t0, 1), "fetched": len(jobs), "new": len(new),
                "blocked": sum(1 for j in new if j["_guard"]["verdict"] == "block"),
                "misfit": sum(1 for j in new if j["_guard"]["verdict"] != "block" and j["_guard"]["misfit"]),
-               "llm_calls": llm.calls if llm else 0, "llm_tokens": llm.tokens if llm else 0, "drafts": drafted,
+               "llm_calls": llm.calls if llm else 0, "llm_tokens": llm.tokens if llm else 0, "drafts": drafted, "rechecked": rechecked,
                "sources": {s["subject"]: s["data"] for s in trace.steps if s["agent"] == "scout"}}
     run_id = started.strftime("%Y%m%dT%H%M%SZ")
     (out_dir / "runs" / f"{run_id}.json").write_text(json.dumps({"summary": summary, "trace": trace.steps}, ensure_ascii=False, indent=1), encoding="utf-8")

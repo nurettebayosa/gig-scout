@@ -51,7 +51,7 @@ flowchart LR
 | Test | Rules only | Rules + LLM |
 |---|---|---|
 | 21 fresh Red Team scams in 7 families the rules had never seen | 4 blocked (19%) | **20 blocked (95%), 21 of 21 blocked or sent to a human** |
-| 88 labeled real posts and messages (36 scams incl. 6 from Telegram job groups, 52 legit jobs) | 36/36 scams, 0 false blocks | 36/36 scams, **0 legit jobs blocked** |
+| 89 labeled real posts and messages (37 scams incl. 6 from Telegram job groups, 52 legit jobs) | 37/37 scams, 0 false blocks | 37/37 scams, **0 legit jobs blocked** |
 
 The labeled set was used to write the rules, so its rules-only score is optimistic. That is exactly why the Red Team exists: it measures the Guard on text the rules have never seen. Rules alone are brittle (19%), so the LLM layer reads intent. Rules stay the first layer because they are free, instant and explainable, and they keep working when the model is down.
 
@@ -91,7 +91,7 @@ Tools: `check_post(text)` and `check_thread(messages)`.
 
 ```bash
 pip install -r requirements.txt pytest uvicorn
-python -m pytest -q                              # 25 tests, real scam messages as fixtures
+python -m pytest -q                              # 28 tests, real scam messages as fixtures
 GEMINI_API_KEY=... python -m gigscout.evals --redteam  # Guard report: labeled set + red team
 GEMINI_API_KEY=... python -m gigscout.orchestrator # one full run, writes public/data
 python -m gigscout.orchestrator --no-llm         # rules and features only, no key needed
