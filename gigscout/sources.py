@@ -151,7 +151,7 @@ def parse_superteam(items: list[dict]) -> list[Job]:
             continue
         jobs.append(Job(
             source="superteam", id=str(it.get("id") or it.get("slug")), title=it.get("title", ""),
-            url="https://earn.superteam.fun/listing/" + it.get("slug", ""),
+            url="https://superteam.fun/earn/listing/" + it.get("slug", ""),
             budget_min=it.get("minRewardAsk") or it.get("rewardAmount"),
             budget_max=it.get("maxRewardAsk") or it.get("rewardAmount"),
             currency=it.get("token") or "USDC",
@@ -169,7 +169,7 @@ def parse_superteam(items: list[dict]) -> list[Job]:
 
 
 def fetch_superteam() -> list[Job]:
-    data = json.loads(get("https://earn.superteam.fun/api/listings/?take=40", accept="application/json"))
+    data = json.loads(get("https://superteam.fun/api/listings?take=60", accept="application/json"))
     items = data if isinstance(data, list) else data.get("listings") or data.get("data") or []
     return parse_superteam(items)
 
