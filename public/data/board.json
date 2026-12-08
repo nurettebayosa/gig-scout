@@ -59,7 +59,7 @@
     "budget_max": 1500000.0,
     "currency": "IDR",
     "posted_at": "2026-12-07T22:26:16+00:00",
-    "bids": 26,
+    "bids": 27,
     "tags": [
      "Translation"
     ],
@@ -209,12 +209,15 @@
     "key": "projects.co.id:006a1d"
    },
    "guard": {
-    "verdict": "allow",
+    "verdict": "block",
     "scam_score": 0,
-    "reasons": [],
+    "reasons": [
+     "rents an account that receives payouts (money mule)"
+    ],
     "misfit": [],
     "notes": [],
-    "by": "rules"
+    "by": "rules",
+    "rechecked": "2026-12-08T03:08:58.469364+00:00"
    },
    "match": {
     "score": 55,
@@ -369,7 +372,7 @@
     "budget_max": 7000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-07T11:03:56+00:00",
-    "bids": 64,
+    "bids": 67,
     "tags": [
      "Java",
      "JavaScript",
@@ -421,7 +424,7 @@
     "budget_max": 100000.0,
     "currency": "IDR",
     "posted_at": "2026-12-07T09:07:29+00:00",
-    "bids": 27,
+    "bids": 29,
     "tags": [
      "Data Entry"
     ],
@@ -1348,7 +1351,7 @@
     "budget_max": 350000.0,
     "currency": "IDR",
     "posted_at": "2026-12-04T02:43:09+00:00",
-    "bids": 11,
+    "bids": 12,
     "tags": [
      "Networking"
     ],
@@ -1500,7 +1503,7 @@
     "budget_max": 200000.0,
     "currency": "IDR",
     "posted_at": "2026-12-03T21:35:34+00:00",
-    "bids": 64,
+    "bids": 65,
     "tags": [
      "Writing",
      "Copywriter",
@@ -1908,7 +1911,7 @@
     "budget_max": 750000.0,
     "currency": "IDR",
     "posted_at": "2026-11-29T09:41:44+00:00",
-    "bids": 388,
+    "bids": 389,
     "tags": [
      "Web Programming",
      "Web Design"
@@ -2358,7 +2361,7 @@
     "budget_max": 3000.0,
     "currency": "USD",
     "posted_at": "2026-12-08T01:36:36+00:00",
-    "bids": 131,
+    "bids": 132,
     "tags": [
      "Python",
      "SQL",
@@ -2791,7 +2794,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-07T20:47:05+00:00",
-    "bids": 239,
+    "bids": 240,
     "tags": [
      "PHP",
      "JavaScript",
@@ -3849,12 +3852,15 @@
     "key": "freelancer:40855123"
    },
    "guard": {
-    "verdict": "allow",
+    "verdict": "block",
     "scam_score": 0,
-    "reasons": [],
+    "reasons": [
+     "MLM or pyramid scheme platform"
+    ],
     "misfit": [],
     "notes": [],
-    "by": "rules"
+    "by": "rules",
+    "rechecked": "2026-12-08T03:08:58.469364+00:00"
    },
    "match": {
     "score": 65,
@@ -3873,11 +3879,7 @@
     "by": "features",
     "llm_error": "gemini-2.5-flash-lite: HTTP 404"
    },
-   "draft": {
-    "status": "error",
-    "error": "gemini-2.5-flash-lite: HTTP 404",
-    "rounds": []
-   }
+   "draft": null
   },
   "freelancer:40852880": {
    "first_seen": "2026-12-08T01:44:24.492100+00:00",
@@ -5038,9 +5040,12 @@
     "verdict": "allow",
     "scam_score": 0,
     "reasons": [],
-    "misfit": [],
+    "misfit": [
+     "visa appointment slot bot (against the booking site's terms, accounts get banned)"
+    ],
     "notes": [],
-    "by": "rules"
+    "by": "rules",
+    "rechecked": "2026-12-08T03:08:58.469364+00:00"
    },
    "match": {
     "score": 60,
@@ -5235,7 +5240,7 @@
     "budget_max": 3301.0,
     "currency": "USD",
     "posted_at": "2026-12-08T00:52:56+00:00",
-    "bids": 98,
+    "bids": 99,
     "tags": [
      "SQL",
      "Software Development",
@@ -5486,7 +5491,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-07T20:42:04+00:00",
-    "bids": 243,
+    "bids": 245,
     "tags": [
      "PHP",
      "Website Design",
@@ -6222,7 +6227,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T14:02:15+00:00",
-    "bids": 78,
+    "bids": 79,
     "tags": [
      "JavaScript",
      "Website Design",
@@ -7744,7 +7749,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-07T16:32:58+00:00",
-    "bids": 351,
+    "bids": 353,
     "tags": [
      "PHP",
      "Mobile App Development",
@@ -8115,7 +8120,7 @@
     "budget_max": 75000.0,
     "currency": "INR",
     "posted_at": "2026-12-06T15:48:20+00:00",
-    "bids": 135,
+    "bids": 136,
     "tags": [
      "PHP",
      "Website Design",
@@ -8272,7 +8277,7 @@
     "budget_max": 350,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 26,
+    "bids": 27,
     "tags": [
      "bounty"
     ],
@@ -8424,7 +8429,7 @@
     "budget_max": 120000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 8472,
+    "bids": 8473,
     "tags": [
      "Machine Learning/AI",
      "Enterprise",
@@ -8518,7 +8523,7 @@
     "budget_max": 51000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 808,
+    "bids": 809,
     "tags": [
      "AR/VR",
      "Machine Learning/AI",
@@ -8565,7 +8570,7 @@
     "budget_max": 50000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 4093,
+    "bids": 4094,
     "tags": [
      "IoT",
      "Machine Learning/AI",
@@ -8661,7 +8666,7 @@
     "budget_max": 35000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 4921,
+    "bids": 4922,
     "tags": [
      "Beginner Friendly",
      "Gaming"
@@ -8707,7 +8712,7 @@
     "budget_max": 30000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 2205,
+    "bids": 2207,
     "tags": [
      "Machine Learning/AI",
      "Communication",
@@ -8754,7 +8759,7 @@
     "budget_max": 25000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 2511,
+    "bids": 2512,
     "tags": [
      "Databases",
      "Gaming",
@@ -8848,7 +8853,7 @@
     "budget_max": 10000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 4242,
+    "bids": 4243,
     "tags": [
      "Machine Learning/AI",
      "Web",
@@ -8895,7 +8900,7 @@
     "budget_max": 7800.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 1983,
+    "bids": 1985,
     "tags": [
      "Beginner Friendly",
      "Machine Learning/AI",
@@ -9407,7 +9412,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-08T02:34:40+00:00",
-    "bids": 28,
+    "bids": 30,
     "tags": [
      "PHP",
      "Website Design",
@@ -9473,7 +9478,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-08T01:53:53+00:00",
-    "bids": 42,
+    "bids": 43,
     "tags": [
      "PHP",
      "JavaScript",
@@ -9492,12 +9497,15 @@
     "key": "freelancer:40855559"
    },
    "guard": {
-    "verdict": "allow",
+    "verdict": "block",
     "scam_score": 0,
-    "reasons": [],
+    "reasons": [
+     "illegal gambling platform (colour prediction, slots, betting)"
+    ],
     "misfit": [],
     "notes": [],
-    "by": "rules"
+    "by": "rules",
+    "rechecked": "2026-12-08T03:08:58.469364+00:00"
    },
    "match": {
     "score": 85,
@@ -9522,46 +9530,285 @@
     ],
     "deliverable": "Colour prediction game website and admin panel"
    },
+   "draft": null
+  },
+  "freelancer:40853006": {
+   "first_seen": "2026-12-08T03:08:58.469364+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40853006",
+    "title": "Comprehensive Daily KPI Dashboard - 06/12/2026 07:51 EST",
+    "url": "https://www.freelancer.com/projects/accounting/Comprehensive-Daily-KPI-Dashboard-EST",
+    "description": "I need a comprehensive KPI dashboard for daily tracking, using Excel files as backup data sources. The dashboard should provide clear comparisons against Last Year, Last Quarter, Last Month, and other relevant prior periods.\n\nIt needs to support daily decision-making across sales and revenue, operations and team performance, and financial performance and cost control. I also need KPI variance tracking, variance projections, and actionable forward-looking insights that help identify the next actions to take.\n\nThe completed dashboard should present KPIs and their variances clearly, refresh reliably from the Excel backup files, and make trends, projections, and performance gaps easy to understand.",
+    "budget_min": 12500.0,
+    "budget_max": 37500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-06T12:52:04+00:00",
+    "bids": 18,
+    "tags": [
+     "Data Processing",
+     "Accounting",
+     "Excel",
+     "Business Analysis",
+     "Business Intelligence",
+     "Data Visualization",
+     "Data Analysis",
+     "Data Management"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40853006"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 60,
+    "skills_hit": [
+     "dashboard",
+     "data processing",
+     "excel"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 443.79,
+    "bids": 18,
+    "age_h": 38.3,
+    "lang": "en",
+    "final": 75,
+    "by": "features+llm",
+    "llm_fit": 90,
+    "why": "The project requires a comprehensive daily KPI dashboard with Excel backup data sources, which directly aligns with the freelancer's strong skills in dashboard creation, Excel, and data processing.",
+    "risks": [
+     "Low budget for a comprehensive multi-period analytics dashboard",
+     "High competition with 18 bids already placed"
+    ],
+    "deliverable": "A fully functional KPI dashboard that refreshes from Excel files and tracks sales, operations, and financial metrics with variance analysis."
+   },
    "draft": {
     "status": "needs_human",
-    "proposal": "Building a colour prediction game platform means you need a fast interface and reliable real-time updates so players see results instantly on both desktop and mobile devices without lag. When I built a live Telegram bot that checks token liquidity and risk flags, I worked extensively with real-time data flows and clean user interfaces. I can set this up for you using a structured approach.\n\n1. Set up the backend using Python and FastAPI to handle user actions and game state securely.\n2. Build the player interface for colour selection and live result updates.\n3. Develop the admin dashboard for managing game sessions and reviewing results.\n4. Test the interface responsiveness across desktop and mobile devices.\n\nI can finish this project in two weeks, and I will include clear documentation so you can easily maintain the platform later.\n\nDo you have a preferred tech stack in mind for the database?",
+    "proposal": "Tracking sales, operations, and financial KPIs across multiple comparison periods while keeping Excel backups reliable requires a structured data model. I can build this daily KPI dashboard for you to streamline your decision-making.\n\n1. Review your current Excel files to map out the data layout for sales, operations, and financial metrics.\n2. Set up reliable data connections so the dashboard refreshes smoothly from your backup files.\n3. Build the comparative views for Last Year, Last Quarter, and Last Month with accurate variance calculations.\n4. Implement variance projections and forward-looking metric tracking to highlight performance gaps.\n\nI can complete this setup in about 10 days.\n\nWhat format are your current Excel backup files structured in?",
     "price_suggestion": "25000 INR",
     "rounds": [
      {
       "round": 0,
-      "words": 120,
+      "words": 154,
       "fixes": [
-       "Remove generic text that mirrors the job description.",
-       "Add concrete proof from facts, such as building real-time dashboards or analytics tools.",
-       "Remove AI-sounding phrasing and overly polite filler."
+       "Remove AI-sounding phrasing and overly generic openings.",
+       "Add more concrete technical details regarding the dashboard implementation.",
+       "Ensure all claims strictly align with the provided facts."
       ]
      },
      {
       "round": 1,
-      "words": 134,
+      "words": 138,
       "fixes": [
-       "Remove reference to token analytics dashboard as it is irrelevant to a colour prediction game.",
-       "Add specific mentions of relevant backend and real-time tech based on your actual projects.",
-       "Remove AI-sounding phrasing like 'solid real-time state management' and 'responsive layout'."
+       "Remove the irrelevant crypto launchpad dashboard fact, as it does not relate to financial, sales, and operational KPIs in Excel.",
+       "Remove generic phrasing and ensure the proposal directly addresses the specific Excel KPI dashboard requirements without weak transitions."
       ]
      },
      {
       "round": 2,
-      "words": 150,
+      "words": 114,
       "fixes": [
-       "Remove the irrelevant comparison to the Telegram bot project.",
-       "Eliminate AI-sounding phrasing and generic proposal language.",
-       "Provide a more concrete plan tailored specifically to the colour prediction game mechanics and admin panel requirements."
+       "Remove unsupported claims about building Excel KPI dashboards, as the facts only mention crypto, YOLO, and Python projects.",
+       "Remove AI-sounding phrasing ('requires a structured data model', 'streamline your decision-making').",
+       "Add concrete proof from the facts list, such as Python or dashboard development experience, instead of presenting generic dashboard-building text."
       ]
      }
     ],
     "open_fixes": [
-     "Remove the irrelevant comparison to the Telegram bot project.",
-     "Eliminate AI-sounding phrasing and generic proposal language.",
-     "Provide a more concrete plan tailored specifically to the colour prediction game mechanics and admin panel requirements."
+     "Remove unsupported claims about building Excel KPI dashboards, as the facts only mention crypto, YOLO, and Python projects.",
+     "Remove AI-sounding phrasing ('requires a structured data model', 'streamline your decision-making').",
+     "Add concrete proof from the facts list, such as Python or dashboard development experience, instead of presenting generic dashboard-building text."
     ]
    }
+  },
+  "freelancer:40851428": {
+   "first_seen": "2026-12-08T03:08:58.469364+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40851428",
+    "title": "Options Trading Software Development",
+    "url": "https://www.freelancer.com/projects/algorithmic-trading/Options-Trading-Software-Development",
+    "description": "I need a software tool to help with options trading based on my strategy. \n\nKey Requirements:\n- Find option trades that align with my strategy.\n- Integrate with my existing Interactive Brokers account for option prices and market data.\n\nIdeal Skills and Experience:\n- Experience with trading software development\n- Proficiency in API integration, particularly with Interactive Brokers\n- Strong understanding of options trading and market data processing\n- Ability to create user-friendly interfaces\n\nPlease provide examples of similar work done. Looking forward to your bids!",
+    "budget_min": 12500.0,
+    "budget_max": 37500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-06T14:35:05+00:00",
+    "bids": 61,
+    "tags": [
+     "PHP",
+     "C# Programming",
+     "Software Architecture",
+     "C++ Programming",
+     "Software Development",
+     "Financial Software Development",
+     "API Integration",
+     "Algorithmic Trading"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40851428"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate job post for custom trading software development",
+     "LLM: Requests integration with Interactive Brokers API, a standard financial API",
+     "LLM: Asks for relevant portfolio examples rather than upfront downloads or payments"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   },
+   "match": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "data processing"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 61,
+    "age_h": 36.6,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget is extremely low for custom financial trading software integrating with Interactive Brokers, and the freelancer lacks specific IBKR API experience.",
+    "risks": [
+     "Very low budget for complex financial API integration",
+     "No prior Interactive Brokers API experience listed in profile",
+     "High competition with 61 bids already"
+    ],
+    "deliverable": "Options trading tool prototype with IBKR integration and basic UI"
+   },
+   "draft": null
+  },
+  "freelancer:40853034": {
+   "first_seen": "2026-12-08T03:08:58.469364+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40853034",
+    "title": "WhatsApp Lead Generation Campaign",
+    "url": "https://www.freelancer.com/projects/lead-generation/WhatsApp-Lead-Generation-Campaign-40853034",
+    "description": "We are looking for an experienced WhatsApp Marketing Specialist to help us generate leads, run campaigns and improve customer engagement for our online learning platform, Xplooreze.\n\nScope of Work\n\nPlan and execute WhatsApp marketing campaigns.\n\nSet up and manage WhatsApp Business API (if required).\n\nCreate engaging WhatsApp promotional messages and campaign templates.\n\nRun bulk WhatsApp campaigns to opted-in audiences.\n\nManage contact lists, segmentation and campaign scheduling.\n\nDevelop automated follow-up sequences for leads.\n\nTrack campaign performance, delivery, responses and conversions.\n\nSuggest strategies to improve lead generation and customer acquisition.",
+    "budget_min": 600.0,
+    "budget_max": 1500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-06T13:19:10+00:00",
+    "bids": 15,
+    "tags": [
+     "Internet Marketing",
+     "Sales",
+     "Marketing",
+     "Advertising",
+     "Email Marketing",
+     "Social Media Marketing",
+     "Digital Marketing",
+     "Marketing Strategy"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40853034"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard digital marketing and lead generation job description",
+     "LLM: No suspicious links, software downloads, or upfront fees requested",
+     "LLM: No requests to move off-platform inappropriately or handle illicit tasks"
+    ],
+    "misfit": [
+     "sales or marketing role"
+    ],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": null,
+   "draft": null
+  },
+  "freelancer:40852935": {
+   "first_seen": "2026-12-08T03:08:58.469364+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40852935",
+    "title": "API ideal para app móvil",
+    "url": "https://www.freelancer.com/projects/api/API-ideal-para-app-vil",
+    "description": "Necesito encontrar API para mi app móvil \nVuelos y hoteles \nCasa y renta \nComida y ropa\nTickets concierto o deporte etc",
+    "budget_min": 30.0,
+    "budget_max": 250.0,
+    "currency": "USD",
+    "posted_at": "2026-12-06T11:54:34+00:00",
+    "bids": 102,
+    "tags": [
+     "Mobile App Development",
+     "Mobile App Testing",
+     "App Design",
+     "API",
+     "Mobile Development",
+     "App Development",
+     "API Development",
+     "API Integration"
+    ],
+    "client": {
+     "language": "es",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40852935"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 30,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 102,
+    "age_h": 39.2,
+    "lang": "en",
+    "final": 15,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job description is extremely vague, requesting an entire multi-domain aggregator API for flights, hotels, real estate, food, retail, and ticketing within an unrealistic budget of up to $250.",
+    "risks": [
+     "Vague scope",
+     "Unrealistic budget",
+     "Involves integrating multiple third-party APIs that do not exist in a single source"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
   }
  },
- "updated": "2026-12-08T02:59:54.787241+00:00"
+ "updated": "2026-12-08T03:08:58.469364+00:00"
 }

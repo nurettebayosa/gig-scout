@@ -1,0 +1,332 @@
+{
+ "summary": {
+  "run_at": "2026-12-08T03:08:58.469364+00:00",
+  "duration_s": 40.9,
+  "fetched": 175,
+  "new": 4,
+  "blocked": 0,
+  "misfit": 1,
+  "llm_calls": 11,
+  "llm_tokens": 7213,
+  "drafts": 1,
+  "rechecked": 4,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 102
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 5
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 5.12,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 5118,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5954,
+   "data": {
+    "ok": true,
+    "jobs": 102
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5953,
+   "data": {
+    "ok": true,
+    "jobs": 5
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5953,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 175,
+    "new": 4
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "guard",
+   "subject": "freelancer:40853006",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.82,
+   "agent": "guard",
+   "subject": "freelancer:40851428",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate job post for custom trading software development",
+     "LLM: Requests integration with Interactive Brokers API, a standard financial API",
+     "LLM: Asks for relevant portfolio examples rather than upfront downloads or payments"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 7.72,
+   "agent": "guard",
+   "subject": "freelancer:40853034",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard digital marketing and lead generation job description",
+     "LLM: No suspicious links, software downloads, or upfront fees requested",
+     "LLM: No requests to move off-platform inappropriately or handle illicit tasks"
+    ],
+    "misfit": [
+     "sales or marketing role"
+    ],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 7.72,
+   "agent": "guard",
+   "subject": "freelancer:40852935",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 14.05,
+   "agent": "matcher",
+   "subject": "freelancer:40853006",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [
+     "dashboard",
+     "data processing",
+     "excel"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 443.79,
+    "bids": 18,
+    "age_h": 38.3,
+    "lang": "en",
+    "final": 75,
+    "by": "features+llm",
+    "llm_fit": 90,
+    "why": "The project requires a comprehensive daily KPI dashboard with Excel backup data sources, which directly aligns with the freelancer's strong skills in dashboard creation, Excel, and data processing.",
+    "risks": [
+     "Low budget for a comprehensive multi-period analytics dashboard",
+     "High competition with 18 bids already placed"
+    ],
+    "deliverable": "A fully functional KPI dashboard that refreshes from Excel files and tracks sales, operations, and financial metrics with variance analysis."
+   }
+  },
+  {
+   "t": 15.15,
+   "agent": "matcher",
+   "subject": "freelancer:40851428",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "data processing"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 61,
+    "age_h": 36.6,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget is extremely low for custom financial trading software integrating with Interactive Brokers, and the freelancer lacks specific IBKR API experience.",
+    "risks": [
+     "Very low budget for complex financial API integration",
+     "No prior Interactive Brokers API experience listed in profile",
+     "High competition with 61 bids already"
+    ],
+    "deliverable": "Options trading tool prototype with IBKR integration and basic UI"
+   }
+  },
+  {
+   "t": 16.11,
+   "agent": "matcher",
+   "subject": "freelancer:40852935",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 102,
+    "age_h": 39.2,
+    "lang": "en",
+    "final": 15,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job description is extremely vague, requesting an entire multi-domain aggregator API for flights, hotels, real estate, food, retail, and ticketing within an unrealistic budget of up to $250.",
+    "risks": [
+     "Vague scope",
+     "Unrealistic budget",
+     "Involves integrating multiple third-party APIs that do not exist in a single source"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 40.87,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40853006",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "25000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 154,
+      "fixes": [
+       "Remove AI-sounding phrasing and overly generic openings.",
+       "Add more concrete technical details regarding the dashboard implementation.",
+       "Ensure all claims strictly align with the provided facts."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 138,
+      "fixes": [
+       "Remove the irrelevant crypto launchpad dashboard fact, as it does not relate to financial, sales, and operational KPIs in Excel.",
+       "Remove generic phrasing and ensure the proposal directly addresses the specific Excel KPI dashboard requirements without weak transitions."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 114,
+      "fixes": [
+       "Remove unsupported claims about building Excel KPI dashboards, as the facts only mention crypto, YOLO, and Python projects.",
+       "Remove AI-sounding phrasing ('requires a structured data model', 'streamline your decision-making').",
+       "Add concrete proof from the facts list, such as Python or dashboard development experience, instead of presenting generic dashboard-building text."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove unsupported claims about building Excel KPI dashboards, as the facts only mention crypto, YOLO, and Python projects.",
+     "Remove AI-sounding phrasing ('requires a structured data model', 'streamline your decision-making').",
+     "Add concrete proof from the facts list, such as Python or dashboard development experience, instead of presenting generic dashboard-building text."
+    ]
+   }
+  },
+  {
+   "t": 40.87,
+   "agent": "guard",
+   "subject": "projects.co.id:006a1d",
+   "ms": null,
+   "data": {
+    "recheck": "block",
+    "reasons": [
+     "rents an account that receives payouts (money mule)"
+    ],
+    "misfit": []
+   }
+  },
+  {
+   "t": 40.9,
+   "agent": "guard",
+   "subject": "freelancer:40855123",
+   "ms": null,
+   "data": {
+    "recheck": "block",
+    "reasons": [
+     "MLM or pyramid scheme platform"
+    ],
+    "misfit": []
+   }
+  },
+  {
+   "t": 40.91,
+   "agent": "guard",
+   "subject": "freelancer:40852954",
+   "ms": null,
+   "data": {
+    "recheck": "allow",
+    "reasons": [],
+    "misfit": [
+     "visa appointment slot bot (against the booking site's terms, accounts get banned)"
+    ]
+   }
+  },
+  {
+   "t": 40.95,
+   "agent": "guard",
+   "subject": "freelancer:40855559",
+   "ms": null,
+   "data": {
+    "recheck": "block",
+    "reasons": [
+     "illegal gambling platform (colour prediction, slots, betting)"
+    ],
+    "misfit": []
+   }
+  }
+ ]
+}
