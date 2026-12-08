@@ -12,7 +12,7 @@
     "budget_max": 850000.0,
     "currency": "IDR",
     "posted_at": "2026-12-07T22:26:35+00:00",
-    "bids": 14,
+    "bids": 20,
     "tags": [
      "Copywriter",
      "Content Writer"
@@ -59,7 +59,7 @@
     "budget_max": 1500000.0,
     "currency": "IDR",
     "posted_at": "2026-12-07T22:26:16+00:00",
-    "bids": 15,
+    "bids": 26,
     "tags": [
      "Translation"
     ],
@@ -241,7 +241,7 @@
     "budget_max": 20000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-04T05:59:01+00:00",
-    "bids": 2,
+    "bids": 3,
     "tags": [
      "Business Service",
      "Website"
@@ -369,7 +369,7 @@
     "budget_max": 7000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-07T11:03:56+00:00",
-    "bids": 57,
+    "bids": 64,
     "tags": [
      "Java",
      "JavaScript",
@@ -421,7 +421,7 @@
     "budget_max": 100000.0,
     "currency": "IDR",
     "posted_at": "2026-12-07T09:07:29+00:00",
-    "bids": 23,
+    "bids": 27,
     "tags": [
      "Data Entry"
     ],
@@ -509,7 +509,7 @@
     "budget_max": 7000000.0,
     "currency": "IDR",
     "posted_at": "2026-11-16T06:10:56+00:00",
-    "bids": 64,
+    "bids": 65,
     "tags": [
      "Graphic Design"
     ],
@@ -602,7 +602,7 @@
     "budget_max": 7000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-04T05:58:04+00:00",
-    "bids": 34,
+    "bids": 35,
     "tags": [
      "Generative AI",
      "AI Agent Development",
@@ -798,7 +798,7 @@
     "budget_max": 2500000.0,
     "currency": "IDR",
     "posted_at": "2026-12-06T21:47:17+00:00",
-    "bids": 10,
+    "bids": 11,
     "tags": [
      "Video Production"
     ],
@@ -836,7 +836,7 @@
     "budget_max": 6000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-06T21:46:44+00:00",
-    "bids": 9,
+    "bids": 10,
     "tags": [
      "Search Engine Optimization (SEO)",
      "Video Production",
@@ -1024,7 +1024,7 @@
     "budget_max": 5000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-06T06:04:14+00:00",
-    "bids": 39,
+    "bids": 41,
     "tags": [
      "Penetration Testing"
     ],
@@ -1446,7 +1446,7 @@
     "budget_max": 5000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-04T02:41:13+00:00",
-    "bids": 30,
+    "bids": 31,
     "tags": [
      "PostgreSQL",
      "Web Programming",
@@ -1908,7 +1908,7 @@
     "budget_max": 750000.0,
     "currency": "IDR",
     "posted_at": "2026-11-29T09:41:44+00:00",
-    "bids": 386,
+    "bids": 388,
     "tags": [
      "Web Programming",
      "Web Design"
@@ -2358,7 +2358,7 @@
     "budget_max": 3000.0,
     "currency": "USD",
     "posted_at": "2026-12-08T01:36:36+00:00",
-    "bids": 97,
+    "bids": 131,
     "tags": [
      "Python",
      "SQL",
@@ -2421,7 +2421,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-07T23:49:52+00:00",
-    "bids": 214,
+    "bids": 225,
     "tags": [
      "PHP",
      "Website Design",
@@ -2487,7 +2487,7 @@
     "budget_max": 100000.0,
     "currency": "USD",
     "posted_at": "2026-12-07T23:36:59+00:00",
-    "bids": 149,
+    "bids": 154,
     "tags": [
      "PHP",
      "Website Design",
@@ -2548,7 +2548,7 @@
     "budget_max": 3000.0,
     "currency": "USD",
     "posted_at": "2026-12-07T23:34:16+00:00",
-    "bids": 33,
+    "bids": 35,
     "tags": [
      "SQL",
      "Statistics",
@@ -2610,7 +2610,7 @@
     "budget_max": 20000.0,
     "currency": "USD",
     "posted_at": "2026-12-07T23:27:03+00:00",
-    "bids": 152,
+    "bids": 160,
     "tags": [
      "PHP",
      "Website Design",
@@ -2671,7 +2671,7 @@
     "budget_max": null,
     "currency": "USD",
     "posted_at": "2026-12-07T23:16:14+00:00",
-    "bids": 146,
+    "bids": 149,
     "tags": [
      "PHP",
      "Website Design",
@@ -2733,7 +2733,7 @@
     "budget_max": 5000.0,
     "currency": "USD",
     "posted_at": "2026-12-07T23:11:55+00:00",
-    "bids": 173,
+    "bids": 178,
     "tags": [
      "PHP",
      "Python",
@@ -2791,7 +2791,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-07T20:47:05+00:00",
-    "bids": 235,
+    "bids": 239,
     "tags": [
      "PHP",
      "JavaScript",
@@ -2852,7 +2852,7 @@
     "budget_max": 1500.0,
     "currency": "USD",
     "posted_at": "2026-12-07T20:18:41+00:00",
-    "bids": 347,
+    "bids": 351,
     "tags": [
      "PHP",
      "JavaScript",
@@ -2913,7 +2913,7 @@
     "budget_max": 250.0,
     "currency": "EUR",
     "posted_at": "2026-12-07T19:03:02+00:00",
-    "bids": 96,
+    "bids": 98,
     "tags": [
      "C Programming",
      "Python",
@@ -2966,7 +2966,7 @@
     "budget_max": 50.0,
     "currency": "USD",
     "posted_at": "2026-12-07T09:35:52+00:00",
-    "bids": 270,
+    "bids": 272,
     "tags": [
      "Python",
      "Software Architecture",
@@ -3020,7 +3020,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-07T07:11:58+00:00",
-    "bids": 453,
+    "bids": 457,
     "tags": [
      "PHP",
      "Python",
@@ -3076,7 +3076,7 @@
     "budget_max": 1500.0,
     "currency": "CAD",
     "posted_at": "2026-12-07T00:37:15+00:00",
-    "bids": 405,
+    "bids": 406,
     "tags": [
      "Python",
      "Node.js",
@@ -3830,7 +3830,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T19:09:43+00:00",
-    "bids": 71,
+    "bids": 72,
     "tags": [
      "PHP",
      "Website Design",
@@ -4006,7 +4006,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T15:06:14+00:00",
-    "bids": 51,
+    "bids": 53,
     "tags": [
      ".NET",
      "C# Programming",
@@ -4066,7 +4066,7 @@
     "budget_max": 1500.0,
     "currency": "USD",
     "posted_at": "2026-12-07T14:25:42+00:00",
-    "bids": 240,
+    "bids": 241,
     "tags": [
      "JavaScript",
      "Node.js",
@@ -4451,7 +4451,7 @@
     "budget_max": 250.0,
     "currency": "EUR",
     "posted_at": "2026-12-07T22:41:07+00:00",
-    "bids": 10,
+    "bids": 11,
     "tags": [
      "YouTube",
      "Market Research",
@@ -4559,7 +4559,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-06T21:31:56+00:00",
-    "bids": 90,
+    "bids": 91,
     "tags": [
      "PHP",
      "JavaScript",
@@ -5235,7 +5235,7 @@
     "budget_max": 3301.0,
     "currency": "USD",
     "posted_at": "2026-12-08T00:52:56+00:00",
-    "bids": 75,
+    "bids": 98,
     "tags": [
      "SQL",
      "Software Development",
@@ -5286,7 +5286,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-07T22:32:35+00:00",
-    "bids": 156,
+    "bids": 161,
     "tags": [
      "Project Management",
      "Mobile App Development",
@@ -5392,7 +5392,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-07T21:00:46+00:00",
-    "bids": 54,
+    "bids": 59,
     "tags": [
      "Copywriting",
      "Data Processing",
@@ -5486,7 +5486,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-07T20:42:04+00:00",
-    "bids": 237,
+    "bids": 243,
     "tags": [
      "PHP",
      "Website Design",
@@ -5539,7 +5539,7 @@
     "budget_max": 30.0,
     "currency": "USD",
     "posted_at": "2026-12-07T20:34:00+00:00",
-    "bids": 35,
+    "bids": 38,
     "tags": [
      "Internet Marketing",
      "SEO",
@@ -5592,7 +5592,7 @@
     "budget_max": 750.0,
     "currency": "EUR",
     "posted_at": "2026-12-07T20:05:36+00:00",
-    "bids": 117,
+    "bids": 118,
     "tags": [
      "Website Design",
      "Graphic Design",
@@ -5643,7 +5643,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-07T19:44:03+00:00",
-    "bids": 233,
+    "bids": 236,
     "tags": [
      "PHP",
      "Website Design",
@@ -5697,7 +5697,7 @@
     "budget_max": 25.0,
     "currency": "USD",
     "posted_at": "2026-12-07T19:41:12+00:00",
-    "bids": 70,
+    "bids": 71,
     "tags": [
      "Data Processing",
      "Data Entry",
@@ -5751,7 +5751,7 @@
     "budget_max": 30.0,
     "currency": "USD",
     "posted_at": "2026-12-07T18:44:35+00:00",
-    "bids": 113,
+    "bids": 117,
     "tags": [
      "Website Design",
      "Graphic Design",
@@ -5855,7 +5855,7 @@
     "budget_max": 3000.0,
     "currency": "USD",
     "posted_at": "2026-12-07T18:02:52+00:00",
-    "bids": 175,
+    "bids": 177,
     "tags": [
      "SEO",
      "Link Building",
@@ -5959,7 +5959,7 @@
     "budget_max": 30.0,
     "currency": "CAD",
     "posted_at": "2026-12-07T17:15:19+00:00",
-    "bids": 95,
+    "bids": 99,
     "tags": [
      "Copywriting",
      "Data Processing",
@@ -6064,7 +6064,7 @@
     "budget_max": 15.0,
     "currency": "GBP",
     "posted_at": "2026-12-07T15:34:13+00:00",
-    "bids": 108,
+    "bids": 109,
     "tags": [
      "Graphic Design",
      "3D Rendering",
@@ -6167,7 +6167,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T14:28:28+00:00",
-    "bids": 118,
+    "bids": 119,
     "tags": [
      "PHP",
      "Website Design",
@@ -6222,7 +6222,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T14:02:15+00:00",
-    "bids": 75,
+    "bids": 78,
     "tags": [
      "JavaScript",
      "Website Design",
@@ -6383,7 +6383,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T12:12:12+00:00",
-    "bids": 230,
+    "bids": 231,
     "tags": [
      "PHP",
      "Website Design",
@@ -6437,7 +6437,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T10:15:12+00:00",
-    "bids": 122,
+    "bids": 123,
     "tags": [
      "Graphic Design",
      "Logo Design",
@@ -6651,7 +6651,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T08:29:53+00:00",
-    "bids": 138,
+    "bids": 140,
     "tags": [
      "JavaScript",
      "CSS",
@@ -6763,7 +6763,7 @@
     "budget_max": 15.0,
     "currency": "USD",
     "posted_at": "2026-12-07T22:22:18+00:00",
-    "bids": 68,
+    "bids": 70,
     "tags": [
      "Data Processing",
      "Data Entry",
@@ -6973,7 +6973,7 @@
     "budget_max": 1250.0,
     "currency": "INR",
     "posted_at": "2026-12-07T18:29:20+00:00",
-    "bids": 73,
+    "bids": 75,
     "tags": [
      "JavaScript",
      "Website Design",
@@ -7029,7 +7029,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T16:26:11+00:00",
-    "bids": 135,
+    "bids": 136,
     "tags": [
      "Website Design",
      "SEO",
@@ -7082,7 +7082,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T13:53:10+00:00",
-    "bids": 32,
+    "bids": 36,
     "tags": [
      "Visual Basic",
      "Excel",
@@ -7290,7 +7290,7 @@
     "budget_max": 250000.0,
     "currency": "INR",
     "posted_at": "2026-12-07T07:54:25+00:00",
-    "bids": 148,
+    "bids": 149,
     "tags": [
      "Mobile App Development",
      "Android",
@@ -7514,7 +7514,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T03:27:18+00:00",
-    "bids": 55,
+    "bids": 56,
     "tags": [
      "PHP",
      "JavaScript",
@@ -7691,7 +7691,7 @@
     "budget_max": 1500.0,
     "currency": "EUR",
     "posted_at": "2026-12-07T18:58:51+00:00",
-    "bids": 84,
+    "bids": 85,
     "tags": [
      "Natural Language Processing",
      "AI Text-to-text",
@@ -7744,7 +7744,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-07T16:32:58+00:00",
-    "bids": 348,
+    "bids": 351,
     "tags": [
      "PHP",
      "Mobile App Development",
@@ -7798,7 +7798,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-07T15:25:48+00:00",
-    "bids": 13,
+    "bids": 14,
     "tags": [
      "Internet Marketing",
      "Market Research",
@@ -8172,7 +8172,7 @@
     "budget_max": 13000,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 509,
+    "bids": 510,
     "tags": [
      "bounty"
     ],
@@ -8272,7 +8272,7 @@
     "budget_max": 350,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 22,
+    "bids": 26,
     "tags": [
      "bounty"
     ],
@@ -8322,7 +8322,7 @@
     "budget_max": 250,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 1051,
+    "bids": 1052,
     "tags": [
      "bounty"
     ],
@@ -8424,7 +8424,7 @@
     "budget_max": 120000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 8456,
+    "bids": 8472,
     "tags": [
      "Machine Learning/AI",
      "Enterprise",
@@ -8565,7 +8565,7 @@
     "budget_max": 50000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 4088,
+    "bids": 4093,
     "tags": [
      "IoT",
      "Machine Learning/AI",
@@ -8661,7 +8661,7 @@
     "budget_max": 35000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 4908,
+    "bids": 4921,
     "tags": [
      "Beginner Friendly",
      "Gaming"
@@ -8707,7 +8707,7 @@
     "budget_max": 30000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 2191,
+    "bids": 2205,
     "tags": [
      "Machine Learning/AI",
      "Communication",
@@ -8754,7 +8754,7 @@
     "budget_max": 25000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 2504,
+    "bids": 2511,
     "tags": [
      "Databases",
      "Gaming",
@@ -8801,7 +8801,7 @@
     "budget_max": 15000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 607,
+    "bids": 608,
     "tags": [
      "Machine Learning/AI",
      "Open Ended",
@@ -8848,7 +8848,7 @@
     "budget_max": 10000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 4237,
+    "bids": 4242,
     "tags": [
      "Machine Learning/AI",
      "Web",
@@ -8895,7 +8895,7 @@
     "budget_max": 7800.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 1980,
+    "bids": 1983,
     "tags": [
      "Beginner Friendly",
      "Machine Learning/AI",
@@ -9082,7 +9082,7 @@
     "budget_max": 1000.0,
     "currency": "€",
     "posted_at": "",
-    "bids": 763,
+    "bids": 764,
     "tags": [
      "Low/No Code",
      "Machine Learning/AI",
@@ -9129,7 +9129,7 @@
     "budget_max": 1050.0,
     "currency": "$CAD",
     "posted_at": "",
-    "bids": 1219,
+    "bids": 1220,
     "tags": [
      "Beginner Friendly",
      "IoT",
@@ -9178,7 +9178,7 @@
     "budget_max": 500.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 466,
+    "bids": 468,
     "tags": [
      "Open Ended",
      "Beginner Friendly",
@@ -9259,7 +9259,309 @@
     "by": "features"
    },
    "draft": null
+  },
+  "projects.co.id:86681d": {
+   "first_seen": "2026-12-08T02:59:54.787241+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "86681d",
+    "title": "Mentor Belajar Mapserver",
+    "url": "https://projects.co.id/public/browse_projects/view/86681d/mentor-belajar-mapserver",
+    "description": "bagaimana menyusun data spasial di database menyusun layer dan informasi spasial yang tersimpan dalam database hanya 1 jaman saja diskusinya buatkan cotoh dan jelaskan. - dari shp bagaimana inputnya dari berbagai jenis data (line,poligon,pin) - contohkan buat web sedehana aja untuk tampilin atau dengan project yang pernah ada juga ngak papa",
+    "budget_min": 100001.0,
+    "budget_max": 100001.0,
+    "currency": "IDR",
+    "posted_at": "2026-11-26T22:59:24+00:00",
+    "bids": 9,
+    "tags": [
+     "Python",
+     "Geospatial",
+     "Geographical Information System",
+     "GIS & Sensing Remote"
+    ],
+    "client": {
+     "name": "yuanp7",
+     "rating": 0.0,
+     "projects": 0,
+     "finish_days": 1
+    },
+    "flags": [],
+    "key": "projects.co.id:86681d"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 40,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 6.14,
+    "bids": 9,
+    "age_h": 268.0,
+    "lang": "id",
+    "final": 20,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires GIS and Mapserver expertise which is completely outside the freelancer's skill set, and the budget is extremely low.",
+    "risks": [
+     "GIS/Mapserver domain expertise missing",
+     "Extremely low budget"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "freelancer:40855590": {
+   "first_seen": "2026-12-08T02:59:54.787241+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40855590",
+    "title": "Restaurant Ordering Platform Development",
+    "url": "https://www.freelancer.com/projects/react-js/Restaurant-Ordering-Platform-Development",
+    "description": "Hi there!\n\nI'm looking for a skilled and creative full-stack developer or development team to help me build a modern restaurant management and online food ordering platform.\n\nMy goal is to create an attractive, intuitive, and reliable solution that allows customers to order food online while helping restaurant owners manage their daily operations more efficiently.\n\n**Main Project Requirements:**\n\n- Premium and responsive website design.\n- Restaurant listings and digital menu management.\n- Online food ordering and shopping cart.\n- Secure payment gateway integration.\n- Customer accounts and order history.\n- Real-time order status tracking.\n- Restaurant management dashboard.\n- AI-powered food recommendations.\n- Intelligent customer support chatbot.\n- Table reservation system.\n- Inventory and sales management.\n- Promotional offers and discount coupons.\n- Customer reviews and ratings.\n- Email, SMS, and WhatsApp notifications.\n- Business analytics and reporting.\n- Complete testing, deployment, and documentation.\n\n**Preferred Skills and Technologies:**\n\n- React.js\n- Next.js\n- React Native\n- JavaScript\n- TypeScript\n- Tailwind CSS\n- Node.js\n- Express.js\n- Python\n- FastAPI\n- PostgreSQL\n- Redis\n- Artificial Intelligence\n- OpenAI API\n- Stripe API\n- Google Maps API\n- Docker\n- AWS\n- UI/UX Design\n\n**Project Budget:**monthly 2500USD\n\n**Delivery Deadline:** 15 days for the initial functional release.\n\nI'm open to different technical approaches and would greatly appreciate your professional recommendations. Existing templates, frameworks, and third-party APIs are welcome.\n\nPlease share some examples of your previous work, relevant experience, preferred technology stack, and proposed development milestones.\n\nI'm looking for someone who is dependable, communicates well, and genuinely enjoys creating high-quality digital products. I'd also be delighted to establish a long-term working relationship for future improvements and additional projects.\n\nThank you so much for taking the time to read my project description. I look forward to hearing from you and hopefully building something wonderful together!",
+    "budget_min": 1500.0,
+    "budget_max": 3000.0,
+    "currency": "USD",
+    "posted_at": "2026-12-08T02:33:02+00:00",
+    "bids": 196,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "Graphic Design",
+     "CSS",
+     "HTML",
+     "Node.js",
+     "React.js",
+     "Artificial Intelligence"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40855590"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard full-stack web development job post for a restaurant ordering platform",
+     "LLM: No suspicious download links, file attachments, or requests to run external installers",
+     "LLM: No requests for off-platform communication, fees, or wallet interactions"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 25,
+    "skills_hit": [
+     "python",
+     "fastapi",
+     "php",
+     "react",
+     "javascript",
+     "typescript",
+     "dashboard",
+     "next.js",
+     "node"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 3000.0,
+    "bids": 196,
+    "age_h": 0.5,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 65,
+    "why": "The freelancer has the required React, Python, and dashboard skills, but the 15-day deadline for a massive scope including AI recommendations, chatbots, and multiple management systems is extremely tight.",
+    "risks": [
+     "Massive scope for a 15-day deadline",
+     "High competition with 196 bids already",
+     "Missing specific experience with complex restaurant POS integrations"
+    ],
+    "deliverable": "A modern restaurant management and online food ordering platform with dashboard and core ordering features."
+   },
+   "draft": null
+  },
+  "freelancer:40855593": {
+   "first_seen": "2026-12-08T02:59:54.787241+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40855593",
+    "title": "Dynamic Blogger Website Development",
+    "url": "https://www.freelancer.com/projects/web-development/Dynamic-Blogger-Website-Development",
+    "description": "I'm seeking a skilled web developer to create an engaging blogger website. The site will feature a mix of articles, personal stories, and news. \n\nKey Requirements:\n- Search functionality and article categories for easy navigation\n- Comment sections and social media sharing options to encourage reader interaction\n- Email newsletter sign-up to grow our subscriber base\n- Submission portal for visitors to submit stories for review\n\nIdeal Skills and Experience:\n- Proficiency in content management systems (WordPress, etc.)\n- Experience with responsive web design\n- Strong understanding of SEO\n- Familiarity with setting up submission forms and managing user-generated content\n\nPlease provide samples of previous work.",
+    "budget_min": 600.0,
+    "budget_max": 1500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-08T02:34:40+00:00",
+    "bids": 28,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "Graphic Design",
+     "SEO",
+     "HTML",
+     "Web Development",
+     "Content Management System (CMS)"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40855593"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard web development request for a blog",
+     "LLM: No suspicious download links, escrow evasion, or malware vectors",
+     "LLM: Asks for standard portfolio samples"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 65,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 28,
+    "age_h": 0.4,
+    "lang": "en",
+    "final": 40,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget of under $18 USD is extremely low and unrealistic for building a dynamic blogger website with custom submission portals and search functionality.",
+    "risks": [
+     "Extremely low budget (~$18)",
+     "High competition with 28 bids already",
+     "Requires WordPress/CMS expertise which is not a core listed strength"
+    ],
+    "deliverable": "A dynamic blogger website with categories, search, comment sections, and a submission portal."
+   },
+   "draft": null
+  },
+  "freelancer:40855559": {
+   "first_seen": "2026-12-08T02:59:54.787241+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40855559",
+    "title": "Build Colour Prediction Game Platform",
+    "url": "https://www.freelancer.com/projects/web-development/Build-Colour-Prediction-Game-Platform-40855559",
+    "description": "I need a colour prediction game website with a dedicated admin panel. Players should be able to choose a colour and view live game results through a clear, responsive interface.\n\nThe platform should include the core gameplay flow, real-time result display, and an admin dashboard for managing games and results. Please build it with a clean user experience and an interface that works smoothly across desktop and mobile devices.",
+    "budget_min": 12500.0,
+    "budget_max": 37500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-08T01:53:53+00:00",
+    "bids": 42,
+    "tags": [
+     "PHP",
+     "JavaScript",
+     "Mobile App Development",
+     "CSS",
+     "HTML",
+     "Game Development",
+     "UI / User Interface",
+     "Web Development"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40855559"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 85,
+    "skills_hit": [
+     "php",
+     "javascript",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 42,
+    "age_h": 1.1,
+    "lang": "en",
+    "final": 58,
+    "by": "features+llm",
+    "llm_fit": 30,
+    "why": "The project budget is extremely low for a custom web platform with real-time gameplay and an admin panel, and high competition (42 bids) makes winning unlikely.",
+    "risks": [
+     "Low budget for a full-stack platform",
+     "High competition with 42 existing bids",
+     "Potential legal/compliance gray areas with prediction games"
+    ],
+    "deliverable": "Colour prediction game website and admin panel"
+   },
+   "draft": {
+    "status": "needs_human",
+    "proposal": "Building a colour prediction game platform means you need a fast interface and reliable real-time updates so players see results instantly on both desktop and mobile devices without lag. When I built a live Telegram bot that checks token liquidity and risk flags, I worked extensively with real-time data flows and clean user interfaces. I can set this up for you using a structured approach.\n\n1. Set up the backend using Python and FastAPI to handle user actions and game state securely.\n2. Build the player interface for colour selection and live result updates.\n3. Develop the admin dashboard for managing game sessions and reviewing results.\n4. Test the interface responsiveness across desktop and mobile devices.\n\nI can finish this project in two weeks, and I will include clear documentation so you can easily maintain the platform later.\n\nDo you have a preferred tech stack in mind for the database?",
+    "price_suggestion": "25000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 120,
+      "fixes": [
+       "Remove generic text that mirrors the job description.",
+       "Add concrete proof from facts, such as building real-time dashboards or analytics tools.",
+       "Remove AI-sounding phrasing and overly polite filler."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 134,
+      "fixes": [
+       "Remove reference to token analytics dashboard as it is irrelevant to a colour prediction game.",
+       "Add specific mentions of relevant backend and real-time tech based on your actual projects.",
+       "Remove AI-sounding phrasing like 'solid real-time state management' and 'responsive layout'."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 150,
+      "fixes": [
+       "Remove the irrelevant comparison to the Telegram bot project.",
+       "Eliminate AI-sounding phrasing and generic proposal language.",
+       "Provide a more concrete plan tailored specifically to the colour prediction game mechanics and admin panel requirements."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove the irrelevant comparison to the Telegram bot project.",
+     "Eliminate AI-sounding phrasing and generic proposal language.",
+     "Provide a more concrete plan tailored specifically to the colour prediction game mechanics and admin panel requirements."
+    ]
+   }
   }
  },
- "updated": "2026-12-08T01:44:24.492100+00:00"
+ "updated": "2026-12-08T02:59:54.787241+00:00"
 }
