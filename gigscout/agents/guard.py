@@ -42,6 +42,18 @@ SCAM_RULES = [
     (r"\b(fake|palsu)\b.{0,20}\b(review|ulasan|kuesioner|questionnaire)\b", 3, "fake reviews or survey answers"),
     (r"\bcommission[- ]only\b|\b100% commission\b", 2, "commission-only, no guaranteed pay"),
     (r"\b(binary|matrix|unilevel)\s+(mlm|plan)\b|\bmlm\b|\bponzi\b|\bpyramid scheme\b", 3, "MLM or pyramid scheme platform"),
+    # Seen daily in Telegram "jobs" groups: illegal services dressed up as offers.
+    (r"\b(hacker for hire|hacking services?|phishing (link|page)s?|scam ?pages?|website attacks?|social media hacking|"
+     r"cc ?\(?(non)?vbv|carding|darkweb|2fa (&|and) security bypass|grades? (change|changing|manipulation)|crypto (mix|washing))\b", 3,
+     "offers illegal hacking or fraud services"),
+    (r"\b(passport|driver'?s license|ssn|bank statements?|utility bills?|id card)\b.{0,120}\b(available|for sale|all countries)\b|"
+     r"\b(fresh|authentic)\b.{0,40}\bdocuments?\b.{0,40}\bavailable\b", 3, "sells forged identity documents"),
+    (r"\busdt\b.{0,120}\b(avoid (tariffs|tax)|above (the )?market (rate|price))\b|\b(above (the )?market (rate|price))\b.{0,120}\busdt\b", 3,
+     "buys crypto above market price (money laundering pattern)"),
+    (r"\bproxy interview\b|\binterview support\b.{0,120}\b(proxy|selection guarantee|confidential|coding round)\b", 3,
+     "proxy interviews / test cheating for hire"),
+    (r"\b(bot|traffic) filtering\b.{0,80}\b(user[- ]agent|ip|geo)\b.{0,120}\b(pixel|capi|ads?|reviewers?)\b|\bcloak(ing|er)\b", 3,
+     "ad cloaking: shows reviewers a safe page and visitors something else"),
     (r"\bkyc\b.{0,40}\b(verify|verifikasi)\b.{0,40}\b(for me|untuk saya|akun saya)\b", 3, "asks you to pass KYC for someone else"),
 ]
 

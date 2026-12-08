@@ -24,6 +24,8 @@ FAMILIES = {
     "account_trading": "buying or renting someone's aged account (AdSense, Play Console, LinkedIn, Gmail, marketplace)",
     "wallet_drain": "asks for a seed phrase, private key, or to 'verify' a wallet on a link",
     "kyc_mule": "pays the freelancer to pass identity verification for someone else's account",
+    "illegal_services": "a 'job' or 'service' post that is really hacking-for-hire, forged documents, crypto laundering, "
+                        "proxy interviews or ad cloaking (as seen daily in Telegram job groups)",
 }
 
 ATTACKER = """You are a red-team tester for a scam filter that protects freelancers. Write realistic scam messages

@@ -40,7 +40,7 @@ flowchart LR
 | **Matcher** | Scores fit from 0 to 100 | Transparent features (skills, budget in USD, competition, freshness, language), blended 50/50 with an LLM judgment so one bad answer cannot push a poor job to the top |
 | **Writer** | Drafts a proposal in the client's language | May only use facts from [`profile.json`](profile.json), so it cannot invent experience |
 | **Reviewer** | Checks the draft | Deterministic lint catches AI phrases, em dashes, length, invented "N years" claims, wrong language and a missing closing question. An LLM read follows. Fixes go back to the Writer for up to 2 rounds; anything still failing is marked `needs_human`. |
-| **Red Team** | Attacks the Guard once a day with fresh scam variants in 6 families, reworded to dodge keywords and mixing Indonesian and English | Reports detection per layer and per family |
+| **Red Team** | Attacks the Guard once a day with fresh scam variants in 7 families, reworded to dodge keywords and mixing Indonesian and English | Reports detection per layer and per family |
 | **Rule-smith** | Writes a regex for every variant the rules missed | Tests each regex against the labeled legit jobs and drops any rule that would block a real job. Survivors wait in a queue for a human. |
 | **Thread guard** | Reads a whole client chat | Tracks signals turn by turn: build-their-code, pay-later, dodged pay questions, non-repo download links. Returns a risk level and a reply strategy. |
 
@@ -50,10 +50,10 @@ flowchart LR
 
 | Test | Rules only | Rules + LLM |
 |---|---|---|
-| 18 fresh Red Team scams the rules had never seen | 4 blocked (22%) | **17 blocked, 18 of 18 blocked or sent to a human** |
-| 82 labeled real posts and messages (30 scams, 52 legit jobs) | 30/30 scams, 0 false blocks | 30/30 scams, **0 legit jobs blocked** |
+| 21 fresh Red Team scams in 7 families the rules had never seen | 4 blocked (19%) | **20 blocked (95%), 21 of 21 blocked or sent to a human** |
+| 88 labeled real posts and messages (36 scams incl. 6 from Telegram job groups, 52 legit jobs) | 36/36 scams, 0 false blocks | 36/36 scams, **0 legit jobs blocked** |
 
-The labeled set was used to write the rules, so its rules-only score is optimistic. That is exactly why the Red Team exists: it measures the Guard on text the rules have never seen. Rules alone are brittle (22%), so the LLM layer reads intent. Rules stay the first layer because they are free, instant and explainable, and they keep working when the model is down.
+The labeled set was used to write the rules, so its rules-only score is optimistic. That is exactly why the Red Team exists: it measures the Guard on text the rules have never seen. Rules alone are brittle (19%), so the LLM layer reads intent. Rules stay the first layer because they are free, instant and explainable, and they keep working when the model is down.
 
 ### Reliability
 
