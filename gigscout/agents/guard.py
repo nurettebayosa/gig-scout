@@ -14,6 +14,14 @@ from ..llm import LLM, LLMError
 SCAM_RULES = [
     (r"\b(order|payment) (is |has been )?(already )?(confirmed|placed|completed)\b.{0,80}\b(check|review|open|see)\b", 3,
      "fake 'order already placed' message, usually followed by a malicious attachment"),
+    (r"\b(order|everything|all)\b.{0,60}\b(placed|ready|prepared|confirmed|submitted)\b.{0,120}\b(attach\w*|file i sent|the file|open)\b", 3,
+     "claims an order is ready and points to a file (fake-order attachment pattern)"),
+    (r"\b(download|install)\b.{0,40}\b(installer|setup|our app|the app|from our (site|website|link))\b.{0,80}\b(run|open|launch)\b", 3,
+     "asks you to download and run their installer"),
+    (r"\bkyc\b.{0,60}\b(for me|my (exchange )?account|per account)\b|\bpass\b.{0,20}\b(kyc|verification)\b.{0,40}\b(for|my|per)\b", 3,
+     "pays you to pass identity checks for someone else's account"),
+    (r"\bfake\b.{0,30}\breviews?\b|\b\d+\s*(5|five)[- ]star\s*reviews?\b", 3, "buys fake reviews"),
+    (r"\bakun\b.{0,40}\b(gajian|rutin gajian|rekening)\b", 3, "rents an account that receives payouts (money mule)"),
     (r"\.(html?|exe|scr|bat|cmd|msi|lnk|iso)\b.{0,40}\b(attach|attached|open it|download it)\b|\b(attached|attachment)\b.{0,40}\.(html?|exe|scr|bat|cmd|msi|lnk|iso)\b", 3,
      "asks to open an attached web page or executable"),
     (r"\b(build|run|compile|install)\b.{0,60}\b(source code|the code|repo|project)\b.{0,80}\b(before|first)\b.{0,60}\b(budget|pay|payment|discuss)", 3,
@@ -74,25 +82,45 @@ def rule_check(text: str, flags: list | None = None, title: str | None = None) -
 
 
 SYSTEM = """You review freelance job posts and client messages for scams before a freelancer replies.
-Common scams: fake 'order placed, check the attached file' messages, asking to build/run the client's code
-before talking about pay (malware), pay-to-apply fees, account trading, asking for wallet secrets, moving to
-off-platform chats to avoid escrow. Legit clients can be terse or pushy; do not flag a post only for being vague.
-Return JSON: {"verdict": "allow"|"review"|"block", "confidence": 0-1, "reasons": [short strings]}."""
+Scam families: fake 'order placed/paid, open the attached file or download link' messages; asking the developer to
+download, clone, build or run the client's code/installer before any agreed payment (malware); pay-to-apply,
+activation, admin or shipping fees; buying or renting aged accounts; asking for seed phrases, signing messages or
+connecting a wallet on a link; paying someone to pass identity/KYC/face verification or to open accounts in their
+own name; moving to off-platform chats to avoid escrow. Scammers reword things, mix Indonesian and English and
+avoid keywords, so judge the intent. Legit clients can be terse or pushy and legit jobs may involve wallets, KYC
+features or installers as the PRODUCT being built; do not flag those.
+Return JSON: {"verdict": "allow"|"review"|"block", "family": "short name or none", "confidence": 0-1, "reasons": [short strings]}."""
+
+# Broad, cheap triggers for the semantic layer. They do not block anything themselves.
+RISK_HINTS = re.compile(
+    r"\b(fee|biaya|deposit|wallet|dompet|seed|phrase|kata pemulihan|private key|kyc|ktp|verif\w*|identity|identitas|"
+    r"download|unduh|install\w*|execute|jalankan|launcher|attach\w*|lampiran|berkas|invoice|escrow|akun|account|"
+    r"rent|sewa|dapp|connect|sign\w*|starter kit|equipment|zip|clone|setup script|telegram|whatsapp)\b", re.I)
 
 
-def guard(job: dict, llm: LLM | None = None, trace=None) -> dict:
+def guard(job: dict, llm: LLM | None = None, trace=None, deep: bool | None = None) -> dict:
+    """Layer 1: rules (free, explainable). Layer 2: LLM reads intent when rules are unsure, when the text
+    contains risk hints, or always with deep=True (used for client chats). The LLM can raise a verdict but
+    never lower a rule block, and an LLM failure never turns a verdict into "allow"."""
     text = f"{job.get('title', '')}\n{job.get('description', '')}"
     score, reasons, misfit, notes = rule_check(text, job.get("flags"), job.get("title", ""))
     verdict = "block" if score >= 3 else "review" if score >= 1 else "allow"
     result = {"verdict": verdict, "scam_score": score, "reasons": reasons, "misfit": misfit, "notes": notes, "by": "rules"}
-    if verdict == "review" and llm and llm.available:
+    hinted = bool(RISK_HINTS.search(text))
+    want_llm = verdict == "review" or (verdict == "allow" and (deep or (deep is None and hinted)))
+    if want_llm and llm and llm.available:
         try:
             r = llm.json(SYSTEM, text[:3000], required=("verdict", "reasons"))
-            if r.get("verdict") in ("allow", "review", "block"):
-                result.update(verdict=r["verdict"], reasons=reasons + [f"LLM: {x}" for x in r.get("reasons", [])][:4],
-                              by="rules+llm", llm_confidence=r.get("confidence"))
+            v = r.get("verdict")
+            if v in ("allow", "review", "block"):
+                rank = {"allow": 0, "review": 1, "block": 2}
+                new = v if verdict == "review" else max(verdict, v, key=rank.get)  # rules-allow can only go up
+                result.update(verdict=new, reasons=reasons + [f"LLM: {x}" for x in r.get("reasons", [])][:4],
+                              by="rules+llm", llm_family=r.get("family"), llm_confidence=r.get("confidence"))
         except LLMError as e:
-            result["llm_error"] = str(e)  # keep the rule verdict; never fail open to "allow"
+            result["llm_error"] = str(e)
+            if verdict == "allow" and hinted and deep:
+                result["verdict"] = "review"  # could not double-check a risky-looking chat: ask a human
     if trace:
         trace("guard", job.get("key"), result)
     return result

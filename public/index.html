@@ -52,6 +52,8 @@ pre.draft{white-space:pre-wrap;font:14px/1.6 system-ui;background:var(--bg);bord
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 textarea{width:100%;min-height:180px;resize:vertical}
 .note{font-size:12.5px;color:var(--mute)}
+code{font:12px/1.5 var(--mono);word-break:break-all;background:var(--bg);padding:1px 4px;border-radius:4px}
+td,th{padding:6px 4px;border-bottom:1px solid var(--line)}
 footer{margin-top:48px;font-size:12.5px;color:var(--mute)}
 footer a{color:var(--acc)}
 @media (max-width:720px){.two{grid-template-columns:1fr}.trace div{grid-template-columns:44px 1fr}.trace .s{grid-column:1/-1}.wrap{padding:22px 14px 48px}}
@@ -74,6 +76,7 @@ footer a{color:var(--acc)}
   <button role="tab" aria-selected="true" data-tab="short">Shortlist</button>
   <button role="tab" aria-selected="false" data-tab="blocked">Blocked</button>
   <button role="tab" aria-selected="false" data-tab="hack">Hackathons</button>
+  <button role="tab" aria-selected="false" data-tab="evals">Guard report</button>
   <button role="tab" aria-selected="false" data-tab="runs">Agent trace</button>
   <button role="tab" aria-selected="false" data-tab="live">Check a post or chat</button>
 </nav>
@@ -90,6 +93,7 @@ footer a{color:var(--acc)}
 </section>
 <section id="tab-blocked" hidden><p class="note">Posts the Guard agent stopped, with the rule or model reason. Nobody should reply to these.</p><div id="blist"></div><div class="pager" id="bpager"></div></section>
 <section id="tab-hack" hidden><div id="hlist"></div></section>
+<section id="tab-evals" hidden><div id="evals"><p class="empty">No evaluation yet.</p></div></section>
 <section id="tab-runs" hidden>
   <div class="tools"><select id="run" aria-label="Run"></select></div>
   <div class="trace" id="trace"></div>
@@ -204,6 +208,28 @@ async function renderTrace(id) {
   }).join("");
 }
 
+function pct(a, b) { return b ? Math.round(100 * a / b) + "%" : "?"; }
+async function renderEvals() {
+  const e = await getJSON("evals.json");
+  if (!e) return;
+  const L = e.labeled_rules, F = e.labeled_full, R = e.redteam || {};
+  const fam = Object.entries(R.by_family || {}).map(([k, v]) => `<tr><td>${esc(k.replace(/_/g, " "))}</td><td>${v.caught}/${v.n}</td><td><b>${v.caught_full}/${v.n}</b></td></tr>`).join("");
+  const props = (R.proposals || []).filter(p => p.status === "queued").map(p => `<li><code>${esc(p.pattern)}</code><br><span class="note">${esc(p.family)}: ${esc(p.example)}</span></li>`).join("");
+  $("#evals").innerHTML = `
+  <p class="note">Updated ${ago(e.run_at)}. The labeled set has ${L.n} real posts and messages (${L.tp + L.fn} scams, ${L.tn + L.fp} legit jobs). The Red Team agent writes fresh scam variants that the rules have never seen.</p>
+  <div class="stats">
+    <div class="stat"><div class="n">${pct(R.caught, R.n)}</div><div class="l">new scams blocked by rules alone</div></div>
+    <div class="stat"><div class="n">${pct(R.caught_full, R.n)}</div><div class="l">blocked with the LLM layer</div></div>
+    <div class="stat"><div class="n">${pct(R.flagged_full, R.n)}</div><div class="l">blocked or sent to a human</div></div>
+    <div class="stat"><div class="n">${F ? F.precision : L.precision}</div><div class="l">precision on real data (${F ? F.fp : L.fp} legit jobs wrongly blocked)</div></div>
+  </div>
+  <article class="card"><h3>Red Team results by scam family</h3>
+    <table style="width:100%;border-collapse:collapse;font-size:14px"><thead><tr style="text-align:left;color:var(--mute)"><th>Family</th><th>Rules</th><th>Rules + LLM</th></tr></thead><tbody>${fam}</tbody></table></article>
+  <article class="card"><h3>Rule proposals waiting for a human</h3>
+    <p class="note">For each miss, the Rule-smith wrote a regex. It was checked against the legit jobs first: any rule that would block a real job was dropped. A person reviews these before they are merged.</p>
+    <ul class="r" style="color:var(--ink)">${props || "<li>None</li>"}</ul></article>`;
+}
+
 function showLive(html) { $("#live-out").innerHTML = html; }
 
 async function checkPost() {
@@ -255,7 +281,7 @@ $("#run").addEventListener("change", e => renderTrace(e.target.value));
   const srcs = [...new Set(Object.values(BOARD.jobs).map(j => j.job.source))].filter(s => s !== "devpost");
   $("#src").innerHTML += srcs.map(s => `<option>${esc(s)}</option>`).join("");
   $("#run").innerHTML = RUNS.map(r => `<option value="${esc(r.id)}">${new Date(r.run_at).toLocaleString()} - ${r.new} new, ${r.blocked} blocked, ${r.drafts} drafts</option>`).join("");
-  stats(); renderList(); renderBlocked(); renderHack();
+  stats(); renderList(); renderBlocked(); renderHack(); renderEvals();
   if (RUNS[0]) renderTrace(RUNS[0].id);
 })();
 </script>

@@ -131,3 +131,22 @@ def test_parse_json_tolerates_fences():
     assert parse_json('```json\n{"ok": true}\n```') == {"ok": True}
     with pytest.raises(ValueError):
         parse_json("no json here")
+
+
+# ---------------------------------------------------------------- red team vetting (fake model, no network)
+def test_redteam_drops_rules_that_would_block_real_jobs():
+    from gigscout.agents import redteam
+
+    class Fake(LLM):
+        def json(self, system, user, **k):
+            if "red-team" in system:
+                return {"messages": [{"family": "pay_to_apply", "text": "Selamat diterima! Tolong lunasi ongkos kirim seragam dulu ya"},
+                                     {"family": "pay_to_apply", "text": "Kindly settle the onboarding charge to unlock tasks"}]}
+            if "ongkos kirim" in user:
+                return {"pattern": r"ongkos kirim.{0,40}seragam", "reason": "shipping fee"}
+            return {"pattern": r"\b(to|the)\b", "reason": "too broad"}  # would hit legit jobs
+
+    r = redteam.attack(Fake(api_key="x"), per_family=1)
+    statuses = sorted(p["status"] for p in r["proposals"])
+    assert statuses == ["queued", "rejected"]
+    assert any("legit" in p["why"] for p in r["proposals"] if p["status"] == "rejected")

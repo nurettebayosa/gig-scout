@@ -20,7 +20,7 @@ Checking every post and chat by hand takes hours, and one tired click can cost e
 
 ```mermaid
 flowchart LR
-  S[Scout<br/>4 boards in parallel] --> G[Guard<br/>rules, then LLM on borderline]
+  S[Scout<br/>4 boards in parallel] --> G[Guard<br/>layer 1 rules, layer 2 LLM intent]
   G -->|block| B[(Blocked list<br/>with reasons)]
   G -->|allow| M[Matcher<br/>feature score + LLM fit]
   M -->|top jobs| W[Writer<br/>draft in client's language]
@@ -28,16 +28,32 @@ flowchart LR
   R -->|fixes, max 2 rounds| W
   R --> H[Human reviews and sends]
   C[Client chat] --> TG[Thread guard<br/>signals across turns]
+  RT[Red Team<br/>writes new scam variants] -->|attacks daily| G
+  RT --> RS[Rule-smith<br/>regex for each miss]
+  RS -->|vetted against legit jobs| Q[(Rule proposals<br/>human merges)]
 ```
 
 | Agent | Job | Tools and state |
 |---|---|---|
 | **Scout** | Fetches new listings from Projects.co.id (HTML), Freelancer (public API), Superteam Earn (API) and Devpost (API) | Each source runs in its own thread with a timeout. Seen jobs are deduped against a 7-day board. |
-| **Guard** | Blocks scams, account trading, pay-to-apply and MLM posts. Marks jobs this profile should skip, such as sales roles, on-camera work and CAPTCHA farms. | About 20 deterministic rules first. Only "review" cases go to the LLM. If the LLM fails, the rule verdict stands: it never falls back to "allow". |
+| **Guard** | Blocks scams, account trading, pay-to-apply and MLM posts. Marks jobs this profile should skip, such as sales roles, on-camera work and CAPTCHA farms. | Layer 1: about 25 explainable rules. Layer 2: the LLM judges intent when the rules are unsure, when the text has risk hints (fee, wallet, download, KYC...), and always on client chats. The LLM can raise a verdict but never lower a rule block, and an LLM failure never turns a verdict into "allow". |
 | **Matcher** | Scores fit from 0 to 100 | Transparent features (skills, budget in USD, competition, freshness, language), blended 50/50 with an LLM judgment so one bad answer cannot push a poor job to the top |
 | **Writer** | Drafts a proposal in the client's language | May only use facts from [`profile.json`](profile.json), so it cannot invent experience |
 | **Reviewer** | Checks the draft | Deterministic lint catches AI phrases, em dashes, length, invented "N years" claims, wrong language and a missing closing question. An LLM read follows. Fixes go back to the Writer for up to 2 rounds; anything still failing is marked `needs_human`. |
+| **Red Team** | Attacks the Guard once a day with fresh scam variants in 6 families, reworded to dodge keywords and mixing Indonesian and English | Reports detection per layer and per family |
+| **Rule-smith** | Writes a regex for every variant the rules missed | Tests each regex against the labeled legit jobs and drops any rule that would block a real job. Survivors wait in a queue for a human. |
 | **Thread guard** | Reads a whole client chat | Tracks signals turn by turn: build-their-code, pay-later, dodged pay questions, non-repo download links. Returns a risk level and a reply strategy. |
+
+### Does the Guard work?
+
+`python -m gigscout.evals --redteam` writes [`public/data/evals.json`](public/data/evals.json). The dashboard's "Guard report" tab shows it.
+
+| Test | Rules only | Rules + LLM |
+|---|---|---|
+| 18 fresh Red Team scams the rules had never seen | 4 blocked (22%) | **17 blocked, 18 of 18 blocked or sent to a human** |
+| 82 labeled real posts and messages (30 scams, 52 legit jobs) | 30/30 scams, 0 false blocks | 30/30 scams, **0 legit jobs blocked** |
+
+The labeled set was used to write the rules, so its rules-only score is optimistic. That is exactly why the Red Team exists: it measures the Guard on text the rules have never seen. Rules alone are brittle (22%), so the LLM layer reads intent. Rules stay the first layer because they are free, instant and explainable, and they keep working when the model is down.
 
 ### Reliability
 
@@ -65,7 +81,8 @@ curl -X POST https://gig-scout-jet.vercel.app/api/check-thread -H "Content-Type:
 
 ```bash
 pip install -r requirements.txt pytest uvicorn
-python -m pytest -q                              # 20 tests, real scam messages as fixtures
+python -m pytest -q                              # 21 tests, real scam messages as fixtures
+GEMINI_API_KEY=... python -m gigscout.evals --redteam  # Guard report: labeled set + red team
 GEMINI_API_KEY=... python -m gigscout.orchestrator # one full run, writes public/data
 python -m gigscout.orchestrator --no-llm         # rules and features only, no key needed
 uvicorn api.index:app --port 8811                # dashboard + live API
