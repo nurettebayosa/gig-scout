@@ -1,0 +1,32 @@
+[
+ {
+  "id": "20261208T014424Z",
+  "run_at": "2026-12-08T01:44:24.492100+00:00",
+  "duration_s": 160.4,
+  "fetched": 176,
+  "new": 176,
+  "blocked": 16,
+  "misfit": 5,
+  "llm_calls": 37,
+  "llm_tokens": 24233,
+  "drafts": 5,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 103
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 5
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ }
+]

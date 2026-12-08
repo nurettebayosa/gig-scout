@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gig Scout</title>
+<meta name="description" content="Five agents find paid freelance work, block scams and draft proposals. A human sends.">
+<style>
+:root{--bg:#f6f4ef;--card:#fffdf8;--ink:#1d1c1a;--mute:#6b675f;--line:#e3ded3;--acc:#1f5f4a;--acc-soft:#e3efe9;--bad:#a1352b;--bad-soft:#f6e4e1;--warn:#8a5a00;--warn-soft:#f6ecd6;--r:10px;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 20px 64px}
+header h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+header p{margin:0;color:var(--mute);max-width:640px}
+.pipe{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;padding:0;list-style:none;font-size:13px}
+.pipe li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.pipe li b{color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:24px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.stat .n{font:600 22px var(--mono)}
+.stat .l{color:var(--mute);font-size:12px}
+.health{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--mute);margin:-8px 0 20px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:1px}
+nav{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:18px;overflow-x:auto}
+nav button{background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;font:inherit;color:var(--mute);cursor:pointer;white-space:nowrap}
+nav button[aria-selected=true]{color:var(--ink);border-color:var(--acc);font-weight:600}
+nav button:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+input,select,textarea{font:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;color:var(--ink)}
+input[type=search]{flex:1;min-width:180px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;margin-bottom:10px}
+.card h3{font-size:16px;margin:0 0 4px;line-height:1.35}
+.card h3 a{color:inherit;text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--mute)}
+.tag{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:999px;background:var(--acc-soft);color:var(--acc);font-weight:600}
+.tag.bad{background:var(--bad-soft);color:var(--bad)}.tag.warn{background:var(--warn-soft);color:var(--warn)}
+.row{display:flex;gap:14px;align-items:flex-start;justify-content:space-between}
+.score{flex:none;text-align:right;font:600 20px var(--mono)}
+.score small{display:block;font:11px system-ui;color:var(--mute)}
+.why{margin:8px 0 0;font-size:14px}
+ul.r{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--mute)}
+details{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+summary{cursor:pointer;font-size:13px;color:var(--acc);font-weight:600}
+pre.draft{white-space:pre-wrap;font:14px/1.6 system-ui;background:var(--bg);border-radius:8px;padding:12px;margin:8px 0}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer}
+.btn.ghost{background:none;color:var(--acc);border:1px solid var(--acc)}
+.pager{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:16px;font-size:13px;color:var(--mute)}
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+.trace{font:12.5px/1.5 var(--mono);background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;max-height:520px;overflow:auto}
+.trace div{padding:3px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:52px 120px 1fr;gap:8px}
+.trace .t{color:var(--mute)}.trace .a{color:var(--acc);font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+textarea{width:100%;min-height:180px;resize:vertical}
+.note{font-size:12.5px;color:var(--mute)}
+footer{margin-top:48px;font-size:12.5px;color:var(--mute)}
+footer a{color:var(--acc)}
+@media (max-width:720px){.two{grid-template-columns:1fr}.trace div{grid-template-columns:44px 1fr}.trace .s{grid-column:1/-1}.wrap{padding:22px 14px 48px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Gig Scout</h1>
+  <p>Agents that look for paid freelance work every few hours, block scams before anyone replies, and draft proposals that a human reviews and sends.</p>
+  <ul class="pipe" aria-label="Agent pipeline">
+    <li><b>1</b> Scout fetches 4 boards</li><li><b>2</b> Guard blocks scams</li><li><b>3</b> Matcher scores fit</li><li><b>4</b> Writer drafts</li><li><b>5</b> Reviewer checks, sends back fixes</li>
+  </ul>
+</header>
+
+<section class="stats" id="stats" aria-live="polite"></section>
+<div class="health" id="health"></div>
+
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-tab="short">Shortlist</button>
+  <button role="tab" aria-selected="false" data-tab="blocked">Blocked</button>
+  <button role="tab" aria-selected="false" data-tab="hack">Hackathons</button>
+  <button role="tab" aria-selected="false" data-tab="runs">Agent trace</button>
+  <button role="tab" aria-selected="false" data-tab="live">Check a post or chat</button>
+</nav>
+
+<section id="tab-short">
+  <div class="tools">
+    <input type="search" id="q" placeholder="Search title or description" aria-label="Search">
+    <select id="src" aria-label="Source"><option value="">All boards</option></select>
+    <select id="min" aria-label="Minimum score"><option value="0">Any score</option><option value="50">Score 50+</option><option value="65" selected>Score 65+</option><option value="80">Score 80+</option></select>
+    <label class="note" style="align-self:center"><input type="checkbox" id="drafted"> with draft only</label>
+  </div>
+  <div id="list"></div>
+  <div class="pager" id="pager"></div>
+</section>
+<section id="tab-blocked" hidden><p class="note">Posts the Guard agent stopped, with the rule or model reason. Nobody should reply to these.</p><div id="blist"></div><div class="pager" id="bpager"></div></section>
+<section id="tab-hack" hidden><div id="hlist"></div></section>
+<section id="tab-runs" hidden>
+  <div class="tools"><select id="run" aria-label="Run"></select></div>
+  <div class="trace" id="trace"></div>
+</section>
+<section id="tab-live" hidden>
+  <div class="two">
+    <div>
+      <h3>Job post</h3>
+      <textarea id="post" placeholder="Paste a job post. The agents check it for scams, score the fit and draft a reply."></textarea>
+      <p><button class="btn" id="go-post">Check post</button></p>
+    </div>
+    <div>
+      <h3>Client chat</h3>
+      <textarea id="chat" placeholder="One message per line, starting with client: or me:&#10;client: I will send the source code, first build it&#10;me: what is your budget?&#10;client: after that we discuss the budget"></textarea>
+      <p><button class="btn ghost" id="go-chat">Check chat</button></p>
+    </div>
+  </div>
+  <div id="live-out"></div>
+</section>
+
+<footer>Drafts are never sent automatically. Data refreshes every 6 hours from public listings. <a href="https://github.com/nurettebayosa/gig-scout">Source code</a></footer>
+</div>
+
+<script>
+const RAW = "https://raw.githubusercontent.com/nurettebayosa/gig-scout/main/public/data/";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const usd = v => v == null ? "?" : "$" + (v >= 1000 ? Math.round(v).toLocaleString() : v.toFixed(0));
+const ago = iso => { if (!iso) return ""; const h = (Date.now() - new Date(iso)) / 36e5; return h < 1 ? Math.round(h*60) + " min ago" : h < 48 ? Math.round(h) + " h ago" : Math.round(h/24) + " d ago"; };
+let BOARD = {jobs:{}}, RUNS = [], page = 0, bpage = 0;
+const PER = 20;
+
+async function getJSON(name) {
+  for (const base of [RAW, "data/"]) {
+    try { const r = await fetch(base + name + "?t=" + Date.now()); if (r.ok) return await r.json(); } catch (e) {}
+  }
+  return null;
+}
+
+function stats() {
+  const r = RUNS[0] || {};
+  const jobs = Object.values(BOARD.jobs);
+  const items = [
+    [jobs.length, "jobs seen (7 days)"], [jobs.filter(j => j.guard?.verdict === "block").length, "scams blocked"],
+    [jobs.filter(j => j.draft?.proposal).length, "drafts ready"], [r.llm_calls ?? 0, "LLM calls last run"],
+    [r.duration_s != null ? r.duration_s + "s" : "?", "last run time"], [ago(r.run_at) || "?", "last run"]];
+  $("#stats").innerHTML = items.map(([n, l]) => `<div class="stat"><div class="n">${esc(n)}</div><div class="l">${esc(l)}</div></div>`).join("");
+  $("#health").innerHTML = Object.entries(r.sources || {}).map(([k, v]) =>
+    `<span><span class="dot" style="background:${v.ok ? "var(--acc)" : "var(--bad)"}"></span>${esc(k)}: ${v.ok ? v.jobs + " jobs" : esc(v.error)}</span>`).join("");
+}
+
+function card(j) {
+  const job = j.job, m = j.match || {}, g = j.guard || {}, d = j.draft;
+  const budget = m.budget_usd != null ? usd(m.budget_usd) : (job.budget_max ? job.budget_max + " " + job.currency : "budget ?");
+  const tags = [`<span class="tag">${esc(job.source)}</span>`];
+  (g.notes || []).forEach(n => tags.push(`<span class="tag warn" title="${esc(n)}">note</span>`));
+  if (g.verdict === "review") tags.push(`<span class="tag warn">review</span>`);
+  return `<article class="card"><div class="row"><div>
+    <h3><a href="${esc(job.url)}" target="_blank" rel="noopener">${esc(job.title)}</a></h3>
+    <div class="meta">${tags.join(" ")}<span>${esc(budget)}</span><span>${job.bids ?? "?"} bids</span><span>${ago(job.posted_at || j.first_seen)}</span>${m.lang ? `<span>${m.lang === "id" ? "Indonesian" : "English"}</span>` : ""}</div>
+    ${m.why ? `<p class="why">${esc(m.why)}</p>` : m.skills_hit?.length ? `<p class="why">Matches: ${esc(m.skills_hit.join(", "))}</p>` : ""}
+    ${m.risks?.length ? `<ul class="r">${m.risks.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+    </div><div class="score">${m.final ?? "?"}<small>${m.by === "features+llm" ? "agent score" : "feature score"}</small></div></div>
+    ${d?.proposal ? `<details><summary>Draft proposal (${esc(d.status)}, ${d.rounds?.length || 1} review round${(d.rounds?.length||1) > 1 ? "s" : ""})</summary>
+      <pre class="draft">${esc(d.proposal)}</pre>
+      ${d.price_suggestion ? `<p class="note">Suggested price: ${esc(d.price_suggestion)}</p>` : ""}
+      ${d.open_fixes?.length ? `<p class="note">Reviewer still wants: ${esc(d.open_fixes.join("; "))}</p>` : ""}
+      <button class="btn ghost" data-copy="${esc(d.proposal)}">Copy</button></details>` : ""}
+  </article>`;
+}
+
+function renderList() {
+  const q = $("#q").value.toLowerCase(), src = $("#src").value, min = +$("#min").value, dr = $("#drafted").checked;
+  const rows = Object.values(BOARD.jobs).filter(j => j.guard?.verdict !== "block" && !(j.guard?.misfit || []).length && j.match
+    && j.job.source !== "devpost" && (!src || j.job.source === src) && (j.match.final ?? 0) >= min && (!dr || j.draft?.proposal)
+    && (!q || (j.job.title + " " + j.job.description).toLowerCase().includes(q)))
+    .sort((a, b) => (b.match.final - a.match.final) || (b.first_seen > a.first_seen ? 1 : -1));
+  const pages = Math.max(1, Math.ceil(rows.length / PER)); page = Math.min(page, pages - 1);
+  $("#list").innerHTML = rows.slice(page * PER, page * PER + PER).map(card).join("") || `<p class="empty">No jobs match these filters.</p>`;
+  $("#pager").innerHTML = rows.length > PER ? `<button class="btn ghost" ${page ? "" : "disabled"} data-p="-1">Previous</button> Page ${page + 1} of ${pages} (${rows.length} jobs) <button class="btn ghost" ${page < pages - 1 ? "" : "disabled"} data-p="1">Next</button>` : `${rows.length} jobs`;
+}
+
+function renderBlocked() {
+  const rows = Object.values(BOARD.jobs).filter(j => j.guard?.verdict === "block" || (j.guard?.misfit || []).length)
+    .sort((a, b) => (b.guard.verdict === "block") - (a.guard.verdict === "block"));
+  const pages = Math.max(1, Math.ceil(rows.length / PER)); bpage = Math.min(bpage, pages - 1);
+  $("#blist").innerHTML = rows.slice(bpage * PER, bpage * PER + PER).map(j => `<article class="card">
+    <h3><a href="${esc(j.job.url)}" target="_blank" rel="noopener">${esc(j.job.title)}</a></h3>
+    <div class="meta"><span class="tag ${j.guard.verdict === "block" ? "bad" : "warn"}">${j.guard.verdict === "block" ? "scam / terms" : "not a fit"}</span><span class="tag">${esc(j.job.source)}</span><span>${esc(j.guard.by)}</span></div>
+    <ul class="r">${[...j.guard.reasons, ...j.guard.misfit].map(x => `<li>${esc(x)}</li>`).join("")}</ul></article>`).join("") || `<p class="empty">Nothing blocked yet.</p>`;
+  $("#bpager").innerHTML = rows.length > PER ? `<button class="btn ghost" ${bpage ? "" : "disabled"} data-b="-1">Previous</button> Page ${bpage + 1} of ${pages} <button class="btn ghost" ${bpage < pages - 1 ? "" : "disabled"} data-b="1">Next</button>` : `${rows.length} posts`;
+}
+
+function renderHack() {
+  const rows = Object.values(BOARD.jobs).filter(j => j.job.source === "devpost").sort((a, b) => (b.job.budget_max || 0) - (a.job.budget_max || 0));
+  $("#hlist").innerHTML = rows.map(j => `<article class="card"><div class="row"><div>
+    <h3><a href="${esc(j.job.url)}" target="_blank" rel="noopener">${esc(j.job.title)}</a></h3>
+    <div class="meta"><span>${esc(j.job.client?.period || "")}</span><span>${j.job.bids ?? "?"} registered</span><span>${esc((j.job.tags || []).join(", "))}</span></div></div>
+    <div class="score">${j.job.budget_max ? esc((j.job.currency === "USD" ? "$" : j.job.currency + " ") + Math.round(j.job.budget_max).toLocaleString()) : "?"}<small>prizes</small></div></div></article>`).join("") || `<p class="empty">No open hackathons.</p>`;
+}
+
+async function renderTrace(id) {
+  const t = await getJSON("runs/" + id + ".json");
+  if (!t) { $("#trace").textContent = "Trace not found."; return; }
+  $("#trace").innerHTML = t.trace.map(s => {
+    const d = s.data || {}; let txt;
+    if (s.agent === "guard") txt = `${d.verdict}${d.reasons?.length ? " - " + d.reasons.join("; ") : ""}${d.misfit?.length ? " | misfit: " + d.misfit.join("; ") : ""}`;
+    else if (s.agent === "matcher") txt = `score ${d.final}${d.llm_fit != null ? " (features " + d.score + ", model " + d.llm_fit + ")" : ""}${d.why ? " - " + d.why : ""}`;
+    else if (s.agent === "writer+reviewer") txt = `${d.status}, ${(d.rounds || []).map(r => "round " + r.round + ": " + (r.fixes?.length ? r.fixes.length + " fixes" : "clean")).join(", ")}`;
+    else txt = JSON.stringify(d);
+    return `<div><span class="t">${s.t}s</span><span class="a">${esc(s.agent)}</span><span class="s">${esc(s.subject || "")} ${esc(txt)}</span></div>`;
+  }).join("");
+}
+
+function showLive(html) { $("#live-out").innerHTML = html; }
+
+async function checkPost() {
+  const text = $("#post").value.trim();
+  if (text.length < 20) return showLive(`<p class="note">Paste a longer post (20+ characters).</p>`);
+  showLive(`<p class="note">Agents are working...</p>`);
+  try {
+    const r = await fetch("/api/check-post", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({text})});
+    const d = await r.json();
+    if (!r.ok) return showLive(`<p class="note">${esc(d.error || d.detail?.[0]?.msg || "Request failed")}</p>`);
+    const g = d.guard, m = d.match || {};
+    showLive(`<article class="card"><div class="meta"><span class="tag ${g.verdict === "block" ? "bad" : g.verdict === "review" ? "warn" : ""}">Guard: ${esc(g.verdict)}</span>${m.final != null ? `<span class="tag">Fit ${m.final}/100</span>` : ""}</div>
+      ${[...g.reasons, ...g.misfit].length ? `<ul class="r">${[...g.reasons, ...g.misfit].map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      ${m.why ? `<p class="why">${esc(m.why)}</p>` : ""}
+      ${d.draft?.proposal ? `<pre class="draft">${esc(d.draft.proposal)}</pre><button class="btn ghost" data-copy="${esc(d.draft.proposal)}">Copy</button>` : ""}
+      ${d.llm === false ? `<p class="note">Model not configured on this deployment, rules only.</p>` : ""}</article>`);
+  } catch (e) { showLive(`<p class="note">Network error, try again.</p>`); }
+}
+
+async function checkChat() {
+  const messages = $("#chat").value.split("\n").map(l => l.trim()).filter(Boolean).map(l => {
+    const m = l.match(/^(client|me)\s*:\s*(.*)$/i); return m ? {from: m[1].toLowerCase(), text: m[2]} : {from: "client", text: l}; });
+  if (!messages.length) return showLive(`<p class="note">Paste the chat first.</p>`);
+  const r = await fetch("/api/check-thread", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({messages})});
+  const d = await r.json();
+  if (!r.ok) return showLive(`<p class="note">${esc(d.error || "Request failed")}</p>`);
+  showLive(`<article class="card"><div class="meta"><span class="tag ${d.level === "high" ? "bad" : d.level === "medium" ? "warn" : ""}">Risk: ${esc(d.level)} (${d.risk_score})</span>${d.pay_questions_dodged ? `<span>pay questions dodged: ${d.pay_questions_dodged}</span>` : ""}</div>
+    <p class="why">${esc(d.advice)}</p>${d.signals.length ? `<ul class="r">${d.signals.map(s => `<li>${esc(s.replace(/_/g, " "))}</li>`).join("")}</ul>` : ""}</article>`);
+}
+
+document.addEventListener("click", e => {
+  const t = e.target;
+  if (t.dataset.tab) {
+    document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b === t));
+    document.querySelectorAll("section[id^=tab-]").forEach(s => s.hidden = s.id !== "tab-" + t.dataset.tab);
+  }
+  if (t.dataset.p) { page += +t.dataset.p; renderList(); scrollTo({top: $("nav").offsetTop - 10}); }
+  if (t.dataset.b) { bpage += +t.dataset.b; renderBlocked(); }
+  if (t.dataset.copy != null) { navigator.clipboard.writeText(t.dataset.copy); t.textContent = "Copied"; setTimeout(() => t.textContent = "Copy", 1500); }
+  if (t.id === "go-post") checkPost();
+  if (t.id === "go-chat") checkChat();
+});
+["#q", "#src", "#min", "#drafted"].forEach(s => $(s).addEventListener("input", () => { page = 0; renderList(); }));
+$("#run").addEventListener("change", e => renderTrace(e.target.value));
+
+(async () => {
+  [BOARD, RUNS] = await Promise.all([getJSON("board.json"), getJSON("runs.json")]);
+  BOARD = BOARD || {jobs: {}}; RUNS = RUNS || [];
+  const srcs = [...new Set(Object.values(BOARD.jobs).map(j => j.job.source))].filter(s => s !== "devpost");
+  $("#src").innerHTML += srcs.map(s => `<option>${esc(s)}</option>`).join("");
+  $("#run").innerHTML = RUNS.map(r => `<option value="${esc(r.id)}">${new Date(r.run_at).toLocaleString()} - ${r.new} new, ${r.blocked} blocked, ${r.drafts} drafts</option>`).join("");
+  stats(); renderList(); renderBlocked(); renderHack();
+  if (RUNS[0]) renderTrace(RUNS[0].id);
+})();
+</script>
+</body>
+</html>

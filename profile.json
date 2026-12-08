@@ -1,0 +1,28 @@
+{
+  "name": "Nur Azizah",
+  "headline": "Full-stack developer (Python, Laravel, React) building data tools, bots and dashboards",
+  "languages": ["id", "en"],
+  "skills": {
+    "strong": ["python", "fastapi", "laravel", "php", "mysql", "react", "javascript", "typescript", "telegram bot",
+               "web scraping", "dashboard", "rest api", "vercel", "solana", "data processing", "excel", "automation",
+               "technical writing", "translation id-en", "copywriting"],
+    "some": ["next.js", "node", "flutter", "pentest", "owasp", "ai agent", "llm", "iot", "esp32", "yolo", "computer vision"]
+  },
+  "facts": [
+    "Built a Telegram bot that checks a Solana token's liquidity, holders and risk flags (live, open source).",
+    "Built a launchpad analytics dashboard that tracks token survival over 1, 3 and 7 days.",
+    "Built an MCP server that checks swaps before they are signed.",
+    "Built a camera + YOLO object sorting station in Python with a live dashboard (internship project).",
+    "Built a voice AI phone receptionist for a vet clinic (Twilio ConversationRelay, FastAPI, SQLite).",
+    "Writes and maintains English technical docs and README files for her projects.",
+    "Native Indonesian speaker, fluent in written English."
+  ],
+  "portfolio": "https://nur-azizah-portfolio.vercel.app/",
+  "preferences": {
+    "min_budget_usd": 15,
+    "max_competition_bids": 60,
+    "remote_only": true,
+    "free_platforms_only": true,
+    "avoid": ["sales", "marketing", "lead generation", "telemarketing", "media buyer", "affiliate", "on-camera"]
+  }
+}

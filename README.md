@@ -1,0 +1,85 @@
+# Gig Scout
+
+Gig Scout is a team of agents that looks for paid freelance work and stops scams before anyone replies. It also drafts proposals for the jobs that fit, but a human reviews and sends every one.
+
+**Live:** https://gig-scout.vercel.app · **Runs:** every 6 hours on GitHub Actions · **Data:** [`public/data`](public/data)
+
+## Why
+
+I freelance on Projects.co.id, Freelancer and Fiverr, and I use Telegram job channels. Within two weeks I got:
+
+- four Fiverr messages saying "my order is already confirmed, check the attached file"
+- dozens of "we buy your AdSense / LinkedIn / Play Console account" posts
+- a Telegram client with a crypto tracker job
+
+The Telegram client looked normal at first. Over eight messages he ignored every question about pay, asked me to "prepare a Windows environment with Python" and build his code first, and then sent a download link on a copied portfolio site. That is the fake-job-interview pattern used to steal wallets and passwords.
+
+Checking every post and chat by hand takes hours, and one tired click can cost everything. Gig Scout does that checking for me.
+
+## How it works
+
+```mermaid
+flowchart LR
+  S[Scout<br/>4 boards in parallel] --> G[Guard<br/>rules, then LLM on borderline]
+  G -->|block| B[(Blocked list<br/>with reasons)]
+  G -->|allow| M[Matcher<br/>feature score + LLM fit]
+  M -->|top jobs| W[Writer<br/>draft in client's language]
+  W --> R[Reviewer<br/>lint + LLM review]
+  R -->|fixes, max 2 rounds| W
+  R --> H[Human reviews and sends]
+  C[Client chat] --> TG[Thread guard<br/>signals across turns]
+```
+
+| Agent | Job | Tools and state |
+|---|---|---|
+| **Scout** | Fetches new listings from Projects.co.id (HTML), Freelancer (public API), Superteam Earn (API) and Devpost (API) | Each source runs in its own thread with a timeout. Seen jobs are deduped against a 7-day board. |
+| **Guard** | Blocks scams, account trading, pay-to-apply and MLM posts. Marks jobs this profile should skip, such as sales roles, on-camera work and CAPTCHA farms. | About 20 deterministic rules first. Only "review" cases go to the LLM. If the LLM fails, the rule verdict stands: it never falls back to "allow". |
+| **Matcher** | Scores fit from 0 to 100 | Transparent features (skills, budget in USD, competition, freshness, language), blended 50/50 with an LLM judgment so one bad answer cannot push a poor job to the top |
+| **Writer** | Drafts a proposal in the client's language | May only use facts from [`profile.json`](profile.json), so it cannot invent experience |
+| **Reviewer** | Checks the draft | Deterministic lint catches AI phrases, em dashes, length, invented "N years" claims, wrong language and a missing closing question. An LLM read follows. Fixes go back to the Writer for up to 2 rounds; anything still failing is marked `needs_human`. |
+| **Thread guard** | Reads a whole client chat | Tracks signals turn by turn: build-their-code, pay-later, dodged pay questions, non-repo download links. Returns a risk level and a reply strategy. |
+
+### Reliability
+
+- **One broken board never stops a run.** Scout errors and timeouts are recorded per source. You can see them on the dashboard's health line.
+- **Each run has an LLM budget.** `LLM_MAX_CALLS` defaults to 60, with a minimum gap between calls, retries with backoff on 429 and 5xx, and a fallback from `gemini-2.5-flash` to `gemini-2.5-flash-lite`. The expensive agents only see jobs that survived the cheaper ones.
+- **Structured outputs are validated.** JSON mode is used and required keys are checked. If the output is invalid, there is one repair attempt, then the agent gives up cleanly.
+- **Every decision is traced.** Each run writes `public/data/runs/<id>.json` with every agent step, its timing and its reason. The "Agent trace" tab shows it.
+- **No automatic sending.** Nothing is sent automatically to a client, platform or chat.
+
+## Try it
+
+- **Dashboard**: the shortlist with scores and drafts, the blocked posts with reasons, open hackathons, and agent traces per run.
+- **Check a post or chat**: paste a job post to run Guard, Matcher and Writer live, or paste a chat (`client:` / `me:` lines) to run the thread guard.
+
+API:
+
+```bash
+curl -X POST https://gig-scout.vercel.app/api/check-thread -H "Content-Type: application/json" \
+  -d '{"messages":[{"from":"client","text":"your first task is to build the app, after that we discuss budget"},
+                   {"from":"me","text":"what rate do you have in mind?"},
+                   {"from":"client","text":"download it here https://example.com/down.php?project=X"}]}'
+```
+
+## Run locally
+
+```bash
+pip install -r requirements.txt pytest uvicorn
+python -m pytest -q                              # 20 tests, real scam messages as fixtures
+GEMINI_API_KEY=... python -m gigscout.orchestrator # one full run, writes public/data
+python -m gigscout.orchestrator --no-llm         # rules and features only, no key needed
+uvicorn api.index:app --port 8811                # dashboard + live API
+```
+
+Any OpenAI-compatible endpoint works. Set `LLM_BASE_URL`, `LLM_API_KEY` and `LLM_MODELS`.
+
+## Limits
+
+- The board parsers follow the sites' public pages. If a site changes its HTML, that source shows an error until the parser is updated. The other sources keep running.
+- The scam rules are tuned on English and Indonesian posts.
+- Exchange rates for scoring are fixed approximations.
+- The profile is a single freelancer. Making it multi-user would mean moving `profile.json` and the board into a database.
+
+## License
+
+MIT

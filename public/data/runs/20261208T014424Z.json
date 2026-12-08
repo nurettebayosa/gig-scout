@@ -1,0 +1,3171 @@
+{
+ "summary": {
+  "run_at": "2026-12-08T01:44:24.492100+00:00",
+  "duration_s": 160.4,
+  "fetched": 176,
+  "new": 176,
+  "blocked": 16,
+  "misfit": 5,
+  "llm_calls": 37,
+  "llm_tokens": 24233,
+  "drafts": 5,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 103
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 5
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.23,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4228,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 8.14,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 8133,
+   "data": {
+    "ok": true,
+    "jobs": 103
+   }
+  },
+  {
+   "t": 8.14,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 8132,
+   "data": {
+    "ok": true,
+    "jobs": 5
+   }
+  },
+  {
+   "t": 8.14,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 8132,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 8.14,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 176,
+    "new": 176
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:52691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:b9681d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:5a671d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:f1691d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:006a1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:b8691d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:133f1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:b3681d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:d0691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:2a6a1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:bf681d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.15,
+   "agent": "guard",
+   "subject": "projects.co.id:03671d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:af691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:b2691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:b5691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:096a1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:1e6a1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:dc691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [
+     "on-camera or on-site role"
+    ],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:d3691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:7f691d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:b53c1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:b0681d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:156a1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:c7661d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 6,
+    "reasons": [
+     "account trading (violates platform terms)",
+     "AdSense account trading"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:126a1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:4a681d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "AdSense account trading"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:10691d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:f4691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:87671d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:a6691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:a0691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.16,
+   "agent": "guard",
+   "subject": "projects.co.id:82691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:97691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:8e691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:88691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:7c691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:6d691d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:1c691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [
+     "on-camera or on-site role"
+    ],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:19691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [
+     "on-camera or on-site role"
+    ],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:0d691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [
+     "sales or marketing role"
+    ],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:04691d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:f5681d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:e9681d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:ad651d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "AdSense account trading"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:a7681d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:65681d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:aa681d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:a1681d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:8c681d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.17,
+   "agent": "guard",
+   "subject": "projects.co.id:95681d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.18,
+   "agent": "guard",
+   "subject": "freelancer:40855534",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.18,
+   "agent": "guard",
+   "subject": "freelancer:40855417",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.18,
+   "agent": "guard",
+   "subject": "freelancer:40855408",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.18,
+   "agent": "guard",
+   "subject": "freelancer:40855405",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.19,
+   "agent": "guard",
+   "subject": "freelancer:40855395",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.19,
+   "agent": "guard",
+   "subject": "freelancer:40855383",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.19,
+   "agent": "guard",
+   "subject": "freelancer:40855376",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.19,
+   "agent": "guard",
+   "subject": "freelancer:40855229",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.19,
+   "agent": "guard",
+   "subject": "freelancer:40855186",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.19,
+   "agent": "guard",
+   "subject": "freelancer:40855110",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.2,
+   "agent": "guard",
+   "subject": "freelancer:40854384",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.2,
+   "agent": "guard",
+   "subject": "freelancer:40854163",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.2,
+   "agent": "guard",
+   "subject": "freelancer:40853689",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.21,
+   "agent": "guard",
+   "subject": "freelancer:40853673",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.21,
+   "agent": "guard",
+   "subject": "freelancer:40853612",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.21,
+   "agent": "guard",
+   "subject": "freelancer:40853364",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.21,
+   "agent": "guard",
+   "subject": "freelancer:40839865",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.22,
+   "agent": "guard",
+   "subject": "freelancer:40853014",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.22,
+   "agent": "guard",
+   "subject": "freelancer:40853010",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.22,
+   "agent": "guard",
+   "subject": "freelancer:40852945",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.22,
+   "agent": "guard",
+   "subject": "freelancer:40852903",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.23,
+   "agent": "guard",
+   "subject": "freelancer:40852714",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.23,
+   "agent": "guard",
+   "subject": "freelancer:40852486",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.23,
+   "agent": "guard",
+   "subject": "freelancer:40852474",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.23,
+   "agent": "guard",
+   "subject": "freelancer:40852408",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.23,
+   "agent": "guard",
+   "subject": "freelancer:40855123",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.23,
+   "agent": "guard",
+   "subject": "freelancer:40852880",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.24,
+   "agent": "guard",
+   "subject": "freelancer:40852563",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.24,
+   "agent": "guard",
+   "subject": "freelancer:40854815",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.24,
+   "agent": "guard",
+   "subject": "freelancer:40854764",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.25,
+   "agent": "guard",
+   "subject": "freelancer:40854177",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.25,
+   "agent": "guard",
+   "subject": "freelancer:40854020",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.25,
+   "agent": "guard",
+   "subject": "freelancer:40853525",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.26,
+   "agent": "guard",
+   "subject": "freelancer:40853436",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.98,
+   "agent": "guard",
+   "subject": "freelancer:40853227",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 2,
+    "reasons": [
+     "commission-only, no guaranteed pay",
+     "LLM: Standard commission-based sales partnership",
+     "LLM: No upfront fees or pay-to-apply requests",
+     "LLM: No suspicious file attachments or requests to run untrusted code",
+     "LLM: Clear scope of work for finding leads while developer handles building"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 8.98,
+   "agent": "guard",
+   "subject": "freelancer:40852596",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.98,
+   "agent": "guard",
+   "subject": "freelancer:40855347",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.98,
+   "agent": "guard",
+   "subject": "freelancer:40852930",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.98,
+   "agent": "guard",
+   "subject": "freelancer:40853512",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.99,
+   "agent": "guard",
+   "subject": "freelancer:40853382",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.99,
+   "agent": "guard",
+   "subject": "freelancer:40853337",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.99,
+   "agent": "guard",
+   "subject": "freelancer:40853207",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.99,
+   "agent": "guard",
+   "subject": "freelancer:40853177",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.0,
+   "agent": "guard",
+   "subject": "freelancer:40853175",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.0,
+   "agent": "guard",
+   "subject": "freelancer:40853112",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.0,
+   "agent": "guard",
+   "subject": "freelancer:40852817",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.0,
+   "agent": "guard",
+   "subject": "freelancer:40852954",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.0,
+   "agent": "guard",
+   "subject": "freelancer:40852851",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.0,
+   "agent": "guard",
+   "subject": "freelancer:40852830",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.0,
+   "agent": "guard",
+   "subject": "freelancer:40852732",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.0,
+   "agent": "guard",
+   "subject": "freelancer:40855475",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.0,
+   "agent": "guard",
+   "subject": "freelancer:40855339",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.0,
+   "agent": "guard",
+   "subject": "freelancer:40855202",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.01,
+   "agent": "guard",
+   "subject": "freelancer:40855246",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [
+     "paid CAPTCHA solving for someone's scraper (against site terms)"
+    ],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.01,
+   "agent": "guard",
+   "subject": "freelancer:40855224",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.01,
+   "agent": "guard",
+   "subject": "freelancer:40855222",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.01,
+   "agent": "guard",
+   "subject": "freelancer:40855197",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.01,
+   "agent": "guard",
+   "subject": "freelancer:40855174",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.01,
+   "agent": "guard",
+   "subject": "freelancer:40855153",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.01,
+   "agent": "guard",
+   "subject": "freelancer:40855150",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.01,
+   "agent": "guard",
+   "subject": "freelancer:40855088",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.01,
+   "agent": "guard",
+   "subject": "freelancer:40855055",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.02,
+   "agent": "guard",
+   "subject": "freelancer:40849190",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.02,
+   "agent": "guard",
+   "subject": "freelancer:40854980",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.02,
+   "agent": "guard",
+   "subject": "freelancer:40854989",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.02,
+   "agent": "guard",
+   "subject": "freelancer:40852259",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.02,
+   "agent": "guard",
+   "subject": "freelancer:40854674",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.03,
+   "agent": "guard",
+   "subject": "freelancer:40854795",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.03,
+   "agent": "guard",
+   "subject": "freelancer:40854770",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.03,
+   "agent": "guard",
+   "subject": "freelancer:40854728",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.03,
+   "agent": "guard",
+   "subject": "freelancer:40854696",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.04,
+   "agent": "guard",
+   "subject": "freelancer:40854615",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.04,
+   "agent": "guard",
+   "subject": "freelancer:40854580",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.04,
+   "agent": "guard",
+   "subject": "freelancer:40854426",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.04,
+   "agent": "guard",
+   "subject": "freelancer:40854383",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.04,
+   "agent": "guard",
+   "subject": "freelancer:40854315",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.05,
+   "agent": "guard",
+   "subject": "freelancer:40854306",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.05,
+   "agent": "guard",
+   "subject": "freelancer:40854273",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.05,
+   "agent": "guard",
+   "subject": "freelancer:40854241",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.05,
+   "agent": "guard",
+   "subject": "freelancer:40855332",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.05,
+   "agent": "guard",
+   "subject": "freelancer:40855130",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.05,
+   "agent": "guard",
+   "subject": "freelancer:40855095",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.05,
+   "agent": "guard",
+   "subject": "freelancer:40855073",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.05,
+   "agent": "guard",
+   "subject": "freelancer:40854914",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.06,
+   "agent": "guard",
+   "subject": "freelancer:40854716",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.06,
+   "agent": "guard",
+   "subject": "freelancer:40854440",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.06,
+   "agent": "guard",
+   "subject": "freelancer:40854277",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.06,
+   "agent": "guard",
+   "subject": "freelancer:40854220",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.06,
+   "agent": "guard",
+   "subject": "freelancer:40854108",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.06,
+   "agent": "guard",
+   "subject": "freelancer:40853987",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.07,
+   "agent": "guard",
+   "subject": "freelancer:40853950",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.07,
+   "agent": "guard",
+   "subject": "freelancer:40853860",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.07,
+   "agent": "guard",
+   "subject": "freelancer:40853480",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.07,
+   "agent": "guard",
+   "subject": "freelancer:40853312",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.07,
+   "agent": "guard",
+   "subject": "freelancer:40855105",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.08,
+   "agent": "guard",
+   "subject": "freelancer:40854927",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.08,
+   "agent": "guard",
+   "subject": "freelancer:40854837",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.08,
+   "agent": "guard",
+   "subject": "freelancer:40850773",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.08,
+   "agent": "guard",
+   "subject": "freelancer:40854216",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.08,
+   "agent": "guard",
+   "subject": "freelancer:40853622",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.09,
+   "agent": "guard",
+   "subject": "freelancer:40853513",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.09,
+   "agent": "guard",
+   "subject": "freelancer:40853229",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.09,
+   "agent": "guard",
+   "subject": "freelancer:40853188",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.09,
+   "agent": "guard",
+   "subject": "superteam:b9bb7618-20a9-4df8-ac79-4f26be59709e",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [
+     "listing does not accept AI-agent submissions: a human must write and submit"
+    ],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.09,
+   "agent": "guard",
+   "subject": "superteam:6506004c-0442-4233-8af1-cf5e26919d71",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [
+     "listing does not accept AI-agent submissions: a human must write and submit"
+    ],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.09,
+   "agent": "guard",
+   "subject": "superteam:4a19829a-05ba-43ba-a55e-8f77ec989d6e",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [
+     "listing does not accept AI-agent submissions: a human must write and submit"
+    ],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.09,
+   "agent": "guard",
+   "subject": "superteam:b8818072-79a0-4dbf-9091-72d902907757",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [
+     "listing does not accept AI-agent submissions: a human must write and submit"
+    ],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "superteam:591423c3-bb3e-4f91-8ff0-69f163038ede",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [
+     "listing does not accept AI-agent submissions: a human must write and submit"
+    ],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31572",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31642",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31886",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31083",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:32071",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31644",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31893",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31571",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:32231",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:32026",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:30789",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31972",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31873",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:32161",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31480",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:31787",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:32060",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.1,
+   "agent": "guard",
+   "subject": "devpost:32309",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.46,
+   "agent": "matcher",
+   "subject": "freelancer:40855130",
+   "ms": null,
+   "data": {
+    "score": 90,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 29.59,
+    "bids": 8,
+    "age_h": 6.5,
+    "lang": "en",
+    "final": 52,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget is extremely low for a complex multi-level smart contract and Web3 frontend project, and Solidity is not listed in the candidate's strong skills.",
+    "risks": [
+     "Extremely low budget (~$30 for a full Web3 platform with 12 levels and NFTs)",
+     "Solidity smart contract development is missing from primary skills",
+     "Complex scope requiring BEP-20 integration, NFTs, and multi-level logic"
+    ],
+    "deliverable": "Incomplete or unfeasible smart contracts and frontend due to severe underbudgeting."
+   }
+  },
+  {
+   "t": 36.08,
+   "agent": "matcher",
+   "subject": "freelancer:40855095",
+   "ms": null,
+   "data": {
+    "score": 90,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 7,
+    "age_h": 6.9,
+    "lang": "en",
+    "final": 90,
+    "by": "features",
+    "llm_error": "gemini-2.5-flash-lite: HTTP 404"
+   }
+  },
+  {
+   "t": 40.23,
+   "agent": "matcher",
+   "subject": "freelancer:40852945",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "python",
+     "dashboard",
+     "data processing",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 16,
+    "age_h": 37.5,
+    "lang": "id",
+    "final": 88,
+    "by": "features+llm",
+    "llm_fit": 90,
+    "why": "The job requires data extraction, cleaning, and exploratory analysis with visual summaries, which perfectly matches the freelancer's strong Python, SQL, and dashboard skills.",
+    "risks": [
+     "High competition with 16 existing bids",
+     "Low budget for database extraction and interactive dashboard creation"
+    ],
+    "deliverable": "Cleaned dataset, analysis report with visualizations, and reproducible code/dashboard"
+   }
+  },
+  {
+   "t": 41.21,
+   "agent": "matcher",
+   "subject": "freelancer:40854440",
+   "ms": null,
+   "data": {
+    "score": 80,
+    "skills_hit": [
+     "dashboard",
+     "data processing",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 30,
+    "age_h": 15.3,
+    "lang": "id",
+    "final": 88,
+    "by": "features+llm",
+    "llm_fit": 95,
+    "why": "The project is a data-driven sales and customer dashboard in Indonesian, perfectly matching the freelancer's data dashboard skills, React/Laravel/Python stack, and native Indonesian language proficiency.",
+    "risks": [
+     "Vague requirements regarding data source integration",
+     "High competition with 30 existing bids"
+    ],
+    "deliverable": "A clean, informative sales performance dashboard and supporting reports."
+   }
+  },
+  {
+   "t": 42.21,
+   "agent": "matcher",
+   "subject": "freelancer:40853860",
+   "ms": null,
+   "data": {
+    "score": 80,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "javascript",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 55,
+    "age_h": 22.3,
+    "lang": "en",
+    "final": 40,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget is extremely low at approximately $17.75 for a database and edge caching optimization project.",
+    "risks": [
+     "Extremely low budget (less than $18)",
+     "Heavy competition with 55+ bids",
+     "Requires specific Cloudflare D1 and Astro production experience not central to the profile"
+    ],
+    "deliverable": "Optimized database queries, added indexes, and configured edge caching."
+   }
+  },
+  {
+   "t": 46.48,
+   "agent": "matcher",
+   "subject": "freelancer:40855405",
+   "ms": null,
+   "data": {
+    "score": 75,
+    "skills_hit": [
+     "python",
+     "data processing"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 3000.0,
+    "bids": 33,
+    "age_h": 2.2,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is strictly restricted to candidates based in the United States and requires residency there.",
+    "risks": [
+     "Location restriction: USA only",
+     "Requires video interview readiness",
+     "Role is primarily Data Science rather than full-stack development"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 47.44,
+   "agent": "matcher",
+   "subject": "freelancer:40854716",
+   "ms": null,
+   "data": {
+    "score": 75,
+    "skills_hit": [
+     "dashboard",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 32,
+    "age_h": 11.9,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires Tableau dashboard design and visual storytelling, but the freelancer's profile lacks Tableau skills.",
+    "risks": [
+     "No experience with Tableau listed in profile",
+     "High competition with 32 existing bids",
+     "Very low budget"
+    ],
+    "deliverable": "Tableau inventory dashboard layout and visualization enhancements"
+   }
+  },
+  {
+   "t": 49.87,
+   "agent": "matcher",
+   "subject": "freelancer:40854020",
+   "ms": null,
+   "data": {
+    "score": 74,
+    "skills_hit": [
+     "react",
+     "javascript",
+     "computer vision"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 35,
+    "age_h": 20.1,
+    "lang": "en",
+    "final": 47,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget of ~$17.75 is insultingly low for complex AR and computer vision work, and there are already 35 bids.",
+    "risks": [
+     "Extremely low budget (approx $18 USD)",
+     "High competition with 35 bids already",
+     "Complex computer vision and MediaPipe pose detection scope for peanuts"
+    ],
+    "deliverable": "Refined React web app with improved CPR/choking AR modules and session reporting."
+   }
+  },
+  {
+   "t": 50.67,
+   "agent": "matcher",
+   "subject": "freelancer:40854815",
+   "ms": null,
+   "data": {
+    "score": 73,
+    "skills_hit": [
+     "react",
+     "next.js",
+     "node"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 51,
+    "age_h": 10.7,
+    "lang": "en",
+    "final": 46,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget of ~$148 is ridiculously low for a massive multi-vendor B2B/B2C marketplace with complex tier-based pricing and vendor commissions.",
+    "risks": [
+     "Extremely low budget for a large-scale MVP scope",
+     "High competition with 51+ bids",
+     "Vague requirements for a full e-commerce ecosystem"
+    ],
+    "deliverable": "A partial or incomplete B2B/B2C e-commerce MVP codebase."
+   }
+  },
+  {
+   "t": 51.53,
+   "agent": "matcher",
+   "subject": "freelancer:40852486",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [
+     "python",
+     "data processing"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 3000.0,
+    "bids": 31,
+    "age_h": 45.0,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is strictly restricted to candidates based in the United States.",
+    "risks": [
+     "US-only location requirement",
+     "Role is focused on Data Science rather than full-stack development"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 52.88,
+   "agent": "matcher",
+   "subject": "freelancer:40852474",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [
+     "python",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 28,
+    "age_h": 45.2,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a formal manual accessibility audit by an IAAP-certified auditor (CPACC/WAS/CPWA) with certificate number and specific regulatory compliance experience, which the freelancer does not possess.",
+    "risks": [
+     "Lack of required IAAP certification",
+     "No formal experience with SEBI regulatory accessibility audits",
+     "Requirement to provide a signed compliance certificate/letter in BSE format"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 53.99,
+   "agent": "matcher",
+   "subject": "projects.co.id:096a1d",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 30.67,
+    "bids": 7,
+    "age_h": 22.9,
+    "lang": "id",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires writing civil servant selection exam (SKB CPNS) questions based on specific government job roles, which does not match the freelancer's software development and technical writing profile.",
+    "risks": [
+     "Requires specific domain knowledge of Indonesian civil servant (CPNS) exams",
+     "Prerequisite of having passed CPNS previously is not met by the freelancer",
+     "Budget is extremely low for question creation"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 57.49,
+   "agent": "matcher",
+   "subject": "projects.co.id:d3691d",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 368.1,
+    "bids": 9,
+    "age_h": 28.0,
+    "lang": "id",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a digital agency team to produce AI-themed selfie videos with talent and manage comprehensive SEO optimization for a blog and website over 60 days, which falls completely outside the freelancer's software development profile.",
+    "risks": [
+     "Requires video production and physical talent for selfies",
+     "Scope demands a digital agency, not a solo developer",
+     "Extensive SEO and content marketing work outside core skills"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 58.81,
+   "agent": "matcher",
+   "subject": "freelancer:40855534",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "python",
+     "fastapi",
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 3000.0,
+    "bids": 97,
+    "age_h": 0.1,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The role requires senior-level enterprise data platform engineering experience with SAP, Oracle, Kubernetes, and Temporal/Airflow, which exceeds the profile's background.",
+    "risks": [
+     "Lacks enterprise ERP integration experience (SAP, Oracle)",
+     "Missing required Kubernetes/GitOps/Terraform production depth",
+     "Full-time US time zone availability conflicts with profile constraints"
+    ],
+    "deliverable": "Enterprise data integration pipelines and lakehouse sync services"
+   }
+  },
+  {
+   "t": 73.33,
+   "agent": "matcher",
+   "subject": "freelancer:40855123",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "laravel",
+     "php",
+     "mysql",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 71,
+    "age_h": 6.6,
+    "lang": "en",
+    "final": 65,
+    "by": "features",
+    "llm_error": "gemini-2.5-flash-lite: HTTP 404"
+   }
+  },
+  {
+   "t": 91.85,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40855095",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "1200.0 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 124,
+      "fixes": [
+       "Remove generic phrasing",
+       "Add concrete reference to Solana token and launchpad analytics experience"
+      ]
+     },
+     {
+      "round": 1,
+      "words": 164,
+      "fixes": [
+       "Remove mention of Solana since the job requires BNB Chain.",
+       "Add a concrete plan for BNB Chain specific integrations like BEP-20 tokens and BNB wallets."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 153,
+      "fixes": [
+       "Remove AI-sounding introductory phrasing.",
+       "Add a specific mention of BNB Chain integration details.",
+       "Ensure the timeline aligns more closely with the small budget."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove AI-sounding introductory phrasing.",
+     "Add a specific mention of BNB Chain integration details.",
+     "Ensure the timeline aligns more closely with the small budget."
+    ]
+   }
+  },
+  {
+   "t": 110.37,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40852945",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "20 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "reviewer_error": "gemini-2.5-flash-lite: HTTP 404"
+     },
+     {
+      "round": 0,
+      "words": 100,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 131.26,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40854440",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "USD 350",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 106,
+      "fixes": [
+       "Remove AI-sounding opening and generic filler text.",
+       "Add concrete proof from the facts, such as dashboard experience from the launchpad analytics project.",
+       "Ensure the proposal addresses the specific business context of sales targets rather than generic steps."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 116,
+      "fixes": [
+       "The proposal is written in Indonesian, but the candidate's verified skills list English technical docs and notes native Indonesian. However, the job is in Indon",
+       "The project mentions token launchpad analytics dashboard, which is crypto/Web3 specific, whereas the job is a general sales and customer data dashboard (Dashboa"
+      ]
+     },
+     {
+      "round": 2,
+      "reviewer_error": "gemini-2.5-flash-lite: HTTP 404"
+     },
+     {
+      "round": 2,
+      "words": 112,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 146.51,
+   "agent": "writer",
+   "subject": "freelancer:40855123",
+   "ms": null,
+   "data": {
+    "status": "error",
+    "error": "gemini-2.5-flash-lite: HTTP 404",
+    "rounds": []
+   }
+  },
+  {
+   "t": 160.45,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40853177",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "800 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 118,
+      "fixes": [
+       "The job is looking for students to upload study notes, but the proposal relies on unrelated software engineering and coding experience (technical documentation,",
+       "The proposal lacks a concrete plan specifying what academic subjects or streams the candidate can actually provide notes for."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 122,
+      "fixes": [
+       "The job is for uploading study notes, but the facts list only software engineering and technical projects (Solana bot, analytics dashboard, MCP server, Python/Y",
+       "Remove claims about academic coursework and study notes since they are not supported by the facts.",
+       "Align the proposal with the candidate's actual technical background or decline the job since it does not match her skills."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 117,
+      "fixes": [
+       "The proposal applies for a low-budget academic note-uploading gig using a high-end software engineering background, making it a mismatch for the job requirement",
+       "Claims about being a student or having academic notes are not supported by the facts list.",
+       "The concrete plan is generic and does not explain the source of the high-quality notes requested by the client."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "The proposal applies for a low-budget academic note-uploading gig using a high-end software engineering background, making it a mismatch for the job requirement",
+     "Claims about being a student or having academic notes are not supported by the facts list.",
+     "The concrete plan is generic and does not explain the source of the high-quality notes requested by the client."
+    ]
+   }
+  }
+ ]
+}
