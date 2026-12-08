@@ -221,7 +221,7 @@ async function renderEvals() {
     <div class="stat"><div class="n">${pct(R.caught, R.n)}</div><div class="l">new scams blocked by rules alone</div></div>
     <div class="stat"><div class="n">${pct(R.caught_full, R.n)}</div><div class="l">blocked with the LLM layer</div></div>
     <div class="stat"><div class="n">${pct(R.flagged_full, R.n)}</div><div class="l">blocked or sent to a human</div></div>
-    <div class="stat"><div class="n">${F ? F.precision : L.precision}</div><div class="l">precision on real data (${F ? F.fp : L.fp} legit jobs wrongly blocked)</div></div>
+    <div class="stat"><div class="n">${Math.round(100 * (F ? F.precision : L.precision))}%</div><div class="l">precision on real data (${F ? F.fp : L.fp} legit jobs wrongly blocked)</div></div>
   </div>
   <article class="card"><h3>Red Team results by scam family</h3>
     <table style="width:100%;border-collapse:collapse;font-size:14px"><thead><tr style="text-align:left;color:var(--mute)"><th>Family</th><th>Rules</th><th>Rules + LLM</th></tr></thead><tbody>${fam}</tbody></table></article>
