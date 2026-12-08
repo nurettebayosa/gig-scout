@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Tests
-        run: pip install -q pytest && python -m pytest -q
+        run: pip install -q pytest httpx -r requirements.txt && python -m pytest -q
       - name: Run agents
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

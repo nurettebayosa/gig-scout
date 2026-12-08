@@ -89,3 +89,58 @@ def check_thread(body: Thread, request: Request):
     if limited(request, per_min=20):
         return JSONResponse({"error": "rate limited, try again in a minute"}, status_code=429)
     return analyse_thread([{"from": m.from_, "text": m.text} for m in body.messages])
+
+
+# ---------------------------------------------------------------- MCP (streamable HTTP, stateless JSON-RPC)
+MCP_TOOLS = [
+    {"name": "check_post", "description": "Check a freelance job post for scams and terms violations before replying. "
+     "Returns a verdict (allow/review/block) with reasons.",
+     "inputSchema": {"type": "object", "properties": {"text": {"type": "string", "description": "the job post"}},
+                     "required": ["text"]}},
+    {"name": "check_thread", "description": "Check a whole client chat for scam patterns that only show across turns "
+     "(build-their-code first, dodged pay questions, download links). Returns risk level and advice.",
+     "inputSchema": {"type": "object", "properties": {"messages": {"type": "array", "items": {"type": "object",
+                     "properties": {"from": {"type": "string", "enum": ["client", "me"]}, "text": {"type": "string"}},
+                     "required": ["from", "text"]}}}, "required": ["messages"]}},
+]
+
+
+def _mcp_result(rid, result):
+    return JSONResponse({"jsonrpc": "2.0", "id": rid, "result": result})
+
+
+@app.post("/mcp")
+async def mcp(request: Request):
+    try:
+        msg = await request.json()
+    except ValueError:
+        return JSONResponse({"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": "parse error"}}, status_code=400)
+    method, rid, params = msg.get("method"), msg.get("id"), msg.get("params") or {}
+    if rid is None:  # notification, e.g. notifications/initialized
+        return JSONResponse(None, status_code=202)
+    if method == "initialize":
+        return _mcp_result(rid, {"protocolVersion": params.get("protocolVersion", "2025-06-18"),
+                                 "capabilities": {"tools": {}}, "serverInfo": {"name": "gig-scout", "version": "1.0"}})
+    if method == "ping":
+        return _mcp_result(rid, {})
+    if method == "tools/list":
+        return _mcp_result(rid, {"tools": MCP_TOOLS})
+    if method == "tools/call":
+        if limited(request, per_min=20):
+            return _mcp_result(rid, {"isError": True, "content": [{"type": "text", "text": "rate limited, try again in a minute"}]})
+        name, args = params.get("name"), params.get("arguments") or {}
+        try:
+            if name == "check_post":
+                text = str(args.get("text", ""))[:8000]
+                out = guard({"title": text[:80], "description": text}, LLM(max_calls=2, min_gap_s=0.3))
+            elif name == "check_thread":
+                msgs = [{"from": "me" if m.get("from") == "me" else "client", "text": str(m.get("text", ""))[:4000]}
+                        for m in (args.get("messages") or [])[:60]]
+                out = analyse_thread(msgs)
+            else:
+                return JSONResponse({"jsonrpc": "2.0", "id": rid, "error": {"code": -32602, "message": f"unknown tool {name}"}})
+        except Exception as e:  # report tool failures to the calling agent instead of a 500
+            return _mcp_result(rid, {"isError": True, "content": [{"type": "text", "text": f"{type(e).__name__}: {e}"}]})
+        return _mcp_result(rid, {"content": [{"type": "text", "text": json.dumps(out, ensure_ascii=False)}],
+                                 "structuredContent": out})
+    return JSONResponse({"jsonrpc": "2.0", "id": rid, "error": {"code": -32601, "message": f"method not found: {method}"}})

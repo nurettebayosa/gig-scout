@@ -77,11 +77,21 @@ curl -X POST https://gig-scout-jet.vercel.app/api/check-thread -H "Content-Type:
                    {"from":"client","text":"download it here https://example.com/down.php?project=X"}]}'
 ```
 
+### Use it from any AI assistant (MCP)
+
+The Guard is also an MCP server, so an assistant can check a post or chat before it replies for you:
+
+```json
+{ "mcpServers": { "gig-scout": { "type": "http", "url": "https://gig-scout-jet.vercel.app/mcp" } } }
+```
+
+Tools: `check_post(text)` and `check_thread(messages)`.
+
 ## Run locally
 
 ```bash
 pip install -r requirements.txt pytest uvicorn
-python -m pytest -q                              # 21 tests, real scam messages as fixtures
+python -m pytest -q                              # 25 tests, real scam messages as fixtures
 GEMINI_API_KEY=... python -m gigscout.evals --redteam  # Guard report: labeled set + red team
 GEMINI_API_KEY=... python -m gigscout.orchestrator # one full run, writes public/data
 python -m gigscout.orchestrator --no-llm         # rules and features only, no key needed
