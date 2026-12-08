@@ -2,7 +2,7 @@
 
 Gig Scout is a team of agents that looks for paid freelance work and stops scams before anyone replies. It also drafts proposals for the jobs that fit, but a human reviews and sends every one.
 
-**Live:** https://gig-scout.vercel.app · **Runs:** every 6 hours on GitHub Actions · **Data:** [`public/data`](public/data)
+**Live:** https://gig-scout-jet.vercel.app · **Runs:** every 6 hours on GitHub Actions · **Data:** [`public/data`](public/data)
 
 ## Why
 
@@ -55,7 +55,7 @@ flowchart LR
 API:
 
 ```bash
-curl -X POST https://gig-scout.vercel.app/api/check-thread -H "Content-Type: application/json" \
+curl -X POST https://gig-scout-jet.vercel.app/api/check-thread -H "Content-Type: application/json" \
   -d '{"messages":[{"from":"client","text":"your first task is to build the app, after that we discuss budget"},
                    {"from":"me","text":"what rate do you have in mind?"},
                    {"from":"client","text":"download it here https://example.com/down.php?project=X"}]}'
