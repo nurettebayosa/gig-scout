@@ -50,10 +50,11 @@ flowchart LR
 
 | Test | Rules only | Rules + LLM |
 |---|---|---|
-| 21 fresh Red Team scams in 7 families the rules had never seen | 4 blocked (19%) | **20 blocked (95%), 21 of 21 blocked or sent to a human** |
+| 21 fresh Red Team scams in 7 families the rules had never seen, first run | 4 blocked (19%) | **20 blocked (95%), 21 of 21 blocked or sent to a human** |
+| The same test with new variants, latest run (8 Dec 2026) | 3 blocked (14%) | **21 blocked (100%)** |
 | 89 labeled real posts and messages (37 scams incl. 6 from Telegram job groups, 52 legit jobs) | 37/37 scams, 0 false blocks | 37/37 scams, **0 legit jobs blocked** |
 
-The labeled set was used to write the rules, so its rules-only score is optimistic. That is exactly why the Red Team exists: it measures the Guard on text the rules have never seen. Rules alone are brittle (19%), so the LLM layer reads intent. Rules stay the first layer because they are free, instant and explainable, and they keep working when the model is down.
+The labeled set was used to write the rules, so its rules-only score is optimistic. That is exactly why the Red Team exists: it measures the Guard on text the rules have never seen. Rules alone are brittle (14 to 19% across runs, because the variants change every day), so the LLM layer reads intent. Rules stay the first layer because they are free, instant and explainable, and they keep working when the model is down.
 
 ### Reliability
 
