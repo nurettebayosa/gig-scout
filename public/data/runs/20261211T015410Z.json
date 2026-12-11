@@ -1,0 +1,525 @@
+{
+ "summary": {
+  "run_at": "2026-12-11T01:54:10.764090+00:00",
+  "duration_s": 38.5,
+  "fetched": 187,
+  "new": 9,
+  "blocked": 0,
+  "misfit": 0,
+  "llm_calls": 19,
+  "llm_tokens": 13902,
+  "drafts": 1,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 111
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 8
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.72,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4714,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.35,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5344,
+   "data": {
+    "ok": true,
+    "jobs": 111
+   }
+  },
+  {
+   "t": 5.35,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5344,
+   "data": {
+    "ok": true,
+    "jobs": 8
+   }
+  },
+  {
+   "t": 5.35,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5344,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.35,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 187,
+    "new": 9
+   }
+  },
+  {
+   "t": 6.03,
+   "agent": "guard",
+   "subject": "freelancer:40860768",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard marketing gig for a crypto trading channel",
+     "LLM: No requests for upfront payments, wallet connections, or downloading malicious files",
+     "LLM: Low initial trial budget is common for minor marketing tasks"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 7.0,
+   "agent": "guard",
+   "subject": "freelancer:40860749",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard request for copywriting services for social media platforms",
+     "LLM: No suspicious links, file downloads, or attempts to move off-platform for scam purposes",
+     "LLM: No requests for upfront payments, fees, or sensitive credentials"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 7.88,
+   "agent": "guard",
+   "subject": "freelancer:40860694",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legit micro-task/data labeling job",
+     "LLM: No suspicious download links, escrow evasion, or malware vectors",
+     "LLM: Clear and reasonable task description"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 9.3,
+   "agent": "guard",
+   "subject": "freelancer:40860787",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate WordPress and LearnDash development project",
+     "LLM: Detailed technical scope involving standard plugins and custom features",
+     "LLM: No red flags such as malware downloads, upfront fees, or requests to move off-platform"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 9.3,
+   "agent": "guard",
+   "subject": "freelancer:40860766",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.3,
+   "agent": "guard",
+   "subject": "freelancer:40860731",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.3,
+   "agent": "guard",
+   "subject": "freelancer:40860723",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.3,
+   "agent": "guard",
+   "subject": "freelancer:40860697",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.3,
+   "agent": "guard",
+   "subject": "freelancer:40860794",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 10.53,
+   "agent": "matcher",
+   "subject": "freelancer:40860694",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 30.0,
+    "bids": 20,
+    "age_h": 1.8,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is a low-paying manual QA task (data labeling/image review) rather than a software development or data engineering job suited for a full-stack developer.",
+    "risks": [
+     "Extremely low pay ($10 for 600 images requiring careful inspection)",
+     "Manual data labeling work that underutilizes technical skills",
+     "High volume of repetitive tasks with strict error tolerances"
+    ],
+    "deliverable": "Manually reviewed and approved/declined AI product images via Telegram."
+   }
+  },
+  {
+   "t": 19.07,
+   "agent": "matcher",
+   "subject": "freelancer:40860794",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [
+     "dashboard",
+     "data processing",
+     "excel"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 187.5,
+    "bids": 51,
+    "age_h": 0.1,
+    "lang": "en",
+    "final": 68,
+    "by": "features+llm",
+    "llm_fit": 75,
+    "why": "The freelancer lists Excel and dashboards in their strong skills, making them capable of handling this spreadsheet task.",
+    "risks": [
+     "High competition with 51 bids already",
+     "Budget is on the lower side"
+    ],
+    "deliverable": "A comprehensive, interactive Excel dashboard visualizing sales and revenue data by product, customer, region, and time trends."
+   }
+  },
+  {
+   "t": 19.8,
+   "agent": "matcher",
+   "subject": "freelancer:40860749",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "copywriting"
+    ],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 30.0,
+    "bids": 16,
+    "age_h": 0.7,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires marketing copywriting for Telegram and TikTok, which diverges from the freelancer's technical full-stack and data development profile.",
+    "risks": [
+     "Low budget",
+     "High competition with 16 bids",
+     "Outside core technical expertise"
+    ],
+    "deliverable": "Promotional copy for Telegram and TikTok."
+   }
+  },
+  {
+   "t": 20.93,
+   "agent": "matcher",
+   "subject": "freelancer:40860766",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 115,
+    "age_h": 0.5,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job is a generic e-commerce consulting and guidance task rather than a technical development or data tool project.",
+    "risks": [
+     "Low fit for a full-stack developer profile specialized in Python and custom dashboards",
+     "High competition with 115 bids already",
+     "Vague scope focused on basic store setup and configuration"
+    ],
+    "deliverable": "A step-by-step guidance session or document for configuring an existing e-commerce store."
+   }
+  },
+  {
+   "t": 21.81,
+   "agent": "matcher",
+   "subject": "freelancer:40860731",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 15.0,
+    "bids": 89,
+    "age_h": 1.0,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job explicitly requires a U.S. developer and U.S. citizen, which the freelancer is not.",
+    "risks": [
+     "Geographic location requirement violation",
+     "Extremely low budget for troubleshooting"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 22.82,
+   "agent": "matcher",
+   "subject": "freelancer:40860697",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 16.2,
+    "bids": 131,
+    "age_h": 1.7,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires deep WordPress, LearnDash, and BuddyBoss training, while the freelancer's strong suit is Python, Laravel, and React full-stack development without a primary focus on WordPress administration.",
+    "risks": [
+     "Low budget (10-15 EUR/hr)",
+     "Extremely high competition with 131 bids",
+     "Requires specific expertise in WordPress, LearnDash, and BuddyBoss which is not prominent in the profile"
+    ],
+    "deliverable": "Live 1-on-1 tutoring sessions and a custom WordPress plugin development workflow guide."
+   }
+  },
+  {
+   "t": 24.0,
+   "agent": "matcher",
+   "subject": "freelancer:40860723",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 8.0,
+    "bids": 30,
+    "age_h": 1.2,
+    "lang": "en",
+    "final": 15,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is a graphic design job requiring logo creation, which is completely outside the freelancer's software development and data tool profile.",
+    "risks": [
+     "Outside core technical skillset",
+     "Low budget",
+     "High competition"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 25.47,
+   "agent": "matcher",
+   "subject": "freelancer:40860787",
+   "ms": null,
+   "data": {
+    "score": 25,
+    "skills_hit": [
+     "javascript",
+     "dashboard"
+    ],
+    "avoid_hit": [
+     "marketing",
+     "lead generation"
+    ],
+    "budget_usd": 810.0,
+    "bids": 34,
+    "age_h": 0.2,
+    "lang": "en",
+    "final": 12,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The project requires an advanced WordPress, WooCommerce, LearnDash, and BuddyBoss expert, which does not match the freelancer's tech stack centered around Python, Laravel, and React.",
+    "risks": [
+     "Stack mismatch (WordPress/LearnDash vs Python/Laravel)",
+     "Massive scope of 10 complex sub-projects for a low budget",
+     "High competition with 34 bids"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 26.28,
+   "agent": "matcher",
+   "subject": "freelancer:40860768",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [
+     "sales",
+     "marketing"
+    ],
+    "budget_usd": 15.0,
+    "bids": 6,
+    "age_h": 0.5,
+    "lang": "en",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires Telegram marketing and community growth expertise, which does not match the freelancer's technical development and coding profile.",
+    "risks": [
+     "Low budget for marketing efforts",
+     "Role is strictly marketing/growth rather than development",
+     "Lack of documented marketing portfolio in the freelancer profile"
+    ],
+    "deliverable": "Channel growth report and subscriber acquisition strategy"
+   }
+  },
+  {
+   "t": 38.17,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40860794",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "50.0 SGD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 108,
+      "fixes": [
+       "Remove AI-sounding phrasing and generic intro",
+       "Proposal is for Excel dashboard, but facts are about Solana, Python, YOLO, and Voice AI (total mismatch)",
+       "Do not claim advanced Excel skills as they are not supported by the facts list"
+      ]
+     },
+     {
+      "round": 1,
+      "words": 138,
+      "fixes": [
+       "Remove claims about Python development and analytics dashboards as they do not match the specific Excel dashboard requirements.",
+       "Add concrete proof of advanced Excel skills since none are mentioned in the facts.",
+       "Ensure the proposal directly addresses the Excel requirements instead of pivoting to software development experience."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 146,
+      "fixes": [
+       "Remove claims about Excel dashboard development since facts show software engineering and Python experience, not advanced Excel.",
+       "Align proposal with actual facts regarding Python and data handling rather than offering Excel services."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove claims about Excel dashboard development since facts show software engineering and Python experience, not advanced Excel.",
+     "Align proposal with actual facts regarding Python and data handling rather than offering Excel services."
+    ]
+   }
+  }
+ ]
+}
