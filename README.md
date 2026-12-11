@@ -59,7 +59,7 @@ The labeled set was used to write the rules, so its rules-only score is optimist
 ### Reliability
 
 - **One broken board never stops a run.** Scout errors and timeouts are recorded per source. You can see them on the dashboard's health line.
-- **Each run has an LLM budget.** `LLM_MAX_CALLS` defaults to 60, with a minimum gap between calls, retries with backoff on 429 and 5xx, and a fallback from `gemini-2.5-flash` to `gemini-2.5-flash-lite`. The expensive agents only see jobs that survived the cheaper ones.
+- **Each run has an LLM budget.** `LLM_MAX_CALLS` defaults to 60, with a minimum gap between calls, retries with backoff on 429 and 5xx, and a fallback from `gemini-2.5-flash` to `gemini-flash-lite-latest`. If the daily Red Team run fails, the last complete report stays on the dashboard, marked as stale. The expensive agents only see jobs that survived the cheaper ones.
 - **Structured outputs are validated.** JSON mode is used and required keys are checked. If the output is invalid, there is one repair attempt, then the agent gives up cleanly.
 - **Every decision is traced.** Each run writes `public/data/runs/<id>.json` with every agent step, its timing and its reason. The "Agent trace" tab shows it.
 - **No automatic sending.** Nothing is sent automatically to a client, platform or chat.
@@ -113,7 +113,7 @@ Any OpenAI-compatible endpoint works. Set `LLM_BASE_URL`, `LLM_API_KEY` and `LLM
 Everything in this repository (agents, prompts, rules, evals, dashboard) was written for this project in December 2026. It builds on:
 
 - [FastAPI](https://fastapi.tiangolo.com) and [Pydantic](https://docs.pydantic.dev) for the API, and the Python standard library for everything else (no LLM SDK)
-- [Google Gemini](https://ai.google.dev) models (`gemini-2.5-flash`, `gemini-2.5-flash-lite`) through their OpenAI-compatible endpoint
+- [Google Gemini](https://ai.google.dev) models (`gemini-2.5-flash`, with `gemini-flash-lite-latest` as fallback) through their OpenAI-compatible endpoint
 - Public listings from [Projects.co.id](https://projects.co.id), the [Freelancer.com API](https://developers.freelancer.com), the [Superteam Earn](https://superteam.fun/earn) listings API and the [Devpost](https://devpost.com/hackathons) hackathon API
 - [GitHub Actions](https://github.com/features/actions) for the scheduled runs and [Vercel](https://vercel.com) for hosting
 - Demo video: music from [Mixkit](https://mixkit.co) (free licence), narration by a synthetic voice
