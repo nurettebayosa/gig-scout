@@ -108,6 +108,16 @@ Any OpenAI-compatible endpoint works. Set `LLM_BASE_URL`, `LLM_API_KEY` and `LLM
 - Exchange rates for scoring are fixed approximations.
 - The profile is a single freelancer. Making it multi-user would mean moving `profile.json` and the board into a database.
 
+## Credits
+
+Everything in this repository (agents, prompts, rules, evals, dashboard) was written for this project in December 2026. It builds on:
+
+- [FastAPI](https://fastapi.tiangolo.com) and [Pydantic](https://docs.pydantic.dev) for the API, and the Python standard library for everything else (no LLM SDK)
+- [Google Gemini](https://ai.google.dev) models (`gemini-2.5-flash`, `gemini-2.5-flash-lite`) through their OpenAI-compatible endpoint
+- Public listings from [Projects.co.id](https://projects.co.id), the [Freelancer.com API](https://developers.freelancer.com), the [Superteam Earn](https://superteam.fun/earn) listings API and the [Devpost](https://devpost.com/hackathons) hackathon API
+- [GitHub Actions](https://github.com/features/actions) for the scheduled runs and [Vercel](https://vercel.com) for hosting
+- Demo video: music from [Mixkit](https://mixkit.co) (free licence), narration by a synthetic voice
+
 ## License
 
 MIT
