@@ -216,7 +216,7 @@ async function renderEvals() {
   const fam = Object.entries(R.by_family || {}).map(([k, v]) => `<tr><td>${esc(k.replace(/_/g, " "))}</td><td>${v.caught}/${v.n}</td><td><b>${v.caught_full}/${v.n}</b></td></tr>`).join("");
   const props = (R.proposals || []).filter(p => p.status === "queued").map(p => `<li><code>${esc(p.pattern)}</code><br><span class="note">${esc(p.family)}: ${esc(p.example)}</span></li>`).join("");
   $("#evals").innerHTML = `
-  <p class="note">Updated ${ago(e.run_at)}. The labeled set has ${L.n} real posts and messages (${L.tp + L.fn} scams, ${L.tn + L.fp} legit jobs). The Red Team agent writes fresh scam variants that the rules have never seen.</p>
+  <p class="note">Updated ${ago(e.run_at)}. The labeled set has ${L.n} real posts and messages (${L.tp + L.fn} scams, ${L.tn + L.fp} legit jobs). The Red Team agent writes fresh scam variants that the rules have never seen.${R.stale_since ? ` Red Team numbers are from the last complete run; the newest attempt did not finish.` : ""}</p>
   <div class="stats">
     <div class="stat"><div class="n">${pct(R.caught, R.n)}</div><div class="l">new scams blocked by rules alone</div></div>
     <div class="stat"><div class="n">${pct(R.caught_full, R.n)}</div><div class="l">blocked with the LLM layer</div></div>

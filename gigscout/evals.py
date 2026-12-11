@@ -55,7 +55,16 @@ def main():
     if a.redteam:
         llm = LLM()
         out["labeled_full"] = score(rows, llm)
-        out["redteam"] = attack(llm)
+        rt = attack(llm)
+        if "error" in rt:
+            # A failed attack (quota, model gone) must not wipe the last good report off the dashboard.
+            try:
+                prev = json.loads(Path(a.out).read_text(encoding="utf-8")).get("redteam") or {}
+            except (OSError, ValueError):
+                prev = {}
+            if "n" in prev:
+                rt = {**prev, "stale_since": out["run_at"], "last_error": rt["error"]}
+        out["redteam"] = rt
     out["labeled"] = out.get("labeled_full", out["labeled_rules"])
     Path(a.out).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     lab = out["labeled"]

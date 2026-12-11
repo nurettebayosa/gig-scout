@@ -28,7 +28,7 @@ class BudgetExceeded(LLMError):
 class LLM:
     base_url: str = os.environ.get("LLM_BASE_URL", "https://generativelanguage.googleapis.com/v1beta/openai/")
     api_key: str = os.environ.get("LLM_API_KEY") or os.environ.get("GEMINI_API_KEY", "")
-    models: tuple = tuple(os.environ.get("LLM_MODELS", "gemini-2.5-flash,gemini-2.5-flash-lite").split(","))
+    models: tuple = tuple(os.environ.get("LLM_MODELS", "gemini-2.5-flash,gemini-flash-lite-latest").split(","))
     max_calls: int = int(os.environ.get("LLM_MAX_CALLS", "60"))
     min_gap_s: float = float(os.environ.get("LLM_MIN_GAP_S", "1.0"))
     timeout_s: float = 45.0
