@@ -12,7 +12,7 @@
     "budget_max": 850000.0,
     "currency": "IDR",
     "posted_at": "2026-12-07T22:26:35+00:00",
-    "bids": 91,
+    "bids": 92,
     "tags": [
      "Copywriter",
      "Content Writer"
@@ -59,7 +59,7 @@
     "budget_max": 1500000.0,
     "currency": "IDR",
     "posted_at": "2026-12-07T22:26:16+00:00",
-    "bids": 144,
+    "bids": 148,
     "tags": [
      "Translation"
     ],
@@ -372,7 +372,7 @@
     "budget_max": 7000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-07T11:03:56+00:00",
-    "bids": 137,
+    "bids": 140,
     "tags": [
      "Java",
      "JavaScript",
@@ -512,7 +512,7 @@
     "budget_max": 7000000.0,
     "currency": "IDR",
     "posted_at": "2026-11-16T06:10:56+00:00",
-    "bids": 74,
+    "bids": 76,
     "tags": [
      "Graphic Design"
     ],
@@ -558,7 +558,7 @@
     "budget_max": 7000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-04T05:57:34+00:00",
-    "bids": 45,
+    "bids": 47,
     "tags": [
      "Adobe PhotoShop",
      "Adobe Illustrator"
@@ -1027,7 +1027,7 @@
     "budget_max": 5000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-06T06:04:14+00:00",
-    "bids": 55,
+    "bids": 56,
     "tags": [
      "Penetration Testing"
     ],
@@ -1302,7 +1302,7 @@
     "budget_max": 50001.0,
     "currency": "IDR",
     "posted_at": "2026-12-04T05:56:43+00:00",
-    "bids": 87,
+    "bids": 89,
     "tags": [
      "Social Media Marketing (SMM)",
      "Social Media"
@@ -1503,7 +1503,7 @@
     "budget_max": 200000.0,
     "currency": "IDR",
     "posted_at": "2026-12-03T21:35:34+00:00",
-    "bids": 92,
+    "bids": 95,
     "tags": [
      "Writing",
      "Copywriter",
@@ -1551,7 +1551,7 @@
     "budget_max": 300000.0,
     "currency": "IDR",
     "posted_at": "2026-12-03T21:33:58+00:00",
-    "bids": 45,
+    "bids": 46,
     "tags": [
      "Laravel Framework",
      "NodeJS",
@@ -1650,7 +1650,7 @@
     "budget_max": 120000.0,
     "currency": "IDR",
     "posted_at": "2026-12-03T02:37:17+00:00",
-    "bids": 115,
+    "bids": 120,
     "tags": [
      "3D Animation",
      "3D Rendering",
@@ -1815,7 +1815,7 @@
     "budget_max": 600000.0,
     "currency": "IDR",
     "posted_at": "2026-11-30T06:23:47+00:00",
-    "bids": 81,
+    "bids": 82,
     "tags": [
      "Internet Marketing",
      "Affiliate Marketing",
@@ -1911,7 +1911,7 @@
     "budget_max": 750000.0,
     "currency": "IDR",
     "posted_at": "2026-11-29T09:41:44+00:00",
-    "bids": 450,
+    "bids": 452,
     "tags": [
      "Web Programming",
      "Web Design"
@@ -8177,7 +8177,7 @@
     "budget_max": 13000,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 777,
+    "bids": 809,
     "tags": [
      "bounty"
     ],
@@ -8277,7 +8277,7 @@
     "budget_max": 350,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 335,
+    "bids": 347,
     "tags": [
      "bounty"
     ],
@@ -8327,7 +8327,7 @@
     "budget_max": 250,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 1230,
+    "bids": 1241,
     "tags": [
      "bounty"
     ],
@@ -8377,7 +8377,7 @@
     "budget_max": 500,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 43,
+    "bids": 44,
     "tags": [
      "bounty"
     ],
@@ -8429,7 +8429,7 @@
     "budget_max": 120000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 9814,
+    "bids": 9927,
     "tags": [
      "Machine Learning/AI",
      "Enterprise",
@@ -8523,7 +8523,7 @@
     "budget_max": 51000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 1039,
+    "bids": 1050,
     "tags": [
      "AR/VR",
      "Machine Learning/AI",
@@ -8570,7 +8570,7 @@
     "budget_max": 50000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 4768,
+    "bids": 4813,
     "tags": [
      "IoT",
      "Machine Learning/AI",
@@ -8712,7 +8712,7 @@
     "budget_max": 30000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 3487,
+    "bids": 3572,
     "tags": [
      "Machine Learning/AI",
      "Communication",
@@ -8759,7 +8759,7 @@
     "budget_max": 25000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 3076,
+    "bids": 3108,
     "tags": [
      "Databases",
      "Gaming",
@@ -8806,7 +8806,7 @@
     "budget_max": 15000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 788,
+    "bids": 795,
     "tags": [
      "Machine Learning/AI",
      "Open Ended",
@@ -8853,7 +8853,7 @@
     "budget_max": 10000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 5486,
+    "bids": 5543,
     "tags": [
      "Machine Learning/AI",
      "Web",
@@ -8900,7 +8900,7 @@
     "budget_max": 7800.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 2236,
+    "bids": 2259,
     "tags": [
      "Beginner Friendly",
      "Machine Learning/AI",
@@ -8947,7 +8947,7 @@
     "budget_max": 4500.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 1375,
+    "bids": 1377,
     "tags": [
      "Beginner Friendly",
      "Open Ended",
@@ -8994,7 +8994,7 @@
     "budget_max": 3000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 282,
+    "bids": 293,
     "tags": [
      "Quantum",
      "Beginner Friendly",
@@ -9041,7 +9041,7 @@
     "budget_max": 2930.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 179,
+    "bids": 186,
     "tags": [
      "Beginner Friendly",
      "Machine Learning/AI"
@@ -9087,7 +9087,7 @@
     "budget_max": 1000.0,
     "currency": "€",
     "posted_at": "",
-    "bids": 854,
+    "bids": 864,
     "tags": [
      "Low/No Code",
      "Machine Learning/AI",
@@ -9134,7 +9134,7 @@
     "budget_max": 1050.0,
     "currency": "$CAD",
     "posted_at": "",
-    "bids": 1423,
+    "bids": 1433,
     "tags": [
      "Beginner Friendly",
      "IoT",
@@ -13188,7 +13188,7 @@
     "budget_max": 1000,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 61,
+    "bids": 64,
     "tags": [
      "bounty"
     ],
@@ -13245,7 +13245,7 @@
     "budget_max": 46000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 2880,
+    "bids": 2898,
     "tags": [
      "Lifehacks",
      "Machine Learning/AI",
@@ -13292,7 +13292,7 @@
     "budget_max": 5000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 314,
+    "bids": 326,
     "tags": [
      "AR/VR",
      "Beginner Friendly",
@@ -13385,7 +13385,7 @@
     "budget_max": 100001.0,
     "currency": "IDR",
     "posted_at": "2026-12-09T06:44:25+00:00",
-    "bids": 42,
+    "bids": 43,
     "tags": [
      "Data Entry"
     ],
@@ -13478,7 +13478,7 @@
     "budget_max": 1500000.0,
     "currency": "IDR",
     "posted_at": "2026-12-09T03:21:57+00:00",
-    "bids": 3,
+    "bids": 4,
     "tags": [
      "Business Service",
      "Website"
@@ -13624,7 +13624,7 @@
     "budget_max": 300000.0,
     "currency": "IDR",
     "posted_at": "2026-12-09T00:01:22+00:00",
-    "bids": 37,
+    "bids": 40,
     "tags": [
      "Data Entry",
      "iPhone/iOS"
@@ -16745,7 +16745,7 @@
     "budget_max": 1000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 24,
+    "bids": 25,
     "tags": [
      "Machine Learning/AI"
     ],
@@ -17598,7 +17598,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-09T17:04:13+00:00",
-    "bids": 142,
+    "bids": 167,
     "tags": [
      "PHP",
      "JavaScript",
@@ -19475,7 +19475,7 @@
     "budget_max": 12000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-10T06:18:29+00:00",
-    "bids": 90,
+    "bids": 93,
     "tags": [
      "MySQL",
      "JavaScript",
@@ -21666,7 +21666,7 @@
     "budget_max": 3000.0,
     "currency": "USD",
     "posted_at": "2026-12-10T08:29:00+00:00",
-    "bids": 498,
+    "bids": 517,
     "tags": [
      "Website Design",
      "CSS",
@@ -22826,7 +22826,7 @@
     "budget_max": 3260.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 495,
+    "bids": 509,
     "tags": [
      "Education",
      "Beginner Friendly",
@@ -25793,7 +25793,7 @@
     "budget_max": 1000,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 338,
+    "bids": 363,
     "tags": [
      "bounty"
     ],
@@ -26650,7 +26650,7 @@
     "budget_max": 150000.0,
     "currency": "INR",
     "posted_at": "2026-12-11T14:50:02+00:00",
-    "bids": 68,
+    "bids": 69,
     "tags": [
      "Python",
      "Statistics",
@@ -26784,7 +26784,7 @@
     "budget_max": 10000.0,
     "currency": "USD",
     "posted_at": "2026-12-11T13:26:38+00:00",
-    "bids": 179,
+    "bids": 180,
     "tags": [
      "PHP",
      "Python",
@@ -26968,7 +26968,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-11T06:44:01+00:00",
-    "bids": 65,
+    "bids": 67,
     "tags": [
      "Python",
      "Data Processing",
@@ -27067,7 +27067,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-11T04:59:20+00:00",
-    "bids": 42,
+    "bids": 43,
     "tags": [
      "SQL",
      "Statistical Analysis",
@@ -27128,7 +27128,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-11T04:45:48+00:00",
-    "bids": 65,
+    "bids": 66,
     "tags": [
      "Python",
      "Django",
@@ -27199,7 +27199,7 @@
     "budget_max": 1250.0,
     "currency": "INR",
     "posted_at": "2026-12-11T04:05:30+00:00",
-    "bids": 114,
+    "bids": 116,
     "tags": [
      "PHP",
      "Java",
@@ -27357,7 +27357,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-11T04:29:15+00:00",
-    "bids": 176,
+    "bids": 178,
     "tags": [
      "PHP",
      "Website Design",
@@ -27418,7 +27418,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-11T14:21:25+00:00",
-    "bids": 129,
+    "bids": 131,
     "tags": [
      "PHP",
      "JavaScript",
@@ -27598,7 +27598,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-11T07:13:29+00:00",
-    "bids": 155,
+    "bids": 157,
     "tags": [
      "PHP",
      "Website Design",
@@ -27657,7 +27657,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-11T04:35:14+00:00",
-    "bids": 205,
+    "bids": 208,
     "tags": [
      "PHP",
      "JavaScript",
@@ -27959,7 +27959,7 @@
     "budget_max": 100.0,
     "currency": "USD",
     "posted_at": "2026-12-11T14:21:20+00:00",
-    "bids": 114,
+    "bids": 118,
     "tags": [
      "Accounting",
      "Excel",
@@ -28023,7 +28023,7 @@
     "budget_max": 250.0,
     "currency": "EUR",
     "posted_at": "2026-12-11T14:16:18+00:00",
-    "bids": 357,
+    "bids": 362,
     "tags": [
      "PHP",
      "Website Design",
@@ -28514,7 +28514,7 @@
     "budget_max": 250.0,
     "currency": "EUR",
     "posted_at": "2026-12-11T07:01:29+00:00",
-    "bids": 82,
+    "bids": 83,
     "tags": [
      "Internet Marketing",
      "SEO",
@@ -28626,7 +28626,7 @@
     "budget_max": 500.0,
     "currency": "INR",
     "posted_at": "2026-12-11T06:35:11+00:00",
-    "bids": 101,
+    "bids": 111,
     "tags": [
      "Java",
      "JavaScript",
@@ -29188,7 +29188,7 @@
     "budget_max": 8.0,
     "currency": "USD",
     "posted_at": "2026-12-11T13:07:22+00:00",
-    "bids": 120,
+    "bids": 121,
     "tags": [
      "Mobile App Development",
      "C++ Programming",
@@ -29244,7 +29244,7 @@
     "budget_max": 400.0,
     "currency": "INR",
     "posted_at": "2026-12-11T11:27:37+00:00",
-    "bids": 56,
+    "bids": 60,
     "tags": [
      "Testing / QA",
      "Software Testing",
@@ -29477,7 +29477,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-11T23:15:50+00:00",
-    "bids": 226,
+    "bids": 242,
     "tags": [
      "PHP",
      "Java",
@@ -29537,7 +29537,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-11T16:17:22+00:00",
-    "bids": 49,
+    "bids": 50,
     "tags": [
      "Python",
      "Node.js",
@@ -29606,7 +29606,7 @@
     "budget_max": 750.0,
     "currency": "CAD",
     "posted_at": "2026-12-11T21:26:07+00:00",
-    "bids": 398,
+    "bids": 412,
     "tags": [
      "PHP",
      "JavaScript",
@@ -29784,7 +29784,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-11T17:01:14+00:00",
-    "bids": 66,
+    "bids": 67,
     "tags": [
      "PHP",
      "Mobile App Development",
@@ -29883,7 +29883,7 @@
     "budget_max": 1250.0,
     "currency": "INR",
     "posted_at": "2026-12-11T22:00:19+00:00",
-    "bids": 68,
+    "bids": 69,
     "tags": [
      "PHP",
      "Website Design",
@@ -29947,7 +29947,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-11T20:13:57+00:00",
-    "bids": 195,
+    "bids": 200,
     "tags": [
      "Graphic Design",
      "Mobile App Development",
@@ -30007,7 +30007,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-11T20:09:10+00:00",
-    "bids": 11,
+    "bids": 12,
     "tags": [
      "C Programming",
      "Python",
@@ -30072,7 +30072,7 @@
     "budget_max": 250.0,
     "currency": "CAD",
     "posted_at": "2026-12-11T17:37:42+00:00",
-    "bids": 96,
+    "bids": 99,
     "tags": [
      "C# Programming",
      "Financial Markets",
@@ -30139,7 +30139,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-11T16:10:39+00:00",
-    "bids": 34,
+    "bids": 35,
     "tags": [
      "Internet Marketing",
      "SEO",
@@ -30767,7 +30767,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-11T16:51:48+00:00",
-    "bids": 105,
+    "bids": 107,
     "tags": [
      "UX / User Experience",
      "MVP Development"
@@ -31046,7 +31046,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-11T23:15:18+00:00",
-    "bids": 70,
+    "bids": 73,
     "tags": [
      "Internet Marketing",
      "SEO",
@@ -31170,7 +31170,7 @@
     "budget_max": 30.0,
     "currency": "USD",
     "posted_at": "2026-12-11T16:25:58+00:00",
-    "bids": 148,
+    "bids": 150,
     "tags": [
      "PHP",
      "Website Design",
@@ -31230,7 +31230,7 @@
     "budget_max": 750.0,
     "currency": "GBP",
     "posted_at": "2026-12-11T15:57:44+00:00",
-    "bids": 175,
+    "bids": 176,
     "tags": [
      "Mobile App Development",
      "iPhone",
@@ -31283,7 +31283,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-11T15:21:27+00:00",
-    "bids": 377,
+    "bids": 379,
     "tags": [
      "PHP",
      "Website Design",
@@ -31329,7 +31329,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-11T19:17:17+00:00",
-    "bids": 128,
+    "bids": 130,
     "tags": [
      "Mobile App Development",
      "User Interface / IA",
@@ -31522,7 +31522,7 @@
     "budget_max": 5000.0,
     "currency": "INR",
     "posted_at": "2026-12-11T19:03:24+00:00",
-    "bids": 78,
+    "bids": 80,
     "tags": [
      "PHP",
      "WordPress",
@@ -31586,7 +31586,7 @@
     "budget_max": 2000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-12T05:12:28+00:00",
-    "bids": 28,
+    "bids": 38,
     "tags": [
      "Microsoft Word",
      "Microsoft Excel"
@@ -31648,7 +31648,7 @@
     "budget_max": 25.0,
     "currency": "USD",
     "posted_at": "2026-12-12T14:07:00+00:00",
-    "bids": 31,
+    "bids": 42,
     "tags": [
      "PHP",
      "JavaScript",
@@ -31712,7 +31712,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-12T13:36:46+00:00",
-    "bids": 191,
+    "bids": 248,
     "tags": [
      "PHP",
      "JavaScript",
@@ -31773,7 +31773,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T12:09:23+00:00",
-    "bids": 5,
+    "bids": 7,
     "tags": [
      "Python",
      "SQL",
@@ -31836,7 +31836,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T09:33:57+00:00",
-    "bids": 15,
+    "bids": 18,
     "tags": [
      "Internet Marketing",
      "SEO",
@@ -31895,7 +31895,7 @@
     "budget_max": 2500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T07:26:34+00:00",
-    "bids": 18,
+    "bids": 19,
     "tags": [
      "Python",
      "SQL",
@@ -31957,7 +31957,7 @@
     "budget_max": 30.0,
     "currency": "USD",
     "posted_at": "2026-12-12T01:50:10+00:00",
-    "bids": 130,
+    "bids": 134,
     "tags": [
      "PHP",
      "Website Design",
@@ -32018,7 +32018,7 @@
     "budget_max": 30.0,
     "currency": "USD",
     "posted_at": "2026-12-12T01:49:12+00:00",
-    "bids": 112,
+    "bids": 119,
     "tags": [
      "PHP",
      "Website Design",
@@ -32196,7 +32196,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T06:28:19+00:00",
-    "bids": 71,
+    "bids": 72,
     "tags": [
      "PHP",
      "Mobile App Development",
@@ -32259,7 +32259,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T12:25:34+00:00",
-    "bids": 13,
+    "bids": 17,
     "tags": [
      "Illustrator",
      "Ghostwriting",
@@ -32318,7 +32318,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T10:04:52+00:00",
-    "bids": 19,
+    "bids": 22,
     "tags": [
      "Internet Marketing",
      "SEO",
@@ -32378,7 +32378,7 @@
     "budget_max": 50.0,
     "currency": "USD",
     "posted_at": "2026-12-12T09:44:55+00:00",
-    "bids": 58,
+    "bids": 67,
     "tags": [
      "Compliance",
      "OAuth",
@@ -32446,7 +32446,7 @@
     "budget_max": 50.0,
     "currency": "USD",
     "posted_at": "2026-12-12T07:19:31+00:00",
-    "bids": 6,
+    "bids": 7,
     "tags": [
      "Content Writing",
      "Social Media Marketing",
@@ -32489,7 +32489,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T14:31:37+00:00",
-    "bids": 33,
+    "bids": 52,
     "tags": [
      "Windows Desktop",
      "C# Programming",
@@ -32558,7 +32558,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-12T14:22:33+00:00",
-    "bids": 132,
+    "bids": 175,
     "tags": [
      "Website Design",
      "Shopping Cart Integration",
@@ -32609,7 +32609,7 @@
     "budget_max": 400.0,
     "currency": "INR",
     "posted_at": "2026-12-12T14:15:20+00:00",
-    "bids": 16,
+    "bids": 25,
     "tags": [
      "Python",
      "Software Architecture",
@@ -32665,7 +32665,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T13:37:05+00:00",
-    "bids": 74,
+    "bids": 91,
     "tags": [
      "PHP",
      "Website Design",
@@ -32718,7 +32718,7 @@
     "budget_max": 750.0,
     "currency": "AUD",
     "posted_at": "2026-12-12T12:12:24+00:00",
-    "bids": 253,
+    "bids": 284,
     "tags": [
      "PHP",
      "Website Design",
@@ -32776,7 +32776,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T11:54:11+00:00",
-    "bids": 74,
+    "bids": 85,
     "tags": [
      "PHP",
      "Website Design",
@@ -32845,7 +32845,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-12T10:30:03+00:00",
-    "bids": 19,
+    "bids": 20,
     "tags": [
      "Mobile App Development",
      "Market Research",
@@ -32906,7 +32906,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-12T10:27:05+00:00",
-    "bids": 106,
+    "bids": 119,
     "tags": [
      "Website Design",
      "Graphic Design",
@@ -32957,7 +32957,7 @@
     "budget_max": 25000.0,
     "currency": "INR",
     "posted_at": "2026-12-12T09:41:28+00:00",
-    "bids": 72,
+    "bids": 76,
     "tags": [
      "PHP",
      "Python",
@@ -33057,7 +33057,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T08:59:09+00:00",
-    "bids": 90,
+    "bids": 102,
     "tags": [
      "PHP",
      "Website Design",
@@ -33116,7 +33116,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T08:59:09+00:00",
-    "bids": 103,
+    "bids": 111,
     "tags": [
      "PHP",
      "Website Design",
@@ -33511,7 +33511,7 @@
     "budget_max": 3000.0,
     "currency": "AUD",
     "posted_at": "2026-12-12T02:44:16+00:00",
-    "bids": 222,
+    "bids": 235,
     "tags": [
      "PHP",
      "Website Design",
@@ -33848,7 +33848,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T12:16:04+00:00",
-    "bids": 70,
+    "bids": 77,
     "tags": [
      "PHP",
      "SEO",
@@ -33912,7 +33912,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T10:11:43+00:00",
-    "bids": 48,
+    "bids": 55,
     "tags": [
      "PHP",
      "Website Design",
@@ -33978,7 +33978,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T09:57:59+00:00",
-    "bids": 35,
+    "bids": 34,
     "tags": [
      "PHP",
      "JavaScript",
@@ -34070,7 +34070,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T04:59:59+00:00",
-    "bids": 70,
+    "bids": 71,
     "tags": [
      "Web Security",
      "SEO",
@@ -34131,7 +34131,7 @@
     "budget_max": 750.0,
     "currency": "CAD",
     "posted_at": "2026-12-12T02:10:42+00:00",
-    "bids": 237,
+    "bids": 251,
     "tags": [
      "PostgreSQL",
      "Database Management",
@@ -34189,7 +34189,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T02:08:37+00:00",
-    "bids": 96,
+    "bids": 103,
     "tags": [
      "PHP",
      "Mobile App Development",
@@ -34253,7 +34253,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-12T14:20:08+00:00",
-    "bids": 14,
+    "bids": 20,
     "tags": [
      "Project Management",
      "PDF",
@@ -34328,7 +34328,7 @@
     "budget_max": 400.0,
     "currency": "INR",
     "posted_at": "2026-12-12T06:55:40+00:00",
-    "bids": 12,
+    "bids": 17,
     "tags": [
      "Accounting",
      "Freelance",
@@ -34368,7 +34368,1749 @@
     "by": "features"
    },
    "draft": null
+  },
+  "freelancer:40863574": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863574",
+    "title": "LLM Data Annotation Specialist Needed",
+    "url": "https://www.freelancer.com/projects/data-annotation/LLM-Data-Annotation-Specialist-Needed",
+    "description": "I’m ready to expand our large-language-model program and need a subject-matter expert who can take ownership of several core stages in the pipeline. Day to day, you will be:\n\n• Performing meticulous data annotation and labeling that meets our internal consistency checks\n• Creating clean, diverse training datasets that follow provided schema and privacy guidelines\n• Producing clear written documentation and task-specific guidelines; light accounting or admin updates that log progress, hours, and dataset statistics\n\nThe work calls for sharp logical reasoning, strong analytical thinking, and polished written English. Prior hands-on experience with data annotation, AI training, LLM evaluation, or similar projects is essential; I’ll ask to see concrete examples or references. A bachelor’s degree in Computer Science, IT, or a closely related field is required.\n\nTools you’re likely to touch include Python, CSV/JSON editors, basic SQL, and annotation platforms such as Label Studio or Prodigy—feel free to mention any others you excel in.\n\nAvailability is key: please outline the number of hours you can commit per week and any time-zone constraints. If this aligns with your background and schedule, attach your CV or portfolio and let me know when you can start.",
+    "budget_min": 250.0,
+    "budget_max": 750.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T21:30:21+00:00",
+    "bids": 64,
+    "tags": [
+     "Python",
+     "Statistics",
+     "Statistical Analysis",
+     "SPSS Statistics",
+     "Data Management",
+     "Large Language Model",
+     "Data Annotation",
+     "Data Labeling"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863574"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard professional job posting for LLM data annotation",
+     "LLM: Requests standard qualifications like CV, portfolio, and relevant experience",
+     "LLM: No suspicious links, downloads, escrow evasion, or upfront fees requested"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   },
+   "match": {
+    "score": 59,
+    "skills_hit": [
+     "python",
+     "excel",
+     "llm"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 64,
+    "age_h": 0.9,
+    "lang": "en",
+    "final": 44,
+    "by": "features+llm",
+    "llm_fit": 30,
+    "why": "The freelancer has Python and technical writing skills, but data annotation is not a primary focus of their profile and the high competition lowers the practical fit.",
+    "risks": [
+     "High number of existing bids (64)",
+     "Strict requirement for prior professional data annotation experience",
+     "Requires a bachelor's degree in CS/IT which is not explicitly stated in the profile facts"
+    ],
+    "deliverable": "Annotated datasets, training data schemas, and progress documentation"
+   },
+   "draft": null
+  },
+  "freelancer:40863522": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863522",
+    "title": "Quantitative Trading Strategy with Backtesting and Live Broker Integration for the Indian Market",
+    "url": "https://www.freelancer.com/projects/cplusplus-programming/Quantitative-Trading-Strategy-with",
+    "description": "I am an experienced Indian stock market trader with an MBA in Finance, looking for an experienced Python quantitative developer to build a modular, broker-independent algorithmic trading and back testing platform for Indian financial markets.\n\nThe objective is to develop a systematic trading platform capable of researching, back testing, validating, paper trading and eventually executing multiple quantitative trading strategies based on prevailing market conditions.\n\nThe platform should support strategy development, automated market regime classification, dynamic strategy selection, portfolio-level risk management, historical data management, broker API integration and real-time monitoring.\n\nI will provide trading concepts, selected strategy rules and functional requirements. The developer is expected to contribute quantitative research, mathematical modelling, robust software engineering and realistic backtesting expertise.\n\nInitial development will focus on NSE equities and indices, with future expansion into futures, options and MCX commodities.\n\nThe preferred broker is FYERS/Zerodha/Sahi with provision for additional brokers through a common interface.\n\nDevelopment will be milestone-based. The first milestone will involve one strategy, historical data integration, a reproducible backtest and a detailed performance report. Further development will depend on successful technical validation.\n\nComplete source code, documentation, deployment support and knowledge transfer are mandatory.\n\nDevelopers with demonstrated experience in Indian markets, quantitative finance, Python, broker APIs and production trading systems are preferred.\n\nPlease submit your proposed architecture, relevant experience, sample reports, development timeline, milestone-wise quotation and recurring operating costs.\n\nApplications promising guaranteed trading profits will not be considered.. The timeline is flexible, within 15 to 30 days.",
+    "budget_min": 10.0,
+    "budget_max": 20.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T20:23:12+00:00",
+    "bids": 21,
+    "tags": [
+     "Software Testing",
+     "MySQL"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863522"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 80,
+    "skills_hit": [
+     "python",
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 20.0,
+    "bids": 21,
+    "age_h": 2.0,
+    "lang": "en",
+    "final": 50,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires complex quantitative finance and Indian market broker integrations (Zerodha/Fyers) which fall outside the freelancer's specific experience profile, and the budget is extremely low for the massive scope requested.",
+    "risks": [
+     "Extremely low budget ($10-$20) for a complex trading platform",
+     "No prior experience with Indian market broker APIs (Zerodha/Fyers) listed in profile",
+     "Requires advanced quantitative finance and mathematical modeling expertise"
+    ],
+    "deliverable": "Modular algorithmic trading platform with backtesting and broker integration"
+   },
+   "draft": null
+  },
+  "freelancer:40863387": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863387",
+    "title": "Full-Stack & Mobile Developers - AMERICAN CITIZENS ONLY",
+    "url": "https://www.freelancer.com/projects/full-stack-development/Full-Stack-Mobile-Developers",
+    "description": "SEEKING HIGHLY MOTIVATED US DEVELOPERS / AMERICAN CITIZENS ONLY! Full-Stack and Mobile Developers needed for Back-end, Front-end, and Mobile development. We are seeking U.S. developers who have strong skills in PHP, Python, Java, Javascript, React, Vue.js, Typescript and Flutter. Both Web application and Mobile application development work available. Must have excellent command of Linux, SQL, and Git. A note regarding AI: We run our own in-house AI. We strongly believe that modern AI tools can exponentially increase productivity. However, we require our devs to have strong foundational skills and experience so that they can have the discernment of WHEN and HOW to use the AI, rather than blindly relying on AI to generate code and blindly deploying AI-generated code. NO VIBE-CODERS. No slackers, no agencies, no middlemen, no \"teams\". Please be the person you claim to be, and please be the individual who proposes to do the work. Serious candidates only. Computer Science / Engineering degree preferred. FLORIDA / NEW YORK / East Coast residents preferred. AMERICAN CITIZENS ONLY!  We are a LINUX shop. Please be a Mac or Linux user for your personal machine. NO WINDOWS USERS. You must be able to connect to our Linux servers and ready to hit the ground running with no issues. You must be motivated, enthusiastic, and ready to get to work. Must be willing to have brief 20-minute VIDEO interview. Be ready to bring your A-game!",
+    "budget_min": 25.0,
+    "budget_max": 40.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T17:56:01+00:00",
+    "bids": 126,
+    "tags": [
+     "PHP",
+     "JavaScript",
+     "Python",
+     "Linux",
+     "Mobile App Development",
+     "SQL",
+     "Typescript",
+     "Full Stack Development"
+    ],
+    "client": {
+     "language": "en",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40863387"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard job post seeking US-based developers with common technical skills.",
+     "LLM: Requests a normal video interview.",
+     "LLM: No suspicious requests for malware execution, advance fees, off-platform escrow evasion, or account credentials."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 50,
+    "skills_hit": [
+     "python",
+     "php",
+     "react",
+     "javascript",
+     "typescript",
+     "flutter"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 40.0,
+    "bids": 126,
+    "age_h": 4.5,
+    "lang": "en",
+    "final": 25,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job strictly requires American citizenship, which the freelancer does not possess.",
+    "risks": [
+     "Strict American citizenship requirement",
+     "Geographic preference mismatch"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "freelancer:40863315": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863315",
+    "title": "Development of ORTHO-DECISION – AI-Powered Orthodontic Treatment Planning Software",
+    "url": "https://www.freelancer.com/projects/python/Development-ORTHO-DECISION-Powered",
+    "description": "# Project Title: Development of ORTHO-DECISION – AI-Powered Orthodontic Treatment Planning Software\n\n## Project Description\n\nI am looking for a skilled software developer to develop a prototype of **ORTHO-DECISION**, an AI-assisted orthodontic case analysis and treatment-planning application.\n\nThe software is intended for orthodontic postgraduate residents and practising orthodontists. Its purpose is to help clinicians analyse complex orthodontic cases, identify relevant scientific literature and compare possible treatment approaches.\n\n## Core Features Required\n\n1. **Patient Registration:** Enter patient details such as name/ID, age, sex and examination date.\n\n2. **Clinical Examination:** Structured data-entry forms for overjet, overbite, right and left molar relationships, canine relationships, incisor classification, crowding, spacing, dental findings, facial profile, soft-tissue findings and other clinical observations. Include searchable dropdowns and custom text entry.\n\n3. **Radiographic Records:** Upload OPG and lateral cephalogram images, with optional clinical photograph uploads.\n\n4. **Cephalometric Analysis:** Manual entry of measurements based on our college's Composite Cephalometric Analysis I–IV, with reference norms and preliminary interpretations.\n\n5. **AI-Based Problem List:** Analyse the entered clinical and cephalometric findings and generate a structured problem list covering skeletal, dentoalveolar, soft-tissue, functional and other findings. The clinician must be able to edit, add or remove findings before approval.\n\n6. **Scientific Literature Search:** Search for relevant orthodontic publications, similar clinical cases, case reports, clinical studies and systematic reviews using Google Scholar and scholarly sources such as PubMed, Europe PMC, OpenAlex and Crossref.\n\n7. **AI Literature Screening:** Assess article relevance, display abstracts and allow the clinician to accept or reject papers. Retrieve and analyse eligible open-access full-text articles where available.\n\n8. **Treatment Planning:** Generate up to three possible treatment approaches based on the approved patient findings and selected literature. Explain the rationale, advantages, disadvantages, biomechanics and supporting evidence for each option.\n\n9. **Comparative Analysis:** Compare the three approaches and identify the comparatively better-supported option, explaining the reasoning and limitations of the available evidence.\n\n10. **Final Report:** Generate a downloadable report containing patient details, clinical findings, approved problem list, literature references, treatment alternatives, comparative analysis and preferred-option rationale.\n\n## Technology Preference\n\n- Python\n- Streamlit or an equivalent simple web framework\n- Claude API or another suitable AI API\n- PubMed and other scholarly APIs\n- SQLite or an equivalent database\n- PDF report generation\n\nI am open to suggestions regarding the most cost-effective and practical technology stack.\n\n## Important Scope Limitations\n\nThis is an initial prototype. Automated cephalometric landmark detection, automatic OPG interpretation, 3D cast analysis, space analysis, treatment simulation and subscription/payment systems are not required in this version.\n\nThe software must function as a clinician-supervised decision-support tool, not an autonomous diagnostic or prescribing system.\n\n## Expected Deliverable\n\nA working, user-friendly prototype with complete source code, database structure, setup instructions and documentation. The project should be modular so that additional orthodontic features can be incorporated in future versions.\n\nPlease share relevant experience in Python, AI API integration, literature retrieval and application development.",
+    "budget_min": 1500.0,
+    "budget_max": 12500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T16:51:08+00:00",
+    "bids": 42,
+    "tags": [
+     "Python",
+     "Database Management",
+     "API Development",
+     "Streamlit",
+     "AI Chatbot Development",
+     "AI Model Development",
+     "AI Research",
+     "AI Integration"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863315"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 65,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 42,
+    "age_h": 5.5,
+    "lang": "en",
+    "final": 40,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget of ~$148 is extremely low for a complex, 10-feature AI-powered medical/orthodontic decision-support software prototype.",
+    "risks": [
+     "Massive scope for a meager $148 budget",
+     "Integration with multiple academic APIs (PubMed, OpenAlex, Crossref) requires significant custom logic",
+     "High competition with 42 existing bids"
+    ],
+    "deliverable": "Source code and database structure for the prototype"
+   },
+   "draft": null
+  },
+  "freelancer:40863171": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863171",
+    "title": "AI Behavioural Intrusion Detection System",
+    "url": "https://www.freelancer.com/projects/anomaly-detection/Behavioural-Intrusion-Detection-System",
+    "description": "### AI-Based Behavioural Intrusion Detection System\n\nProject Description:\n\nAn AI-powered cybersecurity system that continuously monitors user behaviour and detects unauthorized access or suspicious activities using Machine Learning. Instead of relying only on passwords, the system analyses behavioural patterns to identify potential intruders and automatically triggers security responses.\n\nKey Features:\n\n* Behavioural Monitoring: Tracks typing speed, keystroke dynamics and mouse movements.\n\n* User Profiling: Creates a unique behavioural profile for each registered user.\n\n* AI-Based Detection: Uses Machine Learning to identify unusual behavioural patterns.\n\n* Continuous Authentication: Verifies user behaviour even after successful login.\n\n* Anomaly Detection: Identifies suspicious activities and potential unauthorized access.\n\n* Risk Assessment: Assigns risk scores based on detected abnormalities.\n\n* Automated Response: Triggers alerts, requests re-authentication or restricts access.\n\n* Security Dashboard: Displays user activity, threat alerts and intrusion reports.\n\nTechnologies: Python, Machine Learning, Scikit-learn, Flask, SQLite and Streamlit.\n\nMain Objective: To develop an intelligent security system that detects potential intruders through behavioural analysis and provides real-time intrusion detection and automated protection.",
+    "budget_min": 600.0,
+    "budget_max": 1500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T14:48:59+00:00",
+    "bids": 22,
+    "tags": [
+     "Java",
+     "Python",
+     "Software Architecture",
+     "Machine Learning (ML)",
+     "SQLite",
+     "Flask",
+     "Anomaly Detection",
+     "Streamlit"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863171"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard software development project description for an AI-based intrusion detection system.",
+     "LLM: No suspicious requests such as downloading external executables, paying fees, or moving off-platform."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 80,
+    "skills_hit": [
+     "python",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 22,
+    "age_h": 7.6,
+    "lang": "en",
+    "final": 50,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget of ~$17.75 is extremely low for a complex machine learning security system, and the specific ML keystroke/mouse dynamics requirements fall outside the freelancer's core data/bot/dashboard expertise.",
+    "risks": [
+     "Extremely low budget for a complex ML intrusion detection system",
+     "Requires advanced behavioral biometrics and anomaly detection modeling",
+     "High competition with 22 existing bids"
+    ],
+    "deliverable": "Python-based prototype with basic Flask backend and Streamlit dashboard"
+   },
+   "draft": null
+  },
+  "freelancer:40863521": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863521",
+    "title": "Laravel Pizza Delivery Ordering App",
+    "url": "https://www.freelancer.com/projects/backend-development/Laravel-Pizza-Delivery-Ordering-App",
+    "description": "I need a Laravel-based pizza ordering web app focused exclusively on delivery orders.\n\nCustomers should be able to create an account, view their past orders, track delivery status, save favorite pizzas, and quickly repeat previous orders. The ordering flow should be simple and mobile-friendly, allowing customers to browse pizzas, customize selections where applicable, add items to their cart, provide delivery details, and place an order.\n\nPlease build a clean customer-facing experience along with the required Laravel backend to manage accounts, orders, saved favorites, and delivery status updates. The final deliverable should be a functional, responsive web application with these customer features working end to end.",
+    "budget_min": 750.0,
+    "budget_max": 1250.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T20:24:10+00:00",
+    "bids": 53,
+    "tags": [
+     "JavaScript",
+     "Website Design",
+     "Mobile App Development",
+     "Software Architecture",
+     "MySQL",
+     "HTML",
+     "Web Development",
+     "Backend Development"
+    ],
+    "client": {
+     "language": "en",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40863521"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard software development request for a Laravel web application",
+     "LLM: No suspicious links, file downloads, or requests to run untrusted code",
+     "LLM: No requests for upfront fees, wallet connections, or off-platform communication"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   },
+   "match": {
+    "score": 60,
+    "skills_hit": [
+     "laravel",
+     "mysql",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 14.79,
+    "bids": 53,
+    "age_h": 2.0,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget of ~$15 is entirely unrealistic for building a full-stack Laravel pizza ordering web app with custom authentication, cart, and delivery tracking.",
+    "risks": [
+     "Extremely low budget compared to scope",
+     "High competition with 53 bids already"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "freelancer:40863236": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863236",
+    "title": "UI/UX Designer for Property SaaS",
+    "url": "https://www.freelancer.com/projects/figma/Designer-for-Property-SaaS",
+    "description": "# Hiring: Experienced UI/UX Designer – Property & Lease Management Web Application\n\nWe're looking for an experienced **UI/UX Designer** to help us design a modern, clean, and user-friendly property and lease management web application.\n\n### Project Overview\nThe application is built with **Next.js and React**. We're looking for a designer who can create an intuitive, professional interface and deliver a consistent user experience across the platform.\n\n### Responsibilities\n- Design modern, clean, and responsive web application interfaces.\n- Create user-friendly dashboards and navigation.\n- Design key workflows for property management, lease management, and payments.\n- Create wireframes, prototypes, and high-fidelity designs in Figma.\n- Collaborate with our development team to ensure accurate implementation.\n- Review existing pages and improve usability and visual consistency.\n\n### Requirements\n- Proven experience in UI/UX design for web applications.\n- Strong proficiency in Figma.\n- Experience designing SaaS platforms, admin dashboards, or management systems.\n- Good understanding of responsive design and user-centered design principles.\n- A portfolio showcasing relevant projects.\n\n### Project Details\n- **Position:** UI/UX Designer\n- **Project:** Property & Lease Management Application\n- **Technology:** Next.js and React\n- **Duration:** Approximately 3 months\n- **Work Arrangement:** Fully remote\n\nIf you're interested, please send me your portfolio, relevant experience, availability, and hourly rate.\n\nWe look forward to working with you!",
+    "budget_min": 250.0,
+    "budget_max": 750.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T15:47:53+00:00",
+    "bids": 168,
+    "tags": [
+     "Website Design",
+     "Graphic Design",
+     "User Interface / IA",
+     "UX / User Experience",
+     "Prototyping",
+     "Figma",
+     "Next.js",
+     "Web Design"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863236"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 34,
+    "skills_hit": [
+     "react",
+     "next.js"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 168,
+    "age_h": 6.6,
+    "lang": "en",
+    "final": 34,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40863306": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863306",
+    "title": "Balas Chat Pelanggan Telegram",
+    "url": "https://www.freelancer.com/projects/customer-service/Balas-Chat-Pelanggan-Telegram-40863306",
+    "description": "Saya membutuhkan bantuan untuk membalas pesan pelanggan bisnis melalui Telegram secara manual oleh tim.\n\nSetiap percakapan perlu ditangani dengan respons yang sopan, jelas, dan sesuai kebutuhan pelanggan. Selain membalas chat, mohon catat status pesanan atau keluhan pelanggan agar mudah dipantau dan ditindaklanjuti.",
+    "budget_min": 15.0,
+    "budget_max": 25.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T16:45:37+00:00",
+    "bids": 8,
+    "tags": [
+     "Customer Support",
+     "Order Processing",
+     "Customer Service",
+     "Social Media Management",
+     "Documentation",
+     "Customer Retention",
+     "Customer Experience",
+     "Chat Operation"
+    ],
+    "client": {
+     "language": "id",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40863306"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard customer support task",
+     "LLM: No suspicious requirements like downloading files or moving off-platform to avoid escrow"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 8,
+    "age_h": 5.6,
+    "lang": "id",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires manual customer service chat handling, which does not match the developer profile.",
+    "risks": [
+     "Low budget for manual work",
+     "Not a development task"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "freelancer:40863279": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863279",
+    "title": "Binance Futures Listing Trading Bot -- 2",
+    "url": "https://www.freelancer.com/projects/binance/Binance-Futures-Listing-Trading-Bot-40863279",
+    "description": "I need an automated trading script that detects new Binance listings through Binance WebSocket market data and trades on USDT futures and spot\n\nWhen a new listing is detected, the script should open long or short positions based on rules I provide. It should reliably identify the relevant trading symbol, apply the provided entry logic, and place orders through the Binance USDT futures API. I need detection time should be match as less as possible \n\nPlease build this as a practical, maintainable solution with clear configuration for the trading rules and Binance API credentials. The final deliverable should include the source code, setup instructions, and guidance on how to run and test the bot safely.",
+    "budget_min": 1500.0,
+    "budget_max": 12500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T16:18:06+00:00",
+    "bids": 23,
+    "tags": [
+     "PHP",
+     "JavaScript",
+     "Python",
+     "Software Architecture",
+     "Risk Management",
+     "API",
+     "Binance",
+     "Financial APIs"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863279"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 90,
+    "skills_hit": [
+     "python",
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 23,
+    "age_h": 6.1,
+    "lang": "en",
+    "final": 82,
+    "by": "features+llm",
+    "llm_fit": 75,
+    "why": "The freelancer has strong Python skills and experience building automated bots and API integrations, making this technically feasible.",
+    "risks": [
+     "Extremely low budget for a real-time high-speed financial trading bot",
+     "High competition with 23 bids already",
+     "Speed requirements for websocket listing detection can be challenging in Python"
+    ],
+    "deliverable": "Source code for the Binance WebSocket listing detection and trading bot, setup instructions, and configuration documentation."
+   },
+   "draft": {
+    "status": "needs_human",
+    "proposal": "Catching a fast new listing on Binance and executing trades instantly requires ultra-low latency WebSocket handling and robust order safety checks. I build real-time trading and tracking systems, including a live Solana token tracker that monitors liquidity, holders, and risk flags, along with an MCP server that validates transactions before they are signed.\n\n1. Establish a direct, persistent Binance WebSocket connection to stream real-time market data and capture new listing announcements with minimal processing delay.\n2. Implement your custom entry logic to trigger long or short positions on USDT futures and spot markets according to your rules.\n3. Integrate secure Binance API key management and order execution functions for reliable trading.\n4. Write clear setup instructions and documentation so you can run and test the bot safely.\n\nHow would you like to handle testnet validation before going live with real funds?",
+    "price_suggestion": "7500 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 123,
+      "fixes": [
+       "Remove generic phrasing about WebSocket connections and low latency",
+       "Add concrete proof from facts, such as building real-time Solana token tracking and MCP safety checks, instead of generic bullet points",
+       "Remove the claim about completing the project within five days"
+      ]
+     },
+     {
+      "round": 1,
+      "words": 137,
+      "fixes": [
+       "Remove irrelevant claims about Solana token trackers and MCP servers since the job specifically requires a Binance listing trading bot.",
+       "Add specific details on how you will achieve ultra-low latency for WebSocket detection instead of generic backend automation phrasing.",
+       "Ensure the proposal directly addresses Binance Futures and Spot API integration specifics."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 141,
+      "fixes": [
+       "Remove the claim about building real-time trading systems as it is not supported by the facts.",
+       "Replace generic AI-sounding introductory phrasing with direct, specific references to the actual development background.",
+       "Ensure the proposal does not over-promise ultra-low latency or high-frequency trading capabilities given the provided project history."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove the claim about building real-time trading systems as it is not supported by the facts.",
+     "Replace generic AI-sounding introductory phrasing with direct, specific references to the actual development background.",
+     "Ensure the proposal does not over-promise ultra-low latency or high-frequency trading capabilities given the provided project history."
+    ]
+   }
+  },
+  "freelancer:40863277": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863277",
+    "title": "Binance Futures Listing Trading Bot",
+    "url": "https://www.freelancer.com/projects/binance/Binance-Futures-Listing-Trading-Bot",
+    "description": "I need an automated trading script that detects new Binance listings through Binance WebSocket market data and trades on USDT futures and spot\n\nWhen a new listing is detected, the script should open long or short positions based on rules I provide. It should reliably identify the relevant trading symbol, apply the provided entry logic, and place orders through the Binance USDT futures API. I need detection time should be match as less as possible \n\nPlease build this as a practical, maintainable solution with clear configuration for the trading rules and Binance API credentials. The final deliverable should include the source code, setup instructions, and guidance on how to run and test the bot safely.",
+    "budget_min": 1500.0,
+    "budget_max": 12500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T16:17:27+00:00",
+    "bids": 24,
+    "tags": [
+     "PHP",
+     "JavaScript",
+     "Python",
+     "Software Architecture",
+     "Risk Management",
+     "API",
+     "Binance",
+     "Financial APIs"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863277"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 90,
+    "skills_hit": [
+     "python",
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 24,
+    "age_h": 6.1,
+    "lang": "en",
+    "final": 82,
+    "by": "features+llm",
+    "llm_fit": 75,
+    "why": "The freelancer has strong Python skills and experience building automated bots and API integrations, making this feasible despite the low budget.",
+    "risks": [
+     "Very low budget (~$148) for high-stakes trading bot development",
+     "High competition with 24 bids",
+     "Exchange API latency and risk management require careful implementation"
+    ],
+    "deliverable": "Python trading script with Binance WebSocket and API integration, along with setup and testing instructions."
+   },
+   "draft": {
+    "status": "ready",
+    "proposal": "You need a script that connects to Binance via WebSocket to catch new listings and execute spot and futures orders reliably.\n\nHere is how I would approach your trading bot:\n1. Establish a low-latency WebSocket connection to target Binance market data streams and catch symbol activation.\n2. Parse incoming feed payloads directly in memory, similar to how I built my open source Solana token monitoring bot.\n3. Apply your specific entry logic and execute orders through the Binance USDT futures and spot APIs.\n4. Write clean configuration files, setup documentation, and English technical docs similar to my previous README files for running and testing the bot safely.\n\nI can complete this deliverable within 5 days.\n\nWhat specific risk management rules or stop loss conditions should be applied immediately after the initial entry?",
+    "price_suggestion": "1500 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 154,
+      "fixes": [
+       "Remove the claim about building a Telegram bot for Solana tokens as proof of experience for a Binance futures trading bot, as it is unrelated.",
+       "Replace generic proposal steps with concrete details on how you will achieve low-latency WebSocket detection for Binance listings.",
+       "Remove AI-sounding phrasing and overly polished structure."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 123,
+      "fixes": [
+       "Remove generic introductory text about low latency and volatility windows.",
+       "Add a concrete plan referencing specific technologies or experience from the facts list.",
+       "Remove the claim about building a Binance trading bot since it is not supported by the facts."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 132,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  "freelancer:40863580": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863580",
+    "title": "Versatile Virtual Assistant and Design Support",
+    "url": "https://www.freelancer.com/projects/data-entry/Versatile-Virtual-Assistant-Design",
+    "description": "# Professional Data Entry, Graphic Design & Virtual Assistant Services\n\nI am looking for a reliable and skilled freelancer to provide a range of digital and administrative services, including:\n\n**1. Data Entry & Data Management**\n- Excel and Google Sheets data entry.\n- Copy-paste tasks and document conversion.\n- Data cleaning, formatting and organization.\n- Database management and record keeping.\n\n**2. Logo & Graphic Design**\n- Professional business logo creation.\n- Business cards and flyers.\n- Posters, banners and social media designs.\n- Brand identity and simple marketing materials.\n\n**3. CV & Document Creation**\n- Professional CV and resume writing.\n- Cover letter creation.\n- CV formatting and redesign.\n- Professional document typing and editing.\n\n**4. Virtual Assistant Services**\n- Email management and organization.\n- Internet research and information gathering.\n- Online administration.\n- File organization and customer communication.\n\n**5. Additional Digital Services**\n- PDF to Word and Excel conversion.\n- PowerPoint presentations.\n- Product listing and web research.\n- Document formatting and proofreading.\n\nI value accuracy, creativity, confidentiality, timely delivery and clear communication. My goal is to provide professional, affordable and dependable digital services that meet clients' needs.",
+    "budget_min": 250.0,
+    "budget_max": 750.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T21:48:43+00:00",
+    "bids": 27,
+    "tags": [
+     "Graphic Design",
+     "Logo Design",
+     "Data Entry",
+     "Excel",
+     "Photoshop",
+     "Virtual Assistant",
+     "Resumes",
+     "Google Sheets"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863580"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate freelance job posting for virtual assistant and design services",
+     "LLM: No requests for upfront payments, malware downloads, off-platform movement, or credential sharing"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 40,
+    "skills_hit": [
+     "excel"
+    ],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 750.0,
+    "bids": 27,
+    "age_h": 0.6,
+    "lang": "en",
+    "final": 40,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40863581": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863581",
+    "title": "E-commerce Site for Taxidermy Displays",
+    "url": "https://www.freelancer.com/projects/web-development/commerce-Site-for-Taxidermy-Displays",
+    "description": "I'm looking for a skilled web developer to create an e-commerce website to sell taxidermy-related products, such as wooden plaques and displays. \n\nThe site should allow customers to directly purchase items online. \n\nKey Requirements:\n- Secure online payment system\n- User-friendly interface for easy navigation\n- High-quality images and detailed descriptions of products\n- Mobile-responsive design\n\nIdeal Skills and Experience:\n- Proven experience in e-commerce website development\n- Strong knowledge of secure payment gateways\n- Expertise in UI/UX design\n- Familiarity with SEO best practices\n\nPlease share your portfolio and relevant experience.",
+    "budget_min": 250.0,
+    "budget_max": 750.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T21:41:38+00:00",
+    "bids": 208,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "SEO",
+     "eCommerce",
+     "HTML",
+     "Shopify",
+     "UX / User Experience",
+     "UI / User Interface"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863581"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 30,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 208,
+    "age_h": 0.7,
+    "lang": "en",
+    "final": 30,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40863519": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863519",
+    "title": "AI Recruitment Sales Automation",
+    "url": "https://www.freelancer.com/projects/ai-automation/Recruitment-Sales-Automation",
+    "description": "I need an AI automation tool to enhance my recruitment sales team's efficiency. \n\nKey Tasks:\n- Find and qualify potential client companies hiring for specific roles.\n- Source these companies from a mix of job boards, career pages, and LinkedIn.\n\nIdeal Skills and Experience:\n- Experience in AI tools development\n- Familiarity with recruitment processes\n- Proficiency in data scraping and CRM integration",
+    "budget_min": 1500.0,
+    "budget_max": 12500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T20:08:39+00:00",
+    "bids": 28,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "Graphic Design",
+     "Software Architecture",
+     "CRM",
+     "Data Scraping",
+     "AI Development",
+     "AI Automation"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863519"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "automation"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 147.93,
+    "bids": 28,
+    "age_h": 2.2,
+    "lang": "en",
+    "final": 50,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40863470": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863470",
+    "title": "Inspiring NGO Website Content",
+    "url": "https://www.freelancer.com/projects/article-writing/Inspiring-NGO-Website-Content",
+    "description": "I need compelling website content that motivates people to become volunteers and supporters of our NGO. The writing should clearly communicate our mission, values, and the difference our work makes, using an approachable and inspiring tone that encourages visitors to get involved.\n\nPlease deliver polished, web-ready copy that is easy to read, engaging, and suitable for key pages across the site.",
+    "budget_min": 12500.0,
+    "budget_max": 37500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T19:12:29+00:00",
+    "bids": 34,
+    "tags": [
+     "Copywriting",
+     "Ghostwriting",
+     "Article Writing",
+     "Creative Writing",
+     "Content Writing",
+     "Content Strategy",
+     "SEO Writing",
+     "Content Development"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863470"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 65,
+    "skills_hit": [
+     "copywriting"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 34,
+    "age_h": 3.2,
+    "lang": "en",
+    "final": 52,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The freelancer has copywriting skills, but the job is purely non-technical content creation rather than software or data development.",
+    "risks": [
+     "High competition with 34 existing bids",
+     "Copywriting is a minor skill compared to core full-stack and data development capabilities"
+    ],
+    "deliverable": "Polished, web-ready copy and content for key NGO website pages."
+   },
+   "draft": null
+  },
+  "freelancer:40863465": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863465",
+    "title": "Build Online Video Editing Platform",
+    "url": "https://www.freelancer.com/projects/video-processing/Build-Online-Video-Editing-Platform",
+    "description": "I need an all-in-one online editing platform that will eventually combine professional photo and video editing tools, inspired by premium applications such as CapCut Pro and other professional editing software. The first development phase should focus on video editing tools for social media creators.\n\nThe initial editor should provide a simple, powerful, and user-friendly workflow for creating polished social media videos. Core functionality must include trim, split, merge, and speed control, with a clean interface that makes editing accessible without sacrificing professional-quality results.\n\nThe platform should be designed with future expansion in mind, including photo editing, AI photo enhancement, background removal, filters and effects, music and sound effects, captions, stickers, cinematic transitions, templates, presets, and HD/4K export options.\n\nThe delivered solution should include a functional web-based video editor where users can upload footage, perform the selected core edits, preview their work, and export the finished video. The experience should support the vision: CREATE. EDIT. ENHANCE. INSPIRE.",
+    "budget_min": 1500.0,
+    "budget_max": 12500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T18:55:26+00:00",
+    "bids": 11,
+    "tags": [
+     "Video Editing",
+     "Video Processing",
+     "Video Ads"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863465"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 60,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 11,
+    "age_h": 3.5,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "Building a browser-based video editing platform competing with CapCut is an excessively complex project requiring specialized WebAssembly/WebGL expertise, which does not match the freelancer's data, bot, and dashboard skill set.",
+    "risks": [
+     "Extremely low budget (~$150 USD) for building a complex video editing platform",
+     "Browser-based video editing requires advanced WebAssembly and canvas/WebGL performance optimization not present in profi",
+     "Vague and overly ambitious scope spanning photo and video editing with AI features"
+    ],
+    "deliverable": "Web-based video editor with core trim, split, merge, and export functions"
+   },
+   "draft": null
+  },
+  "freelancer:40863453": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863453",
+    "title": "PHP Siteye Hızlı AMP Kurulumu",
+    "url": "https://www.freelancer.com/projects/web-development/PHP-Siteye-AMP-Kurulumu",
+    "description": "PHP tabanlı özel yazılmış web sitem için hızlı ve düzgün çalışan bir AMP kurulumu istiyorum.\n\nMevcut site yapısına uyumlu AMP sayfaları hazırlanmalı, gerekli AMP etiketleri ve doğrulama gereksinimleri uygulanmalıdır. Kurulumun mobil performans ve sayfa yüklenme hızını iyileştirmesi, ayrıca AMP doğrulamasından sorunsuz geçmesi önemlidir.\n\nTeslimde çalışan AMP yapısı, gerekli yönlendirme/bağlantı ayarları ve uygulanmış kod değişikliklerini bekliyorum.",
+    "budget_min": 600.0,
+    "budget_max": 1500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T18:43:29+00:00",
+    "bids": 25,
+    "tags": [
+     "PHP",
+     "JavaScript",
+     "Website Design",
+     "Graphic Design",
+     "SEO",
+     "HTML",
+     "Web Development",
+     "Web Design"
+    ],
+    "client": {
+     "language": "tr",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863453"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 80,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 25,
+    "age_h": 3.7,
+    "lang": "en",
+    "final": 75,
+    "by": "features+llm",
+    "llm_fit": 70,
+    "why": "The job requires adding AMP to a custom PHP site, which aligns with the freelancer's PHP and Laravel skills, though the budget is extremely low.",
+    "risks": [
+     "Extremely low budget (~$17.75)",
+     "High competition with 25 existing bids",
+     "Custom PHP site may have complex legacy code"
+    ],
+    "deliverable": "Working AMP pages integrated into the custom PHP site passing AMP validation."
+   },
+   "draft": {
+    "status": "needs_human",
+    "proposal": "Building a clean AMP setup for a custom PHP site requires careful handling of templates and strict validation to ensure mobile performance improves without breaking existing features. Even though my background is focused on Python, backend logic, and API integrations rather than PHP frontend work, I can approach this systematically to meet your technical requirements.\n\n1. Review your current PHP structure and identify the pages that need lightweight AMP layouts.\n2. Create the required AMP HTML templates and set up correct canonical tags.\n3. Configure the necessary routing and links between standard and mobile pages.\n4. Run the official validation tool to clear all errors and verify mobile speed.\n\nI can complete this setup and verification in about 3 days.\n\nWhat specific PHP version and database setup is your custom site using?",
+    "price_suggestion": "900 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 103,
+      "fixes": [
+       "The job is in Turkish, but the proposal is in English. Translate the proposal to Turkish.",
+       "The proposal is generic and does not leverage the candidate's specific background in Python, APIs, and dashboards."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 102,
+      "fixes": [
+       "The proposal is in Turkish, but the candidate's verified skills (Solana bots, Python/YOLO, FastAPI, MCP servers) are not related to PHP AMP (Accelerated Mobile ",
+       "Claims experience with data-driven dashboards and API integrations to justify PHP AMP work, which is not supported by the facts list.",
+       "Remove AI-sounding phrasing and generic filler text."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 132,
+      "fixes": [
+       "Translate the proposal to Turkish to match the job description language.",
+       "Remove claims about experience with PHP frontend work since facts only mention Python, Telegram bots, and analytics.",
+       "Align the proposal with actual skills from the facts list."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Translate the proposal to Turkish to match the job description language.",
+     "Remove claims about experience with PHP frontend work since facts only mention Python, Telegram bots, and analytics.",
+     "Align the proposal with actual skills from the facts list."
+    ]
+   }
+  },
+  "freelancer:40863346": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863346",
+    "title": "Find Buyers for My Web App",
+    "url": "https://www.freelancer.com/projects/sales/Find-Buyers-for-Web-App",
+    "description": "I want to sell my recently created web app and need help identifying and approaching potential buyers.\n\nMy priority is reaching companies in the same industry that may benefit from acquiring the app. The outreach should present its features and technology clearly, helping decision-makers understand what the product does and why it could be valuable to their business.\n\nPlease provide a targeted list of relevant prospects and support initial buyer outreach where appropriate.",
+    "budget_min": 600.0,
+    "budget_max": 1500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T17:18:49+00:00",
+    "bids": 7,
+    "tags": [
+     "Internet Marketing",
+     "Research",
+     "Sales",
+     "Marketing",
+     "Web Search",
+     "Market Research",
+     "Lead Generation",
+     "Business Development"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863346"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 0,
+    "skills_hit": [],
+    "avoid_hit": [
+     "sales",
+     "marketing",
+     "lead generation"
+    ],
+    "budget_usd": 17.75,
+    "bids": 7,
+    "age_h": 5.1,
+    "lang": "en",
+    "final": 0,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40863302": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863302",
+    "title": "IT Services Business Development Partner",
+    "url": "https://www.freelancer.com/projects/business-development/Services-Business-Development-Partner-40863302",
+    "description": "Freelance Business Development Manager – IT Services (25% Commission)\n\nWe are looking for experienced and result-oriented Freelance Business Development Managers to join our growing IT company.\n\nWe specialize in providing software development and IT solutions to clients worldwide.\n\nOur Services\n\n* Website & Web Application Development\n* Mobile App Development (Android & iOS)\n* ERP & CRM Development\n* SaaS Product Development\n* E-commerce Solutions\n* AI & Automation Solutions\n* Custom Software Development\n\nCommission Structure\n\n* Earn 25% commission on every successfully closed project.\n* No fixed salary – 100% commission-based.\n* Unlimited earning potential.\n* Commission released after receiving client payment.\n\nRequirements\n\n* Experience in IT sales or business development.\n* Excellent communication and negotiation skills.\n* Ability to generate international leads.\n* Knowledge of software development services is preferred.\n\nWork Type: Remote | Freelance | Long-term Collaboration\n\nIf you can bring clients and close deals, we would love to work with you!",
+    "budget_min": 100.0,
+    "budget_max": 400.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T16:43:22+00:00",
+    "bids": 10,
+    "tags": [
+     "Mobile App Development",
+     "Sales",
+     "Market Research",
+     "Software Development",
+     "Sales Promotion",
+     "Sales Account Management",
+     "Account Management",
+     "Sales Management"
+    ],
+    "client": {
+     "language": "en",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40863302"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 2,
+    "reasons": [
+     "commission-only, no guaranteed pay",
+     "LLM: Standard commission-based IT sales and business development partnership offer",
+     "LLM: No requests for upfront fees, sketchy downloads, off-platform communication evasion, or wallet connections",
+     "LLM: Commission is clearly tied to successful client payments"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   },
+   "match": {
+    "score": 30,
+    "skills_hit": [
+     "automation"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 4.73,
+    "bids": 10,
+    "age_h": 5.7,
+    "lang": "en",
+    "final": 30,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40863281": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863281",
+    "title": "Aplicación de Ventas Online",
+    "url": "https://www.freelancer.com/projects/app-development/Aplicaci-Ventas-Online",
+    "description": "Necesito desarrollar una aplicación web o móvil orientada a clientes o público general para vender productos o servicios en línea.\n\nBusco una solución clara, atractiva y fácil de usar, con una experiencia de compra fluida. La aplicación debe permitir mostrar la oferta, consultar detalles y realizar el proceso de compra o solicitud del servicio de forma sencilla.\n\nValoro una propuesta con buen diseño de interfaz, estructura funcional y código organizado.",
+    "budget_min": 15.0,
+    "budget_max": 25.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T16:18:36+00:00",
+    "bids": 143,
+    "tags": [
+     "Mobile App Development",
+     "HTML",
+     "UI / User Interface",
+     "Web Development",
+     "Backend Development",
+     "Frontend Development",
+     "App Development",
+     "Web Application"
+    ],
+    "client": {
+     "language": "es",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40863281"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 143,
+    "age_h": 6.1,
+    "lang": "en",
+    "final": 20,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40863247": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863247",
+    "title": "High-Converting Product Website Copy",
+    "url": "https://www.freelancer.com/projects/content-creation/High-Converting-Product-Website-Copy",
+    "description": "I need sales-focused website content for an online store or product brand. The copy should clearly communicate the product’s value, build trust with potential customers, and guide visitors toward booking a demo or consultation.\n\nPlease create persuasive, easy-to-read website copy with clear calls to action, benefit-led messaging, and a consistent brand-friendly tone. The final content should be structured for web pages and designed to support conversions.",
+    "budget_min": 10.0,
+    "budget_max": 30.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T16:09:01+00:00",
+    "bids": 53,
+    "tags": [
+     "Copywriting",
+     "Marketing",
+     "Ghostwriting",
+     "Product Descriptions",
+     "Content Writing",
+     "SEO Writing",
+     "Content Creation",
+     "Content Development"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863247"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 15,
+    "skills_hit": [
+     "copywriting"
+    ],
+    "avoid_hit": [
+     "sales",
+     "marketing"
+    ],
+    "budget_usd": 30.0,
+    "bids": 53,
+    "age_h": 6.2,
+    "lang": "en",
+    "final": 15,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40863199": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863199",
+    "title": "Commission-Based Sales Representative – HR Software (Jordan Only)",
+    "url": "https://www.freelancer.com/projects/sales/Commission-Based-Sales-Representative-40863199",
+    "description": "We're looking for a motivated Sales Representative based in Jordan to sell our HR and workforce management system to companies across Jordan.\n\nThis is a commission-only role. There is no fixed salary. You earn a commission on every deal you close, and there is no limit on how much you can earn.\n\nAbout the product\n\nOur system is a complete HR platform with a web dashboard and a mobile app for employees. It includes:\n\nEmployee records and organizational structure\nMonthly performance assessments and KPI tracking\nAn employee risk score that flags performance and retention issues early\nA mobile app where employees can see their ratings and notifications\nArabic and English interface\nSupport for multiple branches and role-based permissions\n\nYour responsibilities\n\nFind and reach potential clients: companies, factories, schools, hospitals, retail chains and others\nBook meetings and present the system, online or in person\nFollow up with leads and close deals\nBuild relationships with HR managers and business owners\nShare client feedback with our team\n\nRequirements\n\nYou must be located in Jordan. Applications from other countries will not be considered.\nProven experience in B2B sales, ideally in software, SaaS or business services\nA strong professional network in the Jordanian market is a big plus\nExcellent communication skills in Arabic, plus good English\nSelf-motivated and able to work independently\nYour own means of transportation is preferred for client visits\n\nWhat we offer\n\nCommission: 20% of every deal \nCommission is paid  within 15 days after the client pays\nFlexible working hours, and you can work remotely\nProduct training, a demo account and sales materials\nA long-term partnership for top performers\n\nTo apply, please include:\n\nYour city in Jordan\nYour sales experience, including what you sold and to which industries\nExamples of deals you've closed before\nWhich sectors or companies in Jordan you can reach\nHow many clients you think you could realistically close per month\n\nPlease start your proposal with the word \"JORDAN\" so we know you read the full description.",
+    "budget_min": 10.0,
+    "budget_max": 30.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T15:14:07+00:00",
+    "bids": 3,
+    "tags": [
+     "Sales",
+     "Market Research",
+     "SaaS Sales",
+     "Software Sales",
+     "Sales Management",
+     "Lead Generation",
+     "B2B Marketing",
+     "Business Development"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863199"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 2,
+    "reasons": [
+     "commission-only, no guaranteed pay",
+     "LLM: Standard commission-based B2B sales role for a legitimate SaaS product",
+     "LLM: No request for upfront fees, malware execution, or off-platform payment"
+    ],
+    "misfit": [
+     "sales or marketing role"
+    ],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": null,
+   "draft": null
+  },
+  "freelancer:40863192": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863192",
+    "title": "Senior Flutter + .NET Core Developer (8+ Years, Egypt-Based) – HR System KPI Module",
+    "url": "https://www.freelancer.com/projects/dot-net-core/Senior-Flutter-NET-Core-Developer",
+    "description": "We're looking for a senior full-stack developer based in Egypt with at least 8 years of professional experience in Flutter (mobile) and ASP.NET Core (backend). You'll build a new Employee KPI (Key Performance Indicators) module inside our existing HR / workforce management system, which has a web dashboard and a Flutter mobile app.\n\nAbout the project\n\nThe system already has a monthly employee assessment where performance, behavior and management skills are each rated from 1 to 5. It also has a monthly risk-scoring engine. The new KPI module follows the same pattern:\n\nKPI Library (HR screen): HR builds a reusable list of company KPIs, such as \"Customer Service\" or \"On-time Delivery\".\nEach KPI has an English name, an Arabic name (both unique and required) and an optional description.\nEach KPI covers the whole company or one branch, and is either active or inactive.\nThe screen has search, filters, add/edit, activate/deactivate, and delete (allowed only for KPIs that were never assigned).\nKPI Assignment (HR screen): HR assigns one or more KPIs to one or many employees, with filters by department, job title and branch.\nAn assignment stays active every month until it is removed.\nRules: no duplicate KPIs per employee, no assignments to former employees, and branch-level access control.\nEmployees get a notification when KPIs are assigned to them.\nMonthly KPI Rating (Manager/HR screen): The direct manager or HR rates each assigned KPI from 1.0 to 5.0 (in steps of 0.1), with optional notes.\nThe monthly score is the average of the KPI ratings, with no targets or weights.\nThe screen also includes progress indicators, an \"only unrated\" filter, and a history tab where ratings can be edited or deleted.\nEmployee view (web + Flutter app): Employees see their KPIs, star ratings, notes and monthly score under \"My Ratings\". They get one notification per month.\nRisk engine integration: Add a new risk factor, \"Weak KPIs\", that applies when the KPI score is 2.0 or lower.\nThe default weights are updated and can be changed in risk settings.\nThe factor shows in risk filters and in the risk profile together with the reason behind it.\nPermissions: New role-based permissions (Kpis.View, Kpis.Manage, Kpis.Rate, Kpis.ViewOwn) following the existing pattern, with scoping by branch.\n\nRequired skills\n\n8+ years of professional software development experience\nStrong ASP.NET Core / C# skills: Web API, Entity Framework Core, SQL Server, clean architecture, role-based authorization\nStrong Flutter / Dart skills: state management, REST API integration, push notifications, published apps\nExperience with HR, ERP or enterprise systems that have complex business rules\nExperience extending an existing large codebase without breaking current features\nBilingual UI support (Arabic/English, RTL)\nGood written communication in English or Arabic\n\nMandatory requirement\n\nYou must be located in Egypt. Bids from other countries will not be considered.\n\nNice to have\n\nExperience with scoring or analytics engines\nExperience writing unit and integration tests in .NET\nFamiliarity with Git workflows and code reviews\n\nDeliverables\n\nBackend: database migrations, APIs, business rules, permissions and the risk factor integration\nFlutter: the employee \"My Ratings\" KPI view and notifications\nClean, documented, tested code merged into our repository\n\nBudget: 150$\nTimeline: 2 weeks\n\nTo apply, please include:\n\nYour total years of experience with .NET Core and with Flutter\nLinks to 2–3 relevant projects (Play Store / App Store links or GitHub)\nYour city in Egypt\nA short description of how you'd approach adding a new module to an existing .NET Core system\nYour estimated time and cost for this scope",
+    "budget_min": 30.0,
+    "budget_max": 250.0,
+    "currency": "USD",
+    "posted_at": "2026-12-12T15:08:26+00:00",
+    "bids": 88,
+    "tags": [
+     "Mobile App Development",
+     "C# Programming",
+     "Software Development",
+     "ASP.NET",
+     "Git",
+     "Web API",
+     "Flutter",
+     ".NET Core"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863192"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 59,
+    "skills_hit": [
+     "dashboard",
+     "rest api",
+     "flutter"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 88,
+    "age_h": 7.3,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job explicitly requires 8+ years of professional experience in ASP.NET Core and Flutter, and mandates that the developer be located in Egypt.",
+    "risks": [
+     "Lack of ASP.NET Core (.NET) experience in profile",
+     "Not located in Egypt (mandatory requirement)",
+     "Fails seniority requirement (8+ years)"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "freelancer:40863182": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863182",
+    "title": "Website for gaming bating",
+    "url": "https://www.freelancer.com/projects/react-js/Website-for-gaming-bating",
+    "description": "Experienced Full-Stack Developer Required for a Live Sports Platform\n\nProject Description\n\nI am looking for an experienced full-stack website developer to build a professional, mobile-friendly live sports platform focused on cricket and other sports tournaments.\n\nThe platform should feature real-time sports data integration, live match updates, tournament listings, and a modern user interface.\n\nRequired Features\n\n1. Live cricket scores and match updates.\n2. Live sports data API integration.\n3. Cricket, football, tennis, and other sports tournaments.\n4. Match details and statistics.\n5. User registration and login.\n6. User dashboard and profiles.\n7. Free-to-play prediction system using virtual points.\n8. Leaderboard and ranking system.\n9. Complete admin dashboard.\n10. Mobile-responsive design.\n11. Secure backend and database.\n12. Real-time updates without page refreshing.\n\nDeveloper Requirements\n\n- Strong experience in full-stack web development.\n- Previous experience with real-time sports API integration.\n- Knowledge of React.js / Next.js and Node.js.\n- Experience with PostgreSQL or MySQL.\n- Knowledge of WebSockets and real-time systems.\n- Ability to develop scalable and secure websites.\n\nQuestions for Freelancers\n\n1. Have you developed any similar sports platforms before?\n2. Can you show me your previous projects?\n3. Which sports data API do you recommend?\n4. Can you integrate real-time cricket scores and match updates?\n5. Will the API update data automatically?\n6. What technology stack will you use?\n7. What will be the estimated development cost?\n8. How much time will you need?\n9. Will I receive the complete source code?\n10. Do you provide post-development support?\n\nImportant Requirements\n\n- The website must be mobile-friendly.\n- The design should look professional and modern.\n- Complete source code and ownership must be provided.\n- The project must use properly licensed sports data.\n- The platform must comply with applicable laws and regulations.\n\nPlease share your portfolio, relevant experience, estimated budget, and development timeline before submitting your proposal.",
+    "budget_min": 75000.0,
+    "budget_max": 150000.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T14:59:24+00:00",
+    "bids": 67,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "Mobile App Development",
+     "HTML",
+     "Node.js",
+     "React.js"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863182"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 65,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "react",
+     "dashboard",
+     "next.js",
+     "node"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 1775.15,
+    "bids": 67,
+    "age_h": 7.4,
+    "lang": "en",
+    "final": 75,
+    "by": "features+llm",
+    "llm_fit": 85,
+    "why": "The freelancer has strong full-stack skills in React, Laravel/Python, MySQL, and dashboards, making them well-equipped to build this sports platform and prediction system.",
+    "risks": [
+     "High competition with 67 existing bids",
+     "No explicit prior experience with live sports APIs specifically mentioned in the profile",
+     "Real-time WebSocket implementation relies on general web experience rather than sports-specific scaling"
+    ],
+    "deliverable": "A fully functional mobile-responsive live sports platform and prediction system with user and admin dashboards, real-time updates, and complete source code."
+   },
+   "draft": {
+    "status": "ready",
+    "proposal": "Building a live sports platform with real-time updates, user profiles, and a prediction system requires careful database design and robust handling so scores refresh smoothly without reloading the page. While I have not built a sports platform before, I have built data-heavy web applications and real-time backend systems like analytics dashboards and monitoring bots.\n\nHere is how I plan to approach this project:\n\n1. Set up the backend database, user authentication, and profile dashboards.\n2. Integrate the live sports data API and configure real-time match updates.\n3. Build the free-to-play prediction system and ranking leaderboard.\n4. Develop the responsive user interface and complete admin dashboard.\n5. Test real-time performance and deploy the application.\n\nI can complete this in about four weeks, ensuring clean code and full source code handover. Which sports data API provider do you prefer to use for the live cricket and tournament feeds?",
+    "price_suggestion": "90000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 124,
+      "fixes": [
+       "Remove claims about building sports platforms or real-time sports API integration, as they are not supported by the facts.",
+       "Address the lack of experience with React.js, Next.js, Node.js, and sports APIs mentioned in the facts.",
+       "Include relevant factual projects such as the launchpad analytics dashboard, Telegram risk bot, or voice AI receptionist instead of generic steps."
+      ]
+     },
+     {
+      "round": 1,
+      "reviewer_error": "gemini-flash-lite-latest: HTTP 429"
+     },
+     {
+      "round": 1,
+      "words": 146,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  "freelancer:40863394": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863394",
+    "title": "Premium Sportswear E-Commerce Website",
+    "url": "https://www.freelancer.com/projects/shopping-carts/Premium-Sportswear-Commerce-Website",
+    "description": "Project Title: Premium E-commerce Website Development for V SHARK Sportswear Brand\n\nWe are looking for an experienced website designer and developer to create a premium, modern, professional and fully responsive e-commerce website for our sportswear brand, V SHARK.\n\nOur product categories include:\n\nTrack Pants Tracksuits Sports T-Shirts Compression Wear \n\nRequired Features:\n\nPremium and modern UI/UX design. Mobile-first responsive website. Professional homepage and product collections. Product variations (Size, Color and Price). Shopping Cart and Wishlist. Secure Payment Gateway. Cash on Delivery. WhatsApp Integration. Order Tracking. Admin Dashboard for managing products and orders. SEO-friendly structure. Fast loading speed. \n\nWe already have our brand identity and domain.\n\nPlease share:\n\nYour previous e-commerce website projects. Live website portfolio. Complete development cost. Delivery timeline. Hosting and maintenance charges. Technology you recommend. Post-delivery support details. \n\nPlease provide your most competitive quotation.",
+    "budget_min": 3000.0,
+    "budget_max": 8000.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T18:00:00+00:00",
+    "bids": 64,
+    "tags": [
+     "Website Design",
+     "Graphic Design",
+     "Shopping Cart Integration",
+     "User Interface / IA",
+     "eCommerce",
+     "Payment Gateway Integration"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863394"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard e-commerce website development job post",
+     "LLM: No suspicious download requests or off-platform payment redirection",
+     "LLM: Asks for portfolio and project quotation in a standard manner"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 45,
+    "skills_hit": [
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 94.67,
+    "bids": 64,
+    "age_h": 4.4,
+    "lang": "en",
+    "final": 45,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40863278": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863278",
+    "title": "Build a Taxi Driver App",
+    "url": "https://www.freelancer.com/projects/app-development/Build-Taxi-Driver-App",
+    "description": "I need a driver-facing mobile app for booking and managing taxi rides. Drivers should be able to sign in using their phone number with a verification code and access a clear, reliable dashboard for handling their work.\n\nThe app should allow drivers to:\n- Accept or decline ride requests\n- Use navigation to pickup and drop-off locations\n- View earnings and completed rides\n\nThe finished app should provide a smooth driver workflow from sign-in through ride completion, with accurate ride status handling and an easy-to-use interface.",
+    "budget_min": 600.0,
+    "budget_max": 1500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T16:17:56+00:00",
+    "bids": 28,
+    "tags": [
+     "PHP",
+     "Mobile App Development",
+     "iPhone",
+     "Android",
+     "User Interface / IA",
+     "App Development",
+     "User Experience Research",
+     "iOS"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863278"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard mobile app development project description",
+     "LLM: No suspicious links, file downloads, or malware vectors requested",
+     "LLM: No requests for upfront payments, KYC abuse, or off-platform migration"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 75,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 28,
+    "age_h": 6.1,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget of ~$17.75 for building a complete driver-facing mobile app is absurdly low, and the scope requires mobile app development which falls outside the freelancer's strong suit.",
+    "risks": [
+     "Extremely unrealistic budget for a mobile application",
+     "High competition with 28 existing bids",
+     "Scope requires native or cross-platform mobile app development"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "freelancer:40863178": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863178",
+    "title": "Build an Interactive Excel Sales Dashboard",
+    "url": "https://www.freelancer.com/projects/data-visualization/Build-Interactive-Excel-Sales-Dashboard",
+    "description": "I need a reusable Excel sales dashboard that I can update by adding rows to a sales table. Please deliver one editable .xlsx workbook with fictional sample sales data, a dashboard and short refresh instructions. Include date, product, region, quantity and unit price in the table. Calculate revenue automatically, show total revenue and units sold, and include a monthly revenue chart and a product breakdown. Add filters for month and region. Please check that filtered totals match the source records and that new rows are included after refresh.\n\nFixed budget up to AUD 50. Delivery within five days of award. Please mention how you would make the dashboard easy to update.",
+    "budget_min": 30.0,
+    "budget_max": 50.0,
+    "currency": "AUD",
+    "posted_at": "2026-12-12T14:56:36+00:00",
+    "bids": 70,
+    "tags": [
+     "Data Processing",
+     "Excel",
+     "Data Visualization",
+     "Data Analysis"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40863178"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 40,
+    "skills_hit": [
+     "dashboard",
+     "data processing",
+     "excel"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 32.5,
+    "bids": 70,
+    "age_h": 7.4,
+    "lang": "en",
+    "final": 40,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40863235": {
+   "first_seen": "2026-12-12T22:22:59.275948+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40863235",
+    "title": "Deploy Google AI Website Chat Agent",
+    "url": "https://www.freelancer.com/projects/ai-chatbot-development/Deploy-Google-Website-Chat-Agent",
+    "description": "I have built an AI agent using OpenAI ChatGPT 6.1 (sol) and need it configured to run with a Google AI Studio API key. Please add the API key securely, select only the model available under my plan, and ensure the agent works reliably.\n\nThe agent will be embedded on a website page and should chat with users and answer general questions. It does not need to use website content, business information, PDFs, guides, or FAQs.\n\nPlease also ensure the interface is responsive and user-friendly across desktop and mobile devices. The completed setup should allow me to add my Google AI Studio key, run the selected model, and use the chat agent smoothly on my website.",
+    "budget_min": 1250.0,
+    "budget_max": 2500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-12T15:48:18+00:00",
+    "bids": 73,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "Graphic Design",
+     "HTML",
+     "Web Development",
+     "OpenAI",
+     "AI Chatbot Development",
+     "AI Integration"
+    ],
+    "client": {
+     "language": "en",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40863235"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 49,
+    "skills_hit": [
+     "php",
+     "ai agent"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 29.59,
+    "bids": 73,
+    "age_h": 6.6,
+    "lang": "en",
+    "final": 49,
+    "by": "features"
+   },
+   "draft": null
   }
  },
- "updated": "2026-12-12T14:47:49.271810+00:00"
+ "updated": "2026-12-12T22:22:59.275948+00:00"
 }
