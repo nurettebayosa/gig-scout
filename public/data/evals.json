@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-14T14:11:13.477835+00:00",
+ "run_at": "2026-12-15T19:36:48.950680+00:00",
  "labeled_rules": {
   "n": 89,
   "tp": 37,
@@ -417,8 +417,8 @@
    }
   ],
   "llm_calls": 66,
-  "stale_since": "2026-12-14T14:11:13.477835+00:00",
-  "last_error": "gemini-flash-lite-latest: HTTP 503"
+  "stale_since": "2026-12-15T19:36:48.950680+00:00",
+  "last_error": "gemini-flash-lite-latest: HTTP 429"
  },
  "labeled": {
   "n": 89,
