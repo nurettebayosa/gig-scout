@@ -114,7 +114,7 @@ footer a{color:var(--acc)}
   <div id="live-out"></div>
 </section>
 
-<footer>Drafts are never sent automatically. Data refreshes every 6 hours from public listings. <a href="https://github.com/nurettebayosa/gig-scout">Source code</a></footer>
+<footer>Drafts are never sent automatically. Data refreshes several times a day from public listings (GitHub schedules can run late). <a href="https://github.com/nurettebayosa/gig-scout">Source code</a></footer>
 </div>
 
 <script>
@@ -138,7 +138,7 @@ function stats() {
   const jobs = Object.values(BOARD.jobs);
   const items = [
     [jobs.length, "jobs seen (7 days)"], [jobs.filter(j => j.guard?.verdict === "block").length, "scams blocked"],
-    [jobs.filter(j => j.draft?.proposal).length, "drafts ready"], [r.llm_calls ?? 0, "LLM calls last run"],
+    [jobs.filter(j => j.draft?.status === "ready").length, "drafts ready"], [jobs.filter(j => j.draft?.status === "needs_human").length, "drafts for a human"], [r.llm_calls ?? 0, "LLM calls last run"],
     [r.duration_s != null ? r.duration_s + "s" : "?", "last run time"], [ago(r.run_at) || "?", "last run"]];
   $("#stats").innerHTML = items.map(([n, l]) => `<div class="stat"><div class="n">${esc(n)}</div><div class="l">${esc(l)}</div></div>`).join("");
   $("#health").innerHTML = Object.entries(r.sources || {}).map(([k, v]) =>

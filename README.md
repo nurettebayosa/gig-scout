@@ -2,7 +2,7 @@
 
 Gig Scout is a team of agents that looks for paid freelance work and stops scams before anyone replies. It also drafts proposals for the jobs that fit, but a human reviews and sends every one.
 
-**Live:** https://gig-scout-jet.vercel.app · **Runs:** every 6 hours on GitHub Actions · **Data:** [`public/data`](public/data)
+**Live:** https://gig-scout-jet.vercel.app · **Runs:** four scheduled runs a day on GitHub Actions (GitHub can delay them; 20 runs in the first 8.5 days) · **Data:** [`public/data`](public/data)
 
 ## Why
 
