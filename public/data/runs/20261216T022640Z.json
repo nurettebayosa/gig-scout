@@ -1,0 +1,780 @@
+{
+ "summary": {
+  "run_at": "2026-12-16T02:26:40.629200+00:00",
+  "duration_s": 76.1,
+  "fetched": 186,
+  "new": 18,
+  "blocked": 1,
+  "misfit": 0,
+  "llm_calls": 22,
+  "llm_tokens": 16398,
+  "drafts": 0,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 112
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 6
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.27,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4273,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.99,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5993,
+   "data": {
+    "ok": true,
+    "jobs": 112
+   }
+  },
+  {
+   "t": 5.99,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5993,
+   "data": {
+    "ok": true,
+    "jobs": 6
+   }
+  },
+  {
+   "t": 5.99,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5992,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 6.0,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 186,
+    "new": 18
+   }
+  },
+  {
+   "t": 6.0,
+   "agent": "guard",
+   "subject": "projects.co.id:3e6b1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.0,
+   "agent": "guard",
+   "subject": "projects.co.id:3b6b1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.0,
+   "agent": "guard",
+   "subject": "projects.co.id:536b1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.0,
+   "agent": "guard",
+   "subject": "projects.co.id:5c6b1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 11.0,
+   "agent": "guard",
+   "subject": "freelancer:40868632",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard detailed SaaS MVP project description for fleet and equipment tracking.",
+     "LLM: No requests for malware execution, fake fees, wallet connections, or off-platform migration."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 11.0,
+   "agent": "guard",
+   "subject": "freelancer:40868603",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 13.12,
+   "agent": "guard",
+   "subject": "freelancer:40868602",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard web scraping job request for publicly available directory data",
+     "LLM: Mentions standard automation tools like Selenium and BeautifulSoup for legitimate data collection",
+     "LLM: No requests for malware execution, upfront fees, off-platform communication, or credential theft"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 17.48,
+   "agent": "guard",
+   "subject": "freelancer:40868724",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard mobile app development and deployment job post",
+     "LLM: Requires auditing an existing codebase (TaskPilot) and setting up legitimate payment gateways like Stripe, Apple, and Google in-app purchases",
+     "LLM: No requests for malware execution, upfront fees, off-platform communication evasion, or credential theft"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 20.87,
+   "agent": "guard",
+   "subject": "freelancer:40868683",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard mobile app completion and deployment job post",
+     "LLM: Requires normal technical skills like React Native, Expo, and store publishing",
+     "LLM: No red flags such as malware installers, off-platform payment demands, or account rentals"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 20.87,
+   "agent": "guard",
+   "subject": "freelancer:40868847",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.87,
+   "agent": "guard",
+   "subject": "freelancer:40868840",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.87,
+   "agent": "guard",
+   "subject": "freelancer:40868688",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 21.72,
+   "agent": "guard",
+   "subject": "freelancer:40868609",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard manual QA testing task for a SaaS platform",
+     "LLM: No suspicious downloads, malware, payments, or off-platform redirection requests",
+     "LLM: Reasonable application requirements asking for past project experience"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 23.74,
+   "agent": "guard",
+   "subject": "freelancer:40868597",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard graphic design request for a custom logo.",
+     "LLM: No suspicious download links, executable files, or requests to move off-platform.",
+     "LLM: No payment required to apply or start work."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 23.74,
+   "agent": "guard",
+   "subject": "freelancer:40868845",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 28.15,
+   "agent": "guard",
+   "subject": "freelancer:40868661",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard technical freelance task involving Amazon SES integration and email migration for an existing web platform.",
+     "LLM: No requests for upfront downloads of suspicious files, wallet connections, off-platform payments, or KYC bypass."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 28.15,
+   "agent": "guard",
+   "subject": "superteam:5457fede-a7b9-4a35-9f46-f46b7f870fce",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [
+     "listing does not accept AI-agent submissions: a human must write and submit"
+    ],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 28.15,
+   "agent": "guard",
+   "subject": "devpost:32230",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 29.16,
+   "agent": "matcher",
+   "subject": "projects.co.id:3e6b1d",
+   "ms": null,
+   "data": {
+    "score": 80,
+    "skills_hit": [
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 429.45,
+    "bids": 1,
+    "age_h": 0.3,
+    "lang": "id",
+    "final": 40,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires video editing, graphic design, and content creation for Meta and TikTok ads, which does not match the freelancer's technical full-stack development and data engineering profile.",
+    "risks": [
+     "Lack of professional portfolio in graphic design and video editing for e-commerce",
+     "Requires proficiency in tools like CapCut, Premiere Pro, and Canva which are outside core skills",
+     "High volume of creative asset production (100 assets/month) unrelated to software engineering"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 31.39,
+   "agent": "matcher",
+   "subject": "projects.co.id:3b6b1d",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 613.5,
+    "bids": 2,
+    "age_h": 0.3,
+    "lang": "id",
+    "final": 50,
+    "by": "features+llm",
+    "llm_fit": 30,
+    "why": "The job listing is for a broad IT team expansion covering multiple roles (Full Stack and DevOps) with a vague scope, making it poorly aligned for a targeted freelance deliverable.",
+    "risks": [
+     "Vague project scope and requirements",
+     "Ambiguous team-oriented hiring structure rather than a fixed-scope project",
+     "Low budget for a team-level development role"
+    ],
+    "deliverable": "General software development and DevOps contributions as part of an IT team."
+   }
+  },
+  {
+   "t": 35.5,
+   "agent": "matcher",
+   "subject": "freelancer:40868603",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "python",
+     "web scraping",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 8.88,
+    "bids": 21,
+    "age_h": 5.9,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget of ~$8.88 is extremely low and unrealistic for web scraping multiple websites and structuring employee contact data.",
+    "risks": [
+     "Extremely low budget for the scope of work",
+     "High number of competing bids (21 bids already)",
+     "Vague target volume and website complexity"
+    ],
+    "deliverable": "A structured Excel or CSV file containing scraped employee contact data."
+   }
+  },
+  {
+   "t": 40.46,
+   "agent": "matcher",
+   "subject": "freelancer:40868840",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 49,
+    "age_h": 1.8,
+    "lang": "id",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires senior DevOps infrastructure and multi-region high availability expertise, which is outside the developer's core full-stack and data tooling profile.",
+    "risks": [
+     "Strictly a DevOps/infrastructure engineering role rather than full-stack development",
+     "Multi-region failover and database replication carry high stakes and require specialized networking knowledge",
+     "Budget is low for a complex multi-region HA setup with disaster recovery simulation"
+    ],
+    "deliverable": "Configured multi-region VPS, database replication, Cloudflare failover routing, and a disaster recovery runbook"
+   }
+  },
+  {
+   "t": 45.85,
+   "agent": "matcher",
+   "subject": "freelancer:40868602",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "python",
+     "web scraping",
+     "data processing",
+     "excel",
+     "node"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 213,
+    "age_h": 5.9,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The project requires scraping a massive nationwide directory across all US ZIP codes, which is a massive scope for a budget of $750.",
+    "risks": [
+     "Nationwide ZIP-code level scraping of The Blue Book is likely to hit severe anti-bot protections and CAPTCHAs, requiring",
+     "Vague volume expectations (millions of potential records) for a fixed-price tier."
+    ],
+    "deliverable": "A Python scraping script and a partial or full Excel spreadsheet containing contractor data."
+   }
+  },
+  {
+   "t": 46.79,
+   "agent": "matcher",
+   "subject": "freelancer:40868845",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "javascript",
+     "dashboard",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 219,
+    "age_h": 1.8,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires specific expertise in Google Apps Script and Google Sheets which are outside the freelancer's core stack.",
+    "risks": [
+     "Unfamiliar tech stack (Google Apps Script, Google Sheets backend)",
+     "Extremely high competition with 219 bids",
+     "Low budget ceiling relative to the applicant pool"
+    ],
+    "deliverable": "Bug fixes for the Google Apps Script and Firebase backend"
+   }
+  },
+  {
+   "t": 50.7,
+   "agent": "matcher",
+   "subject": "projects.co.id:536b1d",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 490.8,
+    "bids": 1,
+    "age_h": 4.4,
+    "lang": "id",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires an FB Ads Specialist focused on digital marketing, Meta Ads, and paid acquisition, which completely misaligns with the freelancer's full-stack development and data engineering skillset.",
+    "risks": [
+     "Completely outside the freelancer's technical profile",
+     "Requires marketing and ad campaign management expertise rather than software development"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 52.93,
+   "agent": "matcher",
+   "subject": "freelancer:40868724",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "react"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 30.0,
+    "bids": 64,
+    "age_h": 3.9,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires React Native, Expo, and mobile app store publishing which are outside the freelancer's primary skill set.",
+    "risks": [
+     "Lack of React Native and Expo experience in the profile",
+     "Mobile app store publishing requirements are unfamiliar",
+     "Extremely low budget for a massive audit, bug fixing, and multi-platform deployment scope"
+    ],
+    "deliverable": "Not applicable due to low fit"
+   }
+  },
+  {
+   "t": 58.74,
+   "agent": "matcher",
+   "subject": "devpost:32230",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 5000.0,
+    "bids": 436,
+    "age_h": null,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is a competitive online hackathon with low win probability and hundreds of competitors, making it an unsuitable use of time for freelance client work.",
+    "risks": [
+     "High competition with 436+ bids/participants",
+     "Uncertain compensation dependent on winning prizes",
+     "Vague project scope with no guaranteed client deliverable"
+    ],
+    "deliverable": "A hackathon project submission based on fashion themes"
+   }
+  },
+  {
+   "t": 66.08,
+   "agent": "matcher",
+   "subject": "freelancer:40868683",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "react"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 143,
+    "age_h": 4.4,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires React Native, Expo, and mobile app store deployments, which fall outside the freelancer's core skillset.",
+    "risks": [
+     "Requires React Native and Expo experience which is only in the 'some' category or missing entirely",
+     "App Store and Google Play publishing experience not explicitly backed by profile facts",
+     "Vague scope with a low budget for a complex list of requirements including AI features and GPS integration"
+    ],
+    "deliverable": "Completed TaskPilot mobile app builds submitted to the App Store and Google Play."
+   }
+  },
+  {
+   "t": 67.83,
+   "agent": "matcher",
+   "subject": "freelancer:40868688",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 64,
+    "age_h": 4.4,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The freelancer lacks Shopify app development experience, which is a core requirement for building a Shopify integrated print-on-demand app.",
+    "risks": [
+     "No prior Shopify API or app development experience listed",
+     "High competition with 64 existing bids",
+     "Budget is on the lower side for a complex Shopify app and custom design tool"
+    ],
+    "deliverable": "Not applicable due to lack of Shopify expertise."
+   }
+  },
+  {
+   "t": 71.13,
+   "agent": "matcher",
+   "subject": "freelancer:40868609",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 270.0,
+    "bids": 104,
+    "age_h": 5.8,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The job is for manual QA testing, which is outside the freelancer's core development and data toolbuilding profile.",
+    "risks": [
+     "High competition with 104 bids",
+     "Role is QA-focused rather than development or data tools"
+    ],
+    "deliverable": "A set of documented test use cases and bug reports for the Markdown SaaS platform."
+   }
+  },
+  {
+   "t": 71.9,
+   "agent": "matcher",
+   "subject": "freelancer:40868597",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 952.5,
+    "bids": 115,
+    "age_h": 5.9,
+    "lang": "en",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires graphic design and logo creation, which completely falls outside the freelancer's software development and technical skill set.",
+    "risks": [
+     "Lacks graphic design skills and professional branding experience",
+     "Outside core development profile"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 74.62,
+   "agent": "matcher",
+   "subject": "freelancer:40868661",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 150.0,
+    "bids": 167,
+    "age_h": 4.7,
+    "lang": "en",
+    "final": 25,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The project requires deep platform-specific knowledge of SkaDate/Oxwall (PHP) and Amazon SES integration, but the low budget and high competition (167 bids) make it an inefficient use of time.",
+    "risks": [
+     "SkaDate/Oxwall is a legacy proprietary PHP dating platform which the freelancer has no explicit experience with.",
+     "Very low budget ($100-150) for a comprehensive email audit, AWS SES production access request, and migration.",
+     "Extremely high competition with 167 bids already submitted."
+    ],
+    "deliverable": "Migrated SkaDate/Oxwall outgoing email system to Amazon SES with DNS configurations (SPF, DKIM, DMARC) and testing verification."
+   }
+  },
+  {
+   "t": 75.62,
+   "agent": "matcher",
+   "subject": "superteam:5457fede-a7b9-4a35-9f46-f46b7f870fce",
+   "ms": null,
+   "data": {
+    "score": 25,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 1000,
+    "bids": 97,
+    "age_h": null,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job description is extremely vague and competitive with 97 bids, making it unclear what specific deliverables are required for the race updates.",
+    "risks": [
+     "High competition with 97 existing bids",
+     "Vague scope of work for the winter challenge",
+     "Uncertain alignment with specific technical skills beyond general development"
+    ],
+    "deliverable": "Not clearly defined due to vague scope"
+   }
+  }
+ ]
+}
