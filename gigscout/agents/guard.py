@@ -52,6 +52,10 @@ SCAM_RULES = [
      "buys crypto above market price (money laundering pattern)"),
     (r"\bproxy interview\b|\binterview support\b.{0,120}\b(proxy|selection guarantee|confidential|coding round)\b", 3,
      "proxy interviews / test cheating for hire"),
+    # Gift cards bought for crypto is the usual cash-out route for stolen or scam-bought cards. Building one
+    # can be legit, so it asks a human (weight 2: review) rather than blocking.
+    (r"\bgift ?cards?\b.{0,160}\b(crypto(currency)?|usdt|btc|bitcoin|eth|ltc)\b|\b(crypto(currency)?|usdt|btc|bitcoin)\b.{0,160}\bgift ?cards?\b", 2,
+     "gift cards traded for crypto: a common cash-out route for stolen cards; check the client's licence and anti-money-laundering checks first"),
     (r"\b(bot|traffic) filtering\b.{0,80}\b(user[- ]agent|ip|geo)\b.{0,120}\b(pixel|capi|ads?|reviewers?)\b|\bcloak(ing|er)\b", 3,
      "ad cloaking: shows reviewers a safe page and visitors something else"),
     (r"\bkyc\b.{0,40}\b(verify|verifikasi)\b.{0,40}\b(for me|untuk saya|akun saya)\b", 3, "asks you to pass KYC for someone else"),

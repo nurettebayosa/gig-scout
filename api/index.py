@@ -50,6 +50,22 @@ class Thread(BaseModel):
     messages: list[Msg] = Field(..., min_length=1, max_length=60)
 
 
+# The dashboard runs one inline script and reads the board from GitHub's raw host; nothing else is allowed.
+CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
+       "connect-src 'self' https://raw.githubusercontent.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'")
+
+
+@app.middleware("http")
+async def security_headers(request: Request, call_next):
+    r = await call_next(request)
+    r.headers["X-Content-Type-Options"] = "nosniff"
+    r.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
+    r.headers["X-Frame-Options"] = "DENY"
+    if r.headers.get("content-type", "").startswith("text/html"):
+        r.headers["Content-Security-Policy"] = CSP
+    return r
+
+
 @app.get("/")
 def home():
     return FileResponse(ROOT / "public" / "index.html")

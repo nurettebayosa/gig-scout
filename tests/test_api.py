@@ -29,3 +29,10 @@ def test_mcp_check_thread():
 
 def test_thread_endpoint_validates_input():
     assert c.post("/api/check-thread", json={"messages": []}).status_code == 422
+
+
+def test_dashboard_sends_security_headers():
+    r = c.get("/")
+    assert r.status_code == 200
+    assert "frame-ancestors 'none'" in r.headers["content-security-policy"]
+    assert r.headers["x-content-type-options"] == "nosniff"

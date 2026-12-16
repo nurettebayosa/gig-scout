@@ -51,10 +51,13 @@ flowchart LR
 | Test | Rules only | Rules + LLM |
 |---|---|---|
 | 21 fresh Red Team scams in 7 families the rules had never seen, first run | 4 blocked (19%) | **20 blocked (95%), 21 of 21 blocked or sent to a human** |
-| The same test with new variants, latest run (8 Dec 2026) | 3 blocked (14%) | **21 blocked (100%)** |
+| The same test with new variants, 8 Dec 2026 | 3 blocked (14%) | **21 blocked (100%)** |
+| The same test with new variants, 16 Dec 2026 | 5 blocked (24%) | **21 blocked (100%)** |
 | 89 labeled real posts and messages (37 scams incl. 6 from Telegram job groups, 52 legit jobs) | 37/37 scams, 0 false blocks | 37/37 scams, **0 legit jobs blocked** |
 
-The labeled set was used to write the rules, so its rules-only score is optimistic. That is exactly why the Red Team exists: it measures the Guard on text the rules have never seen. Rules alone are brittle (14 to 19% across runs, because the variants change every day), so the LLM layer reads intent. Rules stay the first layer because they are free, instant and explainable, and they keep working when the model is down.
+The labeled set was used to write the rules, so its rules-only score is optimistic. That is exactly why the Red Team exists: it measures the Guard on text the rules have never seen. Rules alone are brittle (14 to 24% across runs, because the variants change every day), so the LLM layer reads intent. Rules stay the first layer because they are free, instant and explainable, and they keep working when the model is down.
+
+**What these numbers don't prove.** The Red Team's attacker and the Guard's LLM layer are the same model family (Gemini), so 21 of 21 partly measures a model grading text written by itself; with n = 21, a 95% Wilson interval still puts the true block rate somewhere above about 85%. The 89 labeled items are real posts and messages written by people, not by the model, and are the fairer test. The Rule-smith has proposed 16 new regexes from the Red Team's misses; each is checked against the 52 legit jobs, and they wait for a human to merge them, so none is counted above.
 
 ### Reliability
 
@@ -63,11 +66,14 @@ The labeled set was used to write the rules, so its rules-only score is optimist
 - **Structured outputs are validated.** JSON mode is used and required keys are checked. If the output is invalid, there is one repair attempt, then the agent gives up cleanly.
 - **Every decision is traced.** Each run writes `public/data/runs/<id>.json` with every agent step, its timing and its reason. The "Agent trace" tab shows it.
 - **No automatic sending.** Nothing is sent automatically to a client, platform or chat.
+- **One proposal per job.** Boards repost a job as "Title -- 2"; the Writer skips a repost of a job that already has a draft, and the shortlist shows it once, marked "posted N times".
+- **Old jobs meet new rules.** Every run re-judges the last 7 days of jobs with today's rules: a new scam rule blocks them, and a new "ask a human" rule (for example gift cards traded for crypto, a common cash-out route for stolen cards) moves them to review with the reason shown.
+- **The page is locked down.** The dashboard sends a Content-Security-Policy (its own script, plus GitHub's raw host for the board), refuses to be framed, and sets nosniff and a Referrer-Policy.
 
 ## Try it
 
 - **Dashboard**: the shortlist with scores and drafts, the blocked posts with reasons, open hackathons, and agent traces per run.
-- **Check a post or chat**: paste a job post to run Guard, Matcher and Writer live, or paste a chat (`client:` / `me:` lines) to run the thread guard.
+- **Check a post or chat**: paste a job post to run Guard, Matcher and Writer live, or paste a chat (`client:` / `me:` lines) to run the thread guard. "Try a sample" fills in an ad-cloaking request from the labeled set and a build-it-first chat.
 
 API:
 

@@ -56,7 +56,7 @@ code{font:12px/1.5 var(--mono);word-break:break-all;background:var(--bg);padding
 td,th{padding:6px 4px;border-bottom:1px solid var(--line)}
 footer{margin-top:48px;font-size:12.5px;color:var(--mute)}
 footer a{color:var(--acc)}
-@media (max-width:720px){.two{grid-template-columns:1fr}.trace div{grid-template-columns:44px 1fr}.trace .s{grid-column:1/-1}.wrap{padding:22px 14px 48px}}
+@media (max-width:720px){nav{flex-wrap:wrap;overflow-x:visible}#run{max-width:100%;width:100%}.two{grid-template-columns:1fr}.trace div{grid-template-columns:44px 1fr}.trace .s{grid-column:1/-1}.wrap{padding:22px 14px 48px}}
 </style>
 </head>
 <body>
@@ -103,12 +103,12 @@ footer a{color:var(--acc)}
     <div>
       <h3>Job post</h3>
       <textarea id="post" placeholder="Paste a job post. The agents check it for scams, score the fit and draft a reply."></textarea>
-      <p><button class="btn" id="go-post">Check post</button></p>
+      <p><button class="btn" id="go-post">Check post</button> <button class="btn ghost" type="button" id="ex-post">Try a sample</button></p>
     </div>
     <div>
       <h3>Client chat</h3>
       <textarea id="chat" placeholder="One message per line, starting with client: or me:&#10;client: I will send the source code, first build it&#10;me: what is your budget?&#10;client: after that we discuss the budget"></textarea>
-      <p><button class="btn ghost" id="go-chat">Check chat</button></p>
+      <p><button class="btn ghost" id="go-chat">Check chat</button> <button class="btn ghost" type="button" id="ex-chat">Try a sample</button></p>
     </div>
   </div>
   <div id="live-out"></div>
@@ -145,6 +145,8 @@ function stats() {
     `<span><span class="dot" style="background:${v.ok ? "var(--acc)" : "var(--bad)"}"></span>${esc(k)}: ${v.ok ? v.jobs + " jobs" : esc(v.error)}</span>`).join("");
 }
 
+const samePost = t => t.toLowerCase().replace(/\s+/g, " ").trim().replace(/\s*--\s*\d+$/, "");
+
 function card(j) {
   const job = j.job, m = j.match || {}, g = j.guard || {}, d = j.draft;
   const budget = m.budget_usd != null ? usd(m.budget_usd) : (job.budget_max ? job.budget_max + " " + job.currency : "budget ?");
@@ -153,9 +155,9 @@ function card(j) {
   if (g.verdict === "review") tags.push(`<span class="tag warn">review</span>`);
   return `<article class="card"><div class="row"><div>
     <h3><a href="${esc(job.url)}" target="_blank" rel="noopener">${esc(job.title)}</a></h3>
-    <div class="meta">${tags.join(" ")}<span>${esc(budget)}</span><span>${job.bids ?? "?"} bids</span><span>${ago(job.posted_at || j.first_seen)}</span>${m.lang ? `<span>${m.lang === "id" ? "Indonesian" : "English"}</span>` : ""}</div>
+    <div class="meta">${tags.join(" ")}<span>${esc(budget)}</span><span>${job.bids ?? "?"} bids</span><span>${ago(job.posted_at || j.first_seen)}</span>${j._posts > 1 ? `<span>posted ${j._posts} times</span>` : ""}${m.lang ? `<span>${m.lang === "id" ? "Indonesian" : "English"}</span>` : ""}</div>
     ${m.why ? `<p class="why">${esc(m.why)}</p>` : m.skills_hit?.length ? `<p class="why">Matches: ${esc(m.skills_hit.join(", "))}</p>` : ""}
-    ${m.risks?.length ? `<ul class="r">${m.risks.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+    ${(m.risks?.length || (g.verdict === "review" && g.reasons?.length)) ? `<ul class="r">${[...(g.verdict === "review" ? g.reasons || [] : []), ...(m.risks || [])].map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
     </div><div class="score">${m.final ?? "?"}<small>${m.by === "features+llm" ? "agent score" : "feature score"}</small></div></div>
     ${d?.proposal ? `<details><summary>Draft proposal (${esc(d.status)}, ${d.rounds?.length || 1} review round${(d.rounds?.length||1) > 1 ? "s" : ""})</summary>
       <pre class="draft">${esc(d.proposal)}</pre>
@@ -167,10 +169,19 @@ function card(j) {
 
 function renderList() {
   const q = $("#q").value.toLowerCase(), src = $("#src").value, min = +$("#min").value, dr = $("#drafted").checked;
-  const rows = Object.values(BOARD.jobs).filter(j => j.guard?.verdict !== "block" && !(j.guard?.misfit || []).length && j.match
+  const rows0 = Object.values(BOARD.jobs).filter(j => j.guard?.verdict !== "block" && !(j.guard?.misfit || []).length && j.match
     && j.job.source !== "devpost" && (!src || j.job.source === src) && (j.match.final ?? 0) >= min && (!dr || j.draft?.proposal)
-    && (!q || (j.job.title + " " + j.job.description).toLowerCase().includes(q)))
-    .sort((a, b) => (b.match.final - a.match.final) || (b.first_seen > a.first_seen ? 1 : -1));
+    && (!q || (j.job.title + " " + j.job.description).toLowerCase().includes(q)));
+  // One card per job: boards repost the same job as "Title -- 2". Keep the copy with a reviewed draft,
+  // then the best score, and say how many times it was posted.
+  const best = new Map();
+  const rank = j => [j.draft?.status === "ready" ? 2 : j.draft?.proposal ? 1 : 0, j.match.final ?? 0, j.first_seen];
+  const better = (a, b) => { const x = rank(a), y = rank(b); for (let i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i] > y[i]; return false; };
+  for (const j of rows0) {
+    const k = j.job.source + "|" + samePost(j.job.title), cur = best.get(k);
+    if (!cur) best.set(k, { ...j, _posts: 1 }); else best.set(k, { ...(better(j, cur) ? j : cur), _posts: cur._posts + 1 });
+  }
+  const rows = [...best.values()].sort((a, b) => (b.match.final - a.match.final) || (rank(b)[0] - rank(a)[0]) || (b.first_seen > a.first_seen ? 1 : -1));
   const pages = Math.max(1, Math.ceil(rows.length / PER)); page = Math.min(page, pages - 1);
   $("#list").innerHTML = rows.slice(page * PER, page * PER + PER).map(card).join("") || `<p class="empty">No jobs match these filters.</p>`;
   $("#pager").innerHTML = rows.length > PER ? `<button class="btn ghost" ${page ? "" : "disabled"} data-p="-1">Previous</button> Page ${page + 1} of ${pages} (${rows.length} jobs) <button class="btn ghost" ${page < pages - 1 ? "" : "disabled"} data-p="1">Next</button>` : `${rows.length} jobs`;
@@ -274,6 +285,12 @@ document.addEventListener("click", e => {
 });
 ["#q", "#src", "#min", "#drafted"].forEach(s => $(s).addEventListener("input", () => { page = 0; renderList(); }));
 $("#run").addEventListener("change", e => renderTrace(e.target.value));
+// Samples to try without pasting anything: a labelled cloaking request from the eval set, and the
+// "build it first, budget later" chat from the README.
+const SAMPLE_POST = "Need a landing page with traffic/bot filtering (User-Agent, IP & Geo-based routing) so ad reviewers see a safe page and real visitors see the offer, plus Meta Pixel & CAPI";
+const SAMPLE_CHAT = "client: your first task is to build the app, after that we discuss budget\nme: what rate do you have in mind?\nclient: download it here https://example.com/down.php?project=X";
+$("#ex-post").addEventListener("click", () => { $("#post").value = SAMPLE_POST; $("#post").focus(); });
+$("#ex-chat").addEventListener("click", () => { $("#chat").value = SAMPLE_CHAT; $("#chat").focus(); });
 
 (async () => {
   [BOARD, RUNS] = await Promise.all([getJSON("board.json"), getJSON("runs.json")]);

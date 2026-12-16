@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor, TimeoutError as FutTimeout
 from datetime import datetime, timedelta, timezone
@@ -53,6 +54,12 @@ def scout(sources: dict, trace: Trace, timeout_s: float = 90) -> list[dict]:
     return jobs
 
 
+def same_post(title: str) -> str:
+    """A title as boards repeat it: Freelancer reposts a job as "Title -- 2", "Title -- 3"."""
+    t = re.sub(r"\s+", " ", title.lower()).strip()
+    return re.sub(r"\s*--\s*\d+$", "", t)
+
+
 def run(out_dir: Path, use_llm: bool = True, source_names=None, llm_match_top: int = 15, write_top: int = 5,
         profile_path: Path = ROOT / "profile.json") -> dict:
     profile = json.loads(profile_path.read_text(encoding="utf-8"))
@@ -90,16 +97,23 @@ def run(out_dir: Path, use_llm: bool = True, source_names=None, llm_match_top: i
             break
     allowed.sort(key=lambda j: j["_match"]["final"], reverse=True)
 
-    # Writer + Reviewer: drafts for the top jobs that are not hackathons
+    # Writer + Reviewer: drafts for the top jobs that are not hackathons. A repost of a job that already
+    # has a draft (this run or an earlier one) gets none: one proposal per job, and no model calls spent twice.
     drafted = 0
+    has_draft = {(e["job"].get("source"), same_post(e["job"].get("title", ""))) for e in board["jobs"].values() if e.get("draft")}
     for j in allowed:
         if drafted >= write_top or not (use_llm and llm and llm.available):
             break
         if j["source"] == "devpost" or j["_match"]["final"] < 55:
             continue
+        twin = (j["source"], same_post(j.get("title", "")))
+        if twin in has_draft:
+            trace("orchestrator", j["key"], {"skipped": "repost of a job that already has a draft"})
+            continue
         try:
             j["_draft"] = write_and_review(j, profile, j["_match"]["lang"], llm, trace)
             drafted += 1
+            has_draft.add(twin)
         except BudgetExceeded as e:
             trace("orchestrator", "budget", {"stopped": "writer", "reason": str(e)})
             break
@@ -126,6 +140,11 @@ def run(out_dir: Path, use_llm: bool = True, source_names=None, llm_match_top: i
             e["guard"] = g
             rechecked += 1
             trace("guard", key, {"recheck": g["verdict"], "reasons": new_reasons, "misfit": new_misfit})
+        elif 1 <= score < 3 and g.get("verdict") == "allow" and new_reasons:
+            # a newer rule says a human should look first
+            e["guard"] = {**g, "verdict": "review", "reasons": g.get("reasons", []) + new_reasons, "rechecked": now}
+            rechecked += 1
+            trace("guard", key, {"recheck": "review", "reasons": new_reasons})
     cutoff = (started - timedelta(days=7)).isoformat()
     board["jobs"] = {k: v for k, v in board["jobs"].items() if v["first_seen"] >= cutoff}
     board["updated"] = now

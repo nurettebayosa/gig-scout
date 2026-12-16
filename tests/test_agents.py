@@ -170,3 +170,16 @@ def test_redteam_drops_rules_that_would_block_real_jobs():
     statuses = sorted(p["status"] for p in r["proposals"])
     assert statuses == ["queued", "rejected"]
     assert any("legit" in p["why"] for p in r["proposals"] if p["status"] == "rejected")
+
+
+def test_guard_sends_gift_card_to_crypto_to_a_human():
+    score, reasons, _, _ = rule_check("Build a platform where users sell unused gift cards in exchange for cryptocurrency (USDT, BTC)")
+    assert 1 <= score < 3 and any("gift cards" in r for r in reasons)
+    score, _, _, _ = rule_check("Add a gift card balance page to our Shopify store")
+    assert score == 0
+
+
+def test_reposts_share_one_title():
+    from gigscout.orchestrator import same_post
+    assert same_post("Homes for Sale Listings Website -- 2") == same_post("Homes for Sale Listings Website")
+    assert same_post("Phase - 2 of the app") != same_post("Phase of the app")
