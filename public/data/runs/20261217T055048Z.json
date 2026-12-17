@@ -1,0 +1,821 @@
+{
+ "summary": {
+  "run_at": "2026-12-17T05:50:48.300404+00:00",
+  "duration_s": 79.9,
+  "fetched": 179,
+  "new": 17,
+  "blocked": 0,
+  "misfit": 0,
+  "llm_calls": 28,
+  "llm_tokens": 21876,
+  "drafts": 2,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 105
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 6
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.7,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4695,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.79,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5792,
+   "data": {
+    "ok": true,
+    "jobs": 105
+   }
+  },
+  {
+   "t": 5.79,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5792,
+   "data": {
+    "ok": true,
+    "jobs": 6
+   }
+  },
+  {
+   "t": 5.79,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5792,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.79,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 179,
+    "new": 17
+   }
+  },
+  {
+   "t": 6.58,
+   "agent": "guard",
+   "subject": "freelancer:40870586",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate technical requirements for a specific financial market data API (CME MBOFD).",
+     "LLM: Payment through the platform escrow after successful verification.",
+     "LLM: No requests for malware downloads, wallet connections, or off-platform communication."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 7.54,
+   "agent": "guard",
+   "subject": "freelancer:40870909",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard fintech mobile app development job post",
+     "LLM: No suspicious requests such as downloading external executables, paying fees, or moving off-platform prematurely",
+     "LLM: Requests standard portfolio and project quotation"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 8.76,
+   "agent": "guard",
+   "subject": "freelancer:40870779",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate job post for building a food delivery MVP.",
+     "LLM: Discusses standard software requirements, tech stack, and milestone phases.",
+     "LLM: No suspicious links, malware download requests, fee demands, or off-platform payment steering."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 9.54,
+   "agent": "guard",
+   "subject": "freelancer:40870840",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard project specification for building a custom crash game platform.",
+     "LLM: No suspicious requests for downloading unknown executables, paying fees, or moving off-platform prematurely.",
+     "LLM: Asking for previous relevant work and a fixed-price quotation is standard legitimate client behavior."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 9.54,
+   "agent": "guard",
+   "subject": "freelancer:40870841",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.54,
+   "agent": "guard",
+   "subject": "freelancer:40870822",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.54,
+   "agent": "guard",
+   "subject": "freelancer:40870743",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 10.59,
+   "agent": "guard",
+   "subject": "freelancer:40870530",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard creative web design and development project posting",
+     "LLM: Focuses on building an immersive 3D/AI website framework",
+     "LLM: No suspicious download links, malware requests, or off-platform payment scams detected"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 10.59,
+   "agent": "guard",
+   "subject": "freelancer:40870872",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 10.59,
+   "agent": "guard",
+   "subject": "freelancer:40870819",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 11.54,
+   "agent": "guard",
+   "subject": "freelancer:40870742",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate freelance job post for a Power BI and SAP Business One dashboard",
+     "LLM: Clearly defines project scope, data sources, deliverables, and timeline without red flags",
+     "LLM: No requests for malware, upfront payments, off-platform communication, or sensitive wallet info"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 11.54,
+   "agent": "guard",
+   "subject": "freelancer:40870678",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 11.54,
+   "agent": "guard",
+   "subject": "freelancer:40870672",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 11.54,
+   "agent": "guard",
+   "subject": "freelancer:40870669",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 11.54,
+   "agent": "guard",
+   "subject": "freelancer:40870557",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 11.54,
+   "agent": "guard",
+   "subject": "freelancer:40870916",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 12.5,
+   "agent": "guard",
+   "subject": "freelancer:40870917",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate job post for a Meta Ads specialist for a WooCommerce store",
+     "LLM: No requests for upfront downloads, malware, off-platform movement, or scam patterns"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 13.71,
+   "agent": "matcher",
+   "subject": "freelancer:40870840",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "javascript",
+     "telegram bot",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 59.17,
+    "bids": 26,
+    "age_h": 0.9,
+    "lang": "en",
+    "final": 50,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget of ~$60 is absurdly low for a complex real-time crash game platform requiring WebSockets, provably fair algorithms, and extensive admin features.",
+    "risks": [
+     "Extremely underpaid budget for a massive full-stack gaming platform scope",
+     "High competition with 26+ bids already",
+     "Requires specialized real-time crash game engine experience"
+    ],
+    "deliverable": "Source code and deployment for an Aviator Crash Game platform"
+   }
+  },
+  {
+   "t": 14.71,
+   "agent": "matcher",
+   "subject": "freelancer:40870909",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "php",
+     "react",
+     "dashboard",
+     "flutter"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 3550.3,
+    "bids": 84,
+    "age_h": 0.2,
+    "lang": "en",
+    "final": 50,
+    "by": "features+llm",
+    "llm_fit": 35,
+    "why": "The project requires mobile app development and store deployment, but the freelancer only has 'some' experience with Flutter and lacks native mobile deployment and fintech/KYC API experience.",
+    "risks": [
+     "Native iOS and Android deployment experience is not strongly demonstrated in the profile",
+     "Lack of direct experience with regulated KYC and credit score integrations",
+     "High competition with 84 bids already placed"
+    ],
+    "deliverable": "Backend API and admin dashboard, with partial mobile app components"
+   }
+  },
+  {
+   "t": 15.68,
+   "agent": "matcher",
+   "subject": "freelancer:40870678",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "react",
+     "javascript",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 30.0,
+    "bids": 112,
+    "age_h": 3.0,
+    "lang": "en",
+    "final": 80,
+    "by": "features+llm",
+    "llm_fit": 95,
+    "why": "The project is a standard dashboard prototype with mock data which directly matches the freelancer's strong skill set in React, TypeScript, and dashboard development.",
+    "risks": [
+     "Extremely high competition with 112 bids already",
+     "Budget is listed as a placeholder/lowest range requiring a custom quote"
+    ],
+    "deliverable": "Source code for the dashboard prototype, setup instructions in a README, and a demo link or screenshots."
+   }
+  },
+  {
+   "t": 16.63,
+   "agent": "matcher",
+   "subject": "freelancer:40870672",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "php",
+     "javascript",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 30.0,
+    "bids": 110,
+    "age_h": 3.1,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget of $10-$30 is extremely low and unrealistic for building a functional interactive dashboard prototype, even with the required skills.",
+    "risks": [
+     "Extremely low budget range ($10-$30) indicates poor compensation",
+     "High competition with over 110 bids already submitted",
+     "Ambiguous scope regarding exact data visualization and component requirements"
+    ],
+    "deliverable": "Source code for the dashboard prototype, a README file, and a demo link or screenshots."
+   }
+  },
+  {
+   "t": 17.43,
+   "agent": "matcher",
+   "subject": "freelancer:40870822",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 30.0,
+    "bids": 34,
+    "age_h": 1.1,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires writing an academic empirical research paper with advanced econometric methodology for journal publication, which falls completely outside the freelancer's software development and data tool profile.",
+    "risks": [
+     "Extremely low budget for writing a publication-ready academic paper",
+     "Requires advanced econometrics and domain expertise in business/economics research",
+     "High competition with 34 existing bids"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 21.25,
+   "agent": "matcher",
+   "subject": "freelancer:40870819",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "dashboard",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 8.88,
+    "bids": 17,
+    "age_h": 1.0,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The project requires Power BI which is not in the freelancer's skill set, and the budget is extremely low.",
+    "risks": [
+     "Requires Power BI expertise which is not listed in skills",
+     "Extremely low budget (~$8.88)",
+     "High competition with 17 bids already"
+    ],
+    "deliverable": "Completed Power BI report with data model and refresh setup"
+   }
+  },
+  {
+   "t": 24.84,
+   "agent": "matcher",
+   "subject": "freelancer:40870916",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 43,
+    "age_h": 0.1,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires a mobile app vulnerability assessment, which is outside your core full-stack and bot development profile despite having pentest listed under some.",
+    "risks": [
+     "High competition with 43 bids",
+     "Mobile app pentesting requires specialized reverse engineering and platform-specific knowledge",
+     "Limited practical experience shown in mobile app security audits"
+    ],
+    "deliverable": "Security assessment report with findings, severity, impact, and remediation recommendations."
+   }
+  },
+  {
+   "t": 25.93,
+   "agent": "matcher",
+   "subject": "freelancer:40870586",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 90,
+    "age_h": 4.5,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires finding and verifying an institutional-grade, real-time unaggregated raw CME MBOFD market data API for under $100/month, which is commercially and technically impossible given CME market data fees and exchange licensing costs.",
+    "risks": [
+     "Unrealistic budget for official CME MBO (Market by Order) feed data costs, which typically run in the thousands per mont",
+     "Requires identifying a third-party retail provider that streams true un-conflated MBO for micro futures within an imposs",
+     "High competition with 90 bids already."
+    ],
+    "deliverable": "A verified live market data API source and working read-only connection test for MNQ, MES, MGC, and MCL."
+   }
+  },
+  {
+   "t": 26.75,
+   "agent": "matcher",
+   "subject": "freelancer:40870557",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 79,
+    "age_h": 5.1,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires video creation, 3D motion design, and Instagram ad production, which are entirely outside the freelancer's software development and data tool profile.",
+    "risks": [
+     "No video production or 3D motion design skills",
+     "High competition with 79 bids",
+     "Requires specialized video editing and voiceover work rather than coding"
+    ],
+    "deliverable": "Two Instagram Reel video ads with 3D motion and voiceover"
+   }
+  },
+  {
+   "t": 27.75,
+   "agent": "matcher",
+   "subject": "freelancer:40870743",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 138,
+    "age_h": 2.1,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires full-time WordPress development, customer support via calls in Spanish, and specific portfolio pieces that the freelancer lacks.",
+    "risks": [
+     "Requires full-time availability (fixed hours)",
+     "Requires WordPress portfolio and experience which is not listed in the profile",
+     "Requires customer support via calls in Spanish, while the profile lists Indonesian and English"
+    ],
+    "deliverable": "WordPress websites and customer support logs"
+   }
+  },
+  {
+   "t": 28.74,
+   "agent": "matcher",
+   "subject": "freelancer:40870779",
+   "ms": null,
+   "data": {
+    "score": 38,
+    "skills_hit": [
+     "react",
+     "next.js",
+     "flutter"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 247,
+    "age_h": 1.7,
+    "lang": "en",
+    "final": 29,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget is extremely low for a massive multi-role real-time system with complex engines like dual inventory and thermal printing, and there are 247 competing bids.",
+    "risks": [
+     "Massive scope for a $750 budget",
+     "High competition with 247 bids",
+     "Complex real-time requirements including thermal printing and driver logistics"
+    ],
+    "deliverable": "Phase 1 Operational MVP source code for food delivery platform"
+   }
+  },
+  {
+   "t": 50.27,
+   "agent": "matcher",
+   "subject": "freelancer:40870841",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 87,
+    "age_h": 0.7,
+    "lang": "en",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires dedicated UI/UX design and Figma prototyping for web and mobile apps, which falls outside the freelancer's full-stack development profile.",
+    "risks": [
+     "Job requires specialized UI/UX design skills and a portfolio of design work, which the freelancer does not focus on.",
+     "Low budget and high competition (87 bids)."
+    ],
+    "deliverable": "Figma source file with UI/UX designs and wireframes"
+   }
+  },
+  {
+   "t": 67.65,
+   "agent": "matcher",
+   "subject": "freelancer:40870530",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 810.0,
+    "bids": 100,
+    "age_h": 5.5,
+    "lang": "en",
+    "final": 25,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The project requires advanced 3D web design and AI-generated immersive environments (Three.js/WebGL/gothic-futuristic aesthetics), which falls outside the profile's backend, data, and bot-focused full-stack skillset.",
+    "risks": [
+     "Heavy emphasis on high-end creative 3D design and aesthetic direction which is not a core strength",
+     "Complex reusable modular framework requirement for generative AI environments",
+     "Crowded bidding competition with 100+ bids"
+    ],
+    "deliverable": "A responsive website with basic booking and gallery functionality, likely lacking the requested high-end 3D cinematic visual polish."
+   }
+  },
+  {
+   "t": 68.33,
+   "agent": "matcher",
+   "subject": "freelancer:40870742",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "dashboard",
+     "excel"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 750.0,
+    "bids": 91,
+    "age_h": 2.1,
+    "lang": "en",
+    "final": 25,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires specialized Power BI and SAP Business One integration expertise, which are not present in the freelancer's profile.",
+    "risks": [
+     "No Power BI experience listed",
+     "No SAP Business One or SAP HANA experience",
+     "High competition with 91 bids"
+    ],
+    "deliverable": "Power BI sales dashboard"
+   }
+  },
+  {
+   "t": 69.44,
+   "agent": "matcher",
+   "subject": "freelancer:40870669",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 30.0,
+    "bids": 91,
+    "age_h": 3.1,
+    "lang": "en",
+    "final": 62,
+    "by": "features+llm",
+    "llm_fit": 95,
+    "why": "The freelancer has strong full-stack skills in React, Python, and dashboard development, making this prototype easy to deliver.",
+    "risks": [
+     "Extremely low budget range specified in the posting",
+     "High competition with 91 bids already"
+    ],
+    "deliverable": "Working prototype source code, setup README, and a demo link or screenshots."
+   }
+  },
+  {
+   "t": 71.62,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40870678",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "25.0 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 141,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 79.4,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40870669",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "30 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 126,
+      "fixes": [
+       "Remove AI-sounding phrasing ('Building a working prototype... needs a clean, zero cost stack')",
+       "Add a specific factual tie-in from the candidate's background (e.g., mention experience building dashboards like the launchpad analytics or camera sorting stati",
+       "Make the plan slightly more concrete by naming specific lightweight tech stacks (like FastAPI/Python or similar) used in past projects"
+      ]
+     },
+     {
+      "round": 1,
+      "words": 139,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  }
+ ]
+}
