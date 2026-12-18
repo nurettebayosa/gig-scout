@@ -1,0 +1,937 @@
+{
+ "summary": {
+  "run_at": "2026-12-18T05:21:05.355477+00:00",
+  "duration_s": 120.7,
+  "fetched": 181,
+  "new": 21,
+  "blocked": 1,
+  "misfit": 0,
+  "llm_calls": 37,
+  "llm_tokens": 26724,
+  "drafts": 3,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 105
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 8
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.24,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4234,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.76,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5758,
+   "data": {
+    "ok": true,
+    "jobs": 105
+   }
+  },
+  {
+   "t": 5.76,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5758,
+   "data": {
+    "ok": true,
+    "jobs": 8
+   }
+  },
+  {
+   "t": 5.76,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5758,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.76,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 181,
+    "new": 21
+   }
+  },
+  {
+   "t": 5.76,
+   "agent": "guard",
+   "subject": "projects.co.id:ef6b1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.77,
+   "agent": "guard",
+   "subject": "projects.co.id:ec6b1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.77,
+   "agent": "guard",
+   "subject": "projects.co.id:e96b1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.77,
+   "agent": "guard",
+   "subject": "projects.co.id:7d6b1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.77,
+   "agent": "guard",
+   "subject": "projects.co.id:726a1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.77,
+   "agent": "guard",
+   "subject": "projects.co.id:5a6a1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.77,
+   "agent": "guard",
+   "subject": "freelancer:40872724",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.58,
+   "agent": "guard",
+   "subject": "freelancer:40872558",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard software development project post for an existing SaaS application",
+     "LLM: Uses legitimate tech stack (Python, FastAPI, React, Supabase, GCP)",
+     "LLM: Mentions standard milestone payments contingent upon deliverables and testing",
+     "LLM: Requires an NDA before sharing proprietary audit details, which is normal practice"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 6.58,
+   "agent": "guard",
+   "subject": "freelancer:40858919",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.58,
+   "agent": "guard",
+   "subject": "freelancer:40872865",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.58,
+   "agent": "guard",
+   "subject": "freelancer:40872793",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.58,
+   "agent": "guard",
+   "subject": "freelancer:40872784",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.14,
+   "agent": "guard",
+   "subject": "freelancer:40872766",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate software development project post for a custom SaaS application",
+     "LLM: Requests normal proposal details like tech stack, timeline, and milestones",
+     "LLM: No suspicious links, file downloads, requests for upfront fees, or attempts to move off-platform"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 8.9,
+   "agent": "guard",
+   "subject": "freelancer:40872714",
+   "ms": null,
+   "data": {
+    "verdict": "review",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: seeking experience in bypassing ad policies for high-risk sectors (casinos, visas)",
+     "LLM: explicitly asks to know 'tricks' to avoid account suspensions",
+     "LLM: compensation based on ad spend reloading suggests high-risk grey-hat media buying"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "policy evasion / gray-hat advertising",
+    "llm_confidence": 0.85
+   }
+  },
+  {
+   "t": 8.9,
+   "agent": "guard",
+   "subject": "freelancer:40872575",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.93,
+   "agent": "guard",
+   "subject": "freelancer:40872644",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate job post for building a fintech dashboard application.",
+     "LLM: No requests for malware execution, upfront fees, off-platform migration, or credential harvesting."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 9.93,
+   "agent": "guard",
+   "subject": "freelancer:40872514",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.93,
+   "agent": "guard",
+   "subject": "freelancer:40872682",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 11.01,
+   "agent": "guard",
+   "subject": "freelancer:40872616",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard technical bug fix request for an existing web framework (Vendure)",
+     "LLM: No requests to run untrusted third-party binaries, installers, or wallet connections",
+     "LLM: No suspicious off-platform payment demands or fee scams"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 11.01,
+   "agent": "guard",
+   "subject": "freelancer:40872545",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 13.99,
+   "agent": "guard",
+   "subject": "freelancer:40872829",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard technical job post for reverse engineering and modifying authorized APKs",
+     "LLM: No requests for upfront downloads of untrusted binaries, malware, or off-platform scams",
+     "LLM: Asks for portfolio and previous projects which is standard for hiring"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 15.49,
+   "agent": "matcher",
+   "subject": "freelancer:40872766",
+   "ms": null,
+   "data": {
+    "score": 75,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 43,
+    "age_h": 1.8,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget of ~$17.75 for a complete custom multi-role EdTech SaaS with Razorpay integration is absurdly low and unrealistic.",
+    "risks": [
+     "Extremely underpaid budget for a full SaaS application",
+     "High competition with 43 existing bids",
+     "Requires specific payment gateway (Razorpay) which may not align with freelancer's typical stack"
+    ],
+    "deliverable": "Not recommended to pursue due to severe underpricing."
+   }
+  },
+  {
+   "t": 16.3,
+   "agent": "matcher",
+   "subject": "projects.co.id:ef6b1d",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 184.05,
+    "bids": 4,
+    "age_h": 0.4,
+    "lang": "id",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires social media management and video/photo editing for Instagram and Threads, which falls entirely outside the developer's technical profile of coding, bots, and dashboards.",
+    "risks": [
+     "No experience in social media management or graphic/video editing listed",
+     "Requires ongoing content creation and video editing instead of software development"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 17.7,
+   "agent": "matcher",
+   "subject": "projects.co.id:ec6b1d",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 73.62,
+    "bids": 5,
+    "age_h": 0.4,
+    "lang": "id",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is a manual e-commerce product uploading task for shoes, which is completely unrelated to the freelancer's software development and data engineering profile.",
+    "risks": [
+     "Low budget for manual labor",
+     "Completely outside technical skill set"
+    ],
+    "deliverable": "Uploaded product listings on website, TikTok, and Instagram"
+   }
+  },
+  {
+   "t": 20.47,
+   "agent": "matcher",
+   "subject": "projects.co.id:7d6b1d",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 184.05,
+    "bids": 0,
+    "age_h": 1.6,
+    "lang": "id",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires video creation, editing, and content creation for bedding products, which completely misaligns with the freelancer's full-stack development, Python, and data tool profile.",
+    "risks": [
+     "No video editing or content creation skills in profile",
+     "Requires physical shoots for home-living products",
+     "Completely outside technical development domain"
+    ],
+    "deliverable": "TikTok and Instagram Reels videos with scripts and shot lists"
+   }
+  },
+  {
+   "t": 21.72,
+   "agent": "matcher",
+   "subject": "freelancer:40872865",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 29.59,
+    "bids": 1,
+    "age_h": 0.2,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a licensed medical doctor (Dermatologist with MBBS and residency), which completely mismatches the candidate's full-stack development profile.",
+    "risks": [
+     "Requires medical degree and clinical residency",
+     "Strictly outside professional domain"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 24.41,
+   "agent": "matcher",
+   "subject": "projects.co.id:e96b1d",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 49.08,
+    "bids": 13,
+    "age_h": 1.6,
+    "lang": "id",
+    "final": 50,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The job is a content creation and document compilation task using AI, which is low-paying and outside the core technical development profile.",
+    "risks": [
+     "Very low budget (~$49)",
+     "Task focuses on PDF compilation and content editing rather than coding",
+     "High competition with 13 bids already"
+    ],
+    "deliverable": "10 compiled and formatted CPNS PDF modules based on templates and Claude output."
+   }
+  },
+  {
+   "t": 25.05,
+   "agent": "matcher",
+   "subject": "freelancer:40872829",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 55,
+    "age_h": 0.7,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires advanced Android APK reverse engineering, Smali, Java/Kotlin, and tools like APKTool, which are completely outside the freelancer's stated profile.",
+    "risks": [
+     "Lacks Android reverse engineering and Smali experience",
+     "No background in APK decompilation and modification",
+     "Requires specialized mobile security and patching skills not present in profile"
+    ],
+    "deliverable": "Modified and re-signed Android APK file"
+   }
+  },
+  {
+   "t": 26.58,
+   "agent": "matcher",
+   "subject": "freelancer:40872558",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "python",
+     "fastapi",
+     "php",
+     "mysql",
+     "react"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 5000.0,
+    "bids": 207,
+    "age_h": 5.7,
+    "lang": "en",
+    "final": 62,
+    "by": "features+llm",
+    "llm_fit": 75,
+    "why": "The project stack (Python, FastAPI, React, Supabase, Anthropic Claude) aligns well with the freelancer's strong skills, though the timeline is tight and it asks for a 'development team'.",
+    "risks": [
+     "Requires a team while the freelancer is an individual",
+     "Aggressive 7 to 10 day soft launch timeline",
+     "Requires coordinating with third-party payment and credit APIs under strict compliance"
+    ],
+    "deliverable": "Completed and secured AI-powered financial SaaS deployed to Google Cloud Run with integrated payment, credit, and Claude AI features."
+   }
+  },
+  {
+   "t": 27.38,
+   "agent": "matcher",
+   "subject": "freelancer:40872644",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "react",
+     "dashboard",
+     "excel",
+     "automation",
+     "node"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 5000.0,
+    "bids": 228,
+    "age_h": 4.3,
+    "lang": "en",
+    "final": 68,
+    "by": "features+llm",
+    "llm_fit": 85,
+    "why": "The project requires full-stack dashboard development, data ingestion from Excel/CSV, and AI automation, all of which align directly with the freelancer's core skills and past projects.",
+    "risks": [
+     "High competition with 228 bids",
+     "Fintech security and compliance demands are high"
+    ],
+    "deliverable": "A functional fintech web application with financial dashboards, data ingestion pipelines for files and accounts, and AI-powered categorization."
+   }
+  },
+  {
+   "t": 36.22,
+   "agent": "matcher",
+   "subject": "freelancer:40872682",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "javascript",
+     "dashboard",
+     "data processing"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 132,
+    "age_h": 3.5,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget of $15-25 is extremely low for building a custom analytics and statistics dashboard with charts.",
+    "risks": [
+     "Extremely low budget for a dashboard project",
+     "High competition with 132 bids already",
+     "Vague requirements regarding data source availability for Lucky Jet"
+    ],
+    "deliverable": "A functional web dashboard displaying historical game statistics and trend charts."
+   }
+  },
+  {
+   "t": 43.21,
+   "agent": "matcher",
+   "subject": "freelancer:40872616",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "javascript",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 294,
+    "age_h": 4.8,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "While the freelancer knows TypeScript and web development, Vendure (Node.js/Angular-based e-commerce framework) is outside their listed primary stack of Laravel, React, and FastAPI.",
+    "risks": [
+     "Unfamiliarity with Vendure's internal architecture and Angular-based admin UI",
+     "Extremely high competition with nearly 300 bids already submitted",
+     "Potential environment or build configuration issues specific to Vendure that may take longer than budgeted"
+    ],
+    "deliverable": "A diagnosed and fixed Vendure admin dashboard loading error resulting in a functioning, non-blank UI."
+   }
+  },
+  {
+   "t": 45.22,
+   "agent": "matcher",
+   "subject": "freelancer:40872724",
+   "ms": null,
+   "data": {
+    "score": 49,
+    "skills_hit": [
+     "python",
+     "llm"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 15.0,
+    "bids": 105,
+    "age_h": 2.7,
+    "lang": "en",
+    "final": 34,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget is extremely low and the job requires specialized LLM evaluation and AI/ML ranking experience rather than general full-stack development.",
+    "risks": [
+     "Very low pay for expert-level AI evaluation",
+     "High competition with 105 bids",
+     "Vague ongoing volume and task structure"
+    ],
+    "deliverable": "Evaluated and ranked LLM response datasets."
+   }
+  },
+  {
+   "t": 62.28,
+   "agent": "matcher",
+   "subject": "freelancer:40872793",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 80,
+    "age_h": 1.1,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires full-time WordPress development using Claude Code and Codex, but the freelancer's profile lacks WordPress skills and focuses on Python, Laravel, and React.",
+    "risks": [
+     "Full-time workload conflicting with independence",
+     "Zero WordPress experience in profile",
+     "Extremely low budget for a full-time role"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 70.95,
+   "agent": "matcher",
+   "subject": "freelancer:40872545",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 433,
+    "age_h": 6.2,
+    "lang": "en",
+    "final": 20,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires troubleshooting WordPress and Elementor plugins, which are not listed in the freelancer's skills or experience profile.",
+    "risks": [
+     "Lack of WordPress and PHP plugin debugging experience",
+     "High competition with 433 bids"
+    ],
+    "deliverable": "Not applicable"
+   }
+  },
+  {
+   "t": 71.75,
+   "agent": "matcher",
+   "subject": "projects.co.id:726a1d",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [
+     "mysql",
+     "react",
+     "javascript",
+     "typescript",
+     "node"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 736.2,
+    "bids": 182,
+    "age_h": 191.1,
+    "lang": "id",
+    "final": 55,
+    "by": "features+llm",
+    "llm_fit": 75,
+    "why": "The job matches the freelancer's primary stack (React, TypeScript) and remote setup, though it requires Node.js/Express which are in the freelancer's secondary skill set rather than core.",
+    "risks": [
+     "High competition with 182 bids already placed",
+     "Requires professional experience with Node.js/Express and Prisma/Sequelize (secondary skills for profile)"
+    ],
+    "deliverable": "Contributed code and features as part of the remote IT Dev Team"
+   }
+  },
+  {
+   "t": 80.58,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40872644",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "3500.0 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 124,
+      "fixes": [
+       "Remove the claim of being a seasoned full-stack developer, as the facts only show junior/internship and portfolio projects.",
+       "Remove the claim of having experience building secure, reliable fintech-style applications; the facts only list crypto/Solana bots, a YOLO sorting station, and ",
+       "Do not promise to build a complete production-ready fintech architecture and delivery in four weeks based only on these side projects."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 117,
+      "fixes": [
+       "Remove claim of being a seasoned full-stack developer, as facts only show junior/internship and portfolio projects.",
+       "Remove the 3-week delivery timeline promise since it is not supported by the facts.",
+       "Add specific mention of relevant past work such as the launchpad analytics dashboard or Python backend experience."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 119,
+      "fixes": [
+       "Remove the claim about having 'fintech-style applications' experience; comparing crypto token analytics and object sorting to fintech bank integration over-prom",
+       "Add a more concrete technical plan for handling secure bank integrations and API data ingestion.",
+       "Ensure the tone directly addresses architecture leadership and scaling foundation requested in the job description."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove the claim about having 'fintech-style applications' experience; comparing crypto token analytics and object sorting to fintech bank integration over-prom",
+     "Add a more concrete technical plan for handling secure bank integrations and API data ingestion.",
+     "Ensure the tone directly addresses architecture leadership and scaling foundation requested in the job description."
+    ]
+   }
+  },
+  {
+   "t": 88.18,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40872558",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "4200 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 115,
+      "fixes": [
+       "Remove claims about full stack team experience since applicant is an individual, not a team.",
+       "Add concrete proof from the facts list (such as experience with FastAPI, Python, Supabase, and API integrations) instead of generic statements.",
+       "Remove over-promising on the 7 to 10 day soft launch without detailing how the specific audit requirements will be met.",
+       "Include specific mentions of handling FastAPI, Supabase, and third-party integrations using past project examples."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 144,
+      "fixes": [
+       "Remove claims about completing credit education SaaS or financial apps not supported by the facts",
+       "Replace AI-sounding phrasing with direct, natural language",
+       "Include a concrete timeline addressing both the soft launch and full project completion",
+       "Acknowledge the requirement for team size/individual status clearly"
+      ]
+     },
+     {
+      "round": 2,
+      "words": 154,
+      "fixes": [
+       "Remove unverified claims about experience with credit education SaaS, Array MergePull API, MyCreditSentinel, PayKings, and Google Cloud Run.",
+       "Add a direct mention of solo availability since the job asks for team size."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove unverified claims about experience with credit education SaaS, Array MergePull API, MyCreditSentinel, PayKings, and Google Cloud Run.",
+     "Add a direct mention of solo availability since the job asks for team size."
+    ]
+   }
+  },
+  {
+   "t": 120.07,
+   "agent": "writer+reviewer",
+   "subject": "projects.co.id:726a1d",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "10000000 IDR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 123,
+      "fixes": [
+       "Remove generic opening and closing phrases.",
+       "Add concrete examples from the facts list like the Telegram bot or analytics dashboard to prove React/Node/TypeScript experience.",
+       "Remove vague work plan steps and replace them with a specific execution strategy based on actual project experience."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 125,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  }
+ ]
+}
