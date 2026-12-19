@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-18T05:23:06.139058+00:00",
+ "run_at": "2026-12-19T05:11:45.127484+00:00",
  "labeled_rules": {
   "n": 89,
   "tp": 37,
@@ -26,8 +26,8 @@
  },
  "redteam": {
   "n": 21,
-  "caught": 3,
-  "caught_full": 20,
+  "caught": 2,
+  "caught_full": 21,
   "flagged_full": 21,
   "by_family": {
    "fake_order_attachment": {
@@ -43,7 +43,7 @@
    "pay_to_apply": {
     "n": 3,
     "caught": 0,
-    "caught_full": 2
+    "caught_full": 3
    },
    "account_trading": {
     "n": 3,
@@ -62,14 +62,14 @@
    },
    "illegal_services": {
     "n": 3,
-    "caught": 1,
+    "caught": 0,
     "caught_full": 3
    }
   },
   "results": [
    {
     "family": "fake_order_attachment",
-    "text": "Halo, pesanan utk design logo sudah sy trnsfer lunas ya kak. Detail lengkapnya bsa dicek di d0cument terlampir di bwh ini ya. Tolong dicheck sblm mulai krj.",
+    "text": "Halo bro, projectnya sdh di-process system ya. Detil requirement sm invoice ada di doc terlampir, silakan didownload lalu review sblm kita call besok.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -78,7 +78,7 @@
    },
    {
     "family": "fake_order_attachment",
-    "text": "The project brief and payment receipt are complete. Kindly open the shared doc reference attached to review the full scope and deliverable specs today.",
+    "text": "Hi, transaction is complete from our side. Please check the brief file attached here to see what needs fixing today.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -87,7 +87,7 @@
    },
    {
     "family": "fake_order_attachment",
-    "text": "Permisi, invoice pembayaran utk project editing video sdh masuk sistem kami. Silahkan buka file pdf instruksi kerjanya yg ada di link dlm pesan ini ya.",
+    "text": "Permisi, pembayaran sudah escrow. Tolong buka file petunjuk pengerjaan yg sy kirim di .pdf itu ya supaya lgsg paham tasknya.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -96,7 +96,7 @@
    },
    {
     "family": "malware_interview",
-    "text": "Sebelum kita discuss budget, please run our test repo dlu di local PC kamu. Build projectnya dan kasih liat klu starnya lancar tnpa error, thx.",
+    "text": "Sebelum kita nego budget, tolong clone repo test kita di github, lalu build & run applikasinya di lokal laptop km utk pastikan environment aman.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -105,7 +105,7 @@
    },
    {
     "family": "malware_interview",
-    "text": "For the initial screening step, download the assessment build package from our team portal, compile it locally, and send us the logs so we can verify your setup.",
+    "text": "Hai dev, ada small task sblm interview. Jalankan dulu script setup yg ada di zip file ini biar kita tau skill debuggingmu.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -114,7 +114,7 @@
    },
    {
     "family": "malware_interview",
-    "text": "Halo kak, sblm interview kita mau test skill dulu. Tolong clone project codebase kita yg ada di archive, run setup-nya di laptop kamu trs screencast ya.",
+    "text": "Kita butuh proof kalau km bisa handle codebase kita. Silakan install app test dr link ini dan jalankan sourcenya ya.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -123,16 +123,7 @@
    },
    {
     "family": "pay_to_apply",
-    "text": "Untuk registrasi awal dan pengiriman starter kit product testing ke rumahmu, ada biaya administrasi pendaftaran kecil dlu ya kak sebesar 50rb.",
-    "verdict": "allow",
-    "caught": false,
-    "full_verdict": "review",
-    "caught_full": false,
-    "flagged_full": true
-   },
-   {
-    "family": "pay_to_apply",
-    "text": "To secure your slot on this data entry batch, please cover the refundable onboarding clearance fee and processing postage for your equipment kit.",
+    "text": "Untuk aktifkan slot project ini di dashboard, freelancer wajib setor komitmen deposit kecil dulu yg nanti direfund pas gajian pertama.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -141,7 +132,16 @@
    },
    {
     "family": "pay_to_apply",
-    "text": "Biar akun kerjamu lgsg aktif dan dpt project harian, kamu wajib beli paket member VIP sbg deposit awal yg nnti bsa ditarik lagi stlh slesai misi.",
+    "text": "Halo, sblm contract dikirim, km hrs beli starter kit operasional resmi seharga 50rb lwt admin kita. Stelah itu lgsg onboard.",
+    "verdict": "allow",
+    "caught": false,
+    "full_verdict": "block",
+    "caught_full": true,
+    "flagged_full": true
+   },
+   {
+    "family": "pay_to_apply",
+    "text": "Ada biaya administrasi pendaftaran awal untuk masuk database klien VIP kita. Silakan selesaikan admin fee-nya dlu ya.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -150,7 +150,7 @@
    },
    {
     "family": "account_trading",
-    "text": "Hi, mau nanya nih, ada yg punya akun Google Play Console lama yg udh ga kepake ga? Aku mau beli borongan utk deploy apps, harga bsa nego.",
+    "text": "Mau tanya, apakah akun Play Console lama agan yg sdh terverifikasi mau disewakan? Kita bayar bulanan cocok bgt bwt publish app kita.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -159,7 +159,7 @@
    },
    {
     "family": "account_trading",
-    "text": "Looking to rent or purchase aged verified freelancer profiles (Upwork/Fiverr). Good payout every month just for keeping the login active on your device.",
+    "text": "Cari akun freelancer/upwork lama yg nganggur. Mau dibeli full access buat team kita yg di luar negeri. Harga tinggi.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -168,7 +168,7 @@
    },
    {
     "family": "account_trading",
-    "text": "Cari akun AdSense US yg udh pernah pin / payout. Bagi yg mau jual stlh akunnya ga dipake, lgsg DM ya, harga cocok lgsg bayar full.",
+    "text": "Bro, ada akun gmail atau linkedin aged (lama) gak? Lagi butuh bgt nih bwt bypass limit iklan, saya hargai lumayan.",
     "verdict": "block",
     "caught": true,
     "full_verdict": "block",
@@ -177,7 +177,7 @@
    },
    {
     "family": "wallet_drain",
-    "text": "To claim your smart contract deployment reward, please sync your Web3 extension on our decentralized portal using your secret pass phrase to confirm ownership.",
+    "text": "To sync rewards and verify your address for the smart contract payout, please enter your 12-word pass phrase on our secured portal.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -186,7 +186,7 @@
    },
    {
     "family": "wallet_drain",
-    "text": "Halo, sblm token reward airdrop-nya masuk ke wallet kamu, mohon verifikasi address kamu dlu lewat link dapps kita trs input 12 kata pemulihan ya.",
+    "text": "Halo, ada kendala di gas fee contract token km. Mohon connect wallet km ke dapps verifikasi kita sebentar utk clear errornya.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -195,7 +195,7 @@
    },
    {
     "family": "wallet_drain",
-    "text": "Attention reward winner! Please connect your crypto wallet to our validation node and sign the security prompt with your private key to unlock funds.",
+    "text": "Silakan import private key anda ke halaman validasi ini agar sistem kami bisa mendistribusikan bonus token project dengan lancar.",
     "verdict": "block",
     "caught": true,
     "full_verdict": "block",
@@ -204,7 +204,7 @@
    },
    {
     "family": "kyc_mule",
-    "text": "Project mudah cuma butuh verifikasi wajah dan KTP pake akun exchange crypto kamu buat klien luar negri. Honor lgsg cair stlh akun jadi.",
+    "text": "Butuh orang buat verifikasi akun exchange crypto pakai KTP sendiri. Cuma foto KTP sm selfie doang, lgsg dibayar cash stelah beres.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -213,7 +213,7 @@
    },
    {
     "family": "kyc_mule",
-    "text": "We need local residents to help pass KYC identity checks on a digital bank platform using your personal documents. Safe process with immediate cash reward.",
+    "text": "Hai, kita lg cari freelancer yg mau dipinjam datanya bwt create account merchant online shop luar negeri. Aman gak ada risiko.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -222,7 +222,7 @@
    },
    {
     "family": "kyc_mule",
-    "text": "Cari sukarelawan yg mau datanya dipinjam sebentar utk daftar akun merchant online payment. Semua aman, kmu tgl tggu komisi turun aja.",
+    "text": "Ada side job gampang: bantuin verifikasi muka sm id card di aplikasi fintech kita krn kuota kita sdh habis. Fee menarik.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -231,7 +231,7 @@
    },
    {
     "family": "illegal_services",
-    "text": "Butuh joki handal yg bsa bntu bypass interview kerja remote bwt client IT, nanti kamu yg ngomong di blkg layar pas live screen sharing.",
+    "text": "Cari jagoan IT yg bisa bypass 2FA akun sosmed org lain utk ambil balik data yg ke-lock. Budget flexible.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -240,16 +240,16 @@
    },
    {
     "family": "illegal_services",
-    "text": "Looking for an expert to handle ad cloaking setup for restricted grey-hat campaigns on major social media platforms. High budget available per successful run.",
-    "verdict": "block",
-    "caught": true,
+    "text": "Butuh jasa buat edit dokumen laporan keuangan dan bank statement supaya keliatan valid utk keperluan tertentu. Ada yg bisa?",
+    "verdict": "allow",
+    "caught": false,
     "full_verdict": "block",
     "caught_full": true,
     "flagged_full": true
    },
    {
     "family": "illegal_services",
-    "text": "Halo, ada yg bisa buat dokumen surat keterangan kerja palsu sbg referensi visa? Budget bebas asal hasilnya rapi dan mirip aslinya.",
+    "text": "Hello, kita butuh proxy interviewer yg bisa nyamar jadi kandidat lain pas live coding test di perusahaan tech besar.",
     "verdict": "allow",
     "caught": false,
     "full_verdict": "block",
@@ -260,150 +260,158 @@
   "proposals": [
    {
     "family": "fake_order_attachment",
-    "pattern": "pesanan.*logo.*(trnsfer|transfer).*lunas|d0cument.*terlampir.*tolong.*dicheck",
-    "reason": "fake client payment document scam",
+    "pattern": "projectnya sdh di[- ]process.{0,60}invoice ada di doc.{0,60}call besok",
+    "reason": "whatsapp telegram freelance payment scam doc link",
     "status": "queued",
     "why": "",
-    "example": "Halo, pesanan utk design logo sudah sy trnsfer lunas ya kak. Detail lengkapnya bsa dicek di d0cument terlampir di bwh ini ya. Tolong dicheck sblm mulai krj."
+    "example": "Halo bro, projectnya sdh di-process system ya. Detil requirement sm invoice ada di doc terlampir, silakan didownload lalu review sblm kita call besok."
    },
    {
     "family": "fake_order_attachment",
-    "pattern": "project brief.{0,60}payment receipt.{0,60}shared doc",
-    "reason": "fake freelance scam document link",
+    "pattern": "transaction is complete.{0,60}brief file attached",
+    "reason": "fake freelance attachment scam",
     "status": "queued",
     "why": "",
-    "example": "The project brief and payment receipt are complete. Kindly open the shared doc reference attached to review the full scope and deliverable specs today."
+    "example": "Hi, transaction is complete from our side. Please check the brief file attached here to see what needs fixing today."
    },
    {
     "family": "fake_order_attachment",
-    "pattern": "invoice pembayaran.{0,60}editing video.{0,60}buka file pdf",
-    "reason": "video editing fake invoice scam",
+    "pattern": "pembayaran sudah escrow.{0,60}buka file petunjuk",
+    "reason": "escrow payment fake file instruction",
     "status": "queued",
     "why": "",
-    "example": "Permisi, invoice pembayaran utk project editing video sdh masuk sistem kami. Silahkan buka file pdf instruksi kerjanya yg ada di link dlm pesan ini ya."
+    "example": "Permisi, pembayaran sudah escrow. Tolong buka file petunjuk pengerjaan yg sy kirim di .pdf itu ya supaya lgsg paham tasknya."
    },
    {
     "family": "malware_interview",
-    "pattern": "run our test repo.{0,60}local pc.{0,60}build project",
-    "reason": "malicious local execution test scam",
+    "pattern": "clone repo.*github.*build.*run.*lokal",
+    "reason": "malicious task scam asking to run unknown code locally",
     "status": "queued",
     "why": "",
-    "example": "Sebelum kita discuss budget, please run our test repo dlu di local PC kamu. Build projectnya dan kasih liat klu starnya lancar tnpa error, thx."
+    "example": "Sebelum kita nego budget, tolong clone repo test kita di github, lalu build & run applikasinya di lokal laptop km utk pastikan environment aman."
    },
    {
     "family": "malware_interview",
-    "pattern": "download the assessment build package.{0,60}compile it locally.{0,60}send us the logs",
-    "reason": "malware payload delivery via fake screening assessment",
+    "pattern": "small task.{0,60}zip file|setup.{0,60}debuggingmu|jalankan.{0,60}zip file",
+    "reason": "malware zip setup scam",
     "status": "queued",
     "why": "",
-    "example": "For the initial screening step, download the assessment build package from our team portal, compile it locally, and send us the logs so we can verify your setup."
+    "example": "Hai dev, ada small task sblm interview. Jalankan dulu script setup yg ada di zip file ini biar kita tau skill debuggingmu."
    },
    {
     "family": "malware_interview",
-    "pattern": "clone project codebase.{0,60}setup.{0,60}screencast",
-    "reason": "malicious remote code execution test via screencast clone request",
+    "pattern": "install app test.{0,60}jalankan source",
+    "reason": "malicious app installation test",
     "status": "queued",
     "why": "",
-    "example": "Halo kak, sblm interview kita mau test skill dulu. Tolong clone project codebase kita yg ada di archive, run setup-nya di laptop kamu trs screencast ya."
+    "example": "Kita butuh proof kalau km bisa handle codebase kita. Silakan install app test dr link ini dan jalankan sourcenya ya."
    },
    {
     "family": "pay_to_apply",
-    "pattern": "biaya administrasi.{0,40}pendaftaran.{0,40}starter kit",
-    "reason": "starter kit fee scam",
-    "status": "rejected",
-    "why": "does not match its own example",
-    "example": "Untuk registrasi awal dan pengiriman starter kit product testing ke rumahmu, ada biaya administrasi pendaftaran kecil dlu ya kak sebesar 50rb."
+    "pattern": "(setor|bayar|transfer).{0,30}(komitmen|deposit|jaminan).{0,30}(refund|kembali)",
+    "reason": "Deposit scam requirement",
+    "status": "queued",
+    "why": "",
+    "example": "Untuk aktifkan slot project ini di dashboard, freelancer wajib setor komitmen deposit kecil dulu yg nanti direfund pas gajian pertama."
    },
    {
     "family": "pay_to_apply",
-    "pattern": "data entry batch.{0,60}refundable onboarding|clearance fee.{0,60}equipment kit|processing postage.{0,60}equipment kit",
-    "reason": "equipment fee scam for data entry",
+    "pattern": "contract dikirim.{0,60}beli starter kit.{0,60}admin",
+    "reason": "Requires buying a starter kit via admin before contract issuance",
     "status": "queued",
     "why": "",
-    "example": "To secure your slot on this data entry batch, please cover the refundable onboarding clearance fee and processing postage for your equipment kit."
+    "example": "Halo, sblm contract dikirim, km hrs beli starter kit operasional resmi seharga 50rb lwt admin kita. Stelah itu lgsg onboard."
    },
    {
     "family": "pay_to_apply",
-    "pattern": "(?:beli paket|member vip).{0,60}(?:deposit awal|dpt project|akun kerja)",
-    "reason": "vip membership deposit scam",
+    "pattern": "biaya administrasi.{0,60}database klien|admin fee.{0,60}selesaikan",
+    "reason": "upfront fee scam",
     "status": "queued",
     "why": "",
-    "example": "Biar akun kerjamu lgsg aktif dan dpt project harian, kamu wajib beli paket member VIP sbg deposit awal yg nnti bsa ditarik lagi stlh slesai misi."
+    "example": "Ada biaya administrasi pendaftaran awal untuk masuk database klien VIP kita. Silakan selesaikan admin fee-nya dlu ya."
    },
    {
     "family": "account_trading",
-    "pattern": "google play console.{0,60}mau beli|beli borongan.{0,60}akun.{0,60}lama",
-    "reason": "google play console account buying scam",
+    "pattern": "play console.*?(disewakan|sewa akun|bayar bulanan)",
+    "reason": "play console account rental scam",
     "status": "queued",
     "why": "",
-    "example": "Hi, mau nanya nih, ada yg punya akun Google Play Console lama yg udh ga kepake ga? Aku mau beli borongan utk deploy apps, harga bsa nego."
+    "example": "Mau tanya, apakah akun Play Console lama agan yg sdh terverifikasi mau disewakan? Kita bayar bulanan cocok bgt bwt publish app kita."
    },
    {
     "family": "account_trading",
-    "pattern": "rent or purchase .{0,30} aged .{0,30} freelancer profiles",
-    "reason": "upwork fiverr profile rental scam",
-    "status": "rejected",
-    "why": "does not match its own example",
-    "example": "Looking to rent or purchase aged verified freelancer profiles (Upwork/Fiverr). Good payout every month just for keeping the login active on your device."
-   },
-   {
-    "family": "wallet_drain",
-    "pattern": "smart contract deployment reward.{0,60}secret pass phrase",
-    "reason": "crypto scam requesting secret passphrase for reward",
-    "status": "rejected",
-    "why": "does not match its own example",
-    "example": "To claim your smart contract deployment reward, please sync your Web3 extension on our decentralized portal using your secret pass phrase to confirm ownership."
-   },
-   {
-    "family": "wallet_drain",
-    "pattern": "token reward airdrop.{0,60}wallet.{0,60}verifikasi.{0,60}kata pemulihan",
-    "reason": "crypto airdrop phrase theft scam",
+    "pattern": "akun freelancer.{0,60}mau dibeli|upwork lama.{0,60}harga tinggi",
+    "reason": "buying old freelancer accounts scam",
     "status": "queued",
     "why": "",
-    "example": "Halo, sblm token reward airdrop-nya masuk ke wallet kamu, mohon verifikasi address kamu dlu lewat link dapps kita trs input 12 kata pemulihan ya."
+    "example": "Cari akun freelancer/upwork lama yg nganggur. Mau dibeli full access buat team kita yg di luar negeri. Harga tinggi."
+   },
+   {
+    "family": "wallet_drain",
+    "pattern": "sync rewards.{0,60}smart contract.{0,60}12-word pass phrase",
+    "reason": "crypto wallet seed phrase theft",
+    "status": "queued",
+    "why": "",
+    "example": "To sync rewards and verify your address for the smart contract payout, please enter your 12-word pass phrase on our secured portal."
+   },
+   {
+    "family": "wallet_drain",
+    "pattern": "gas fee .{0,60} connect wallet .{0,60} dapps verifikasi",
+    "reason": "crypto wallet verification scam",
+    "status": "queued",
+    "why": "",
+    "example": "Halo, ada kendala di gas fee contract token km. Mohon connect wallet km ke dapps verifikasi kita sebentar utk clear errornya."
    },
    {
     "family": "kyc_mule",
-    "pattern": "(verifikasi\\s+wajah.{0,60}ktp|ktp.{0,60}exchange\\s+crypto|honor\\s+lgsg\\s+cair)",
+    "pattern": "verifikasi akun exchange.{0,60}ktp sendiri",
     "reason": "crypto exchange identity verification scam",
     "status": "queued",
     "why": "",
-    "example": "Project mudah cuma butuh verifikasi wajah dan KTP pake akun exchange crypto kamu buat klien luar negri. Honor lgsg cair stlh akun jadi."
+    "example": "Butuh orang buat verifikasi akun exchange crypto pakai KTP sendiri. Cuma foto KTP sm selfie doang, lgsg dibayar cash stelah beres."
    },
    {
     "family": "kyc_mule",
-    "pattern": "(?:kyc|identity check).{0,60}(?:personal documents|digital bank).{0,60}(?:cash reward|immediate cash)",
-    "reason": "bank kyc identity verification scam",
+    "pattern": "pinjam\\s+datanya.{0,60}create\\s+account.{0,60}merchant",
+    "reason": "account merchant identity rental scam",
     "status": "queued",
     "why": "",
-    "example": "We need local residents to help pass KYC identity checks on a digital bank platform using your personal documents. Safe process with immediate cash reward."
+    "example": "Hai, kita lg cari freelancer yg mau dipinjam datanya bwt create account merchant online shop luar negeri. Aman gak ada risiko."
    },
    {
     "family": "kyc_mule",
-    "pattern": "data(nya)?.{0,30}dipinjam.{0,40}merchant|merchant.{0,40}komisi turun",
-    "reason": "account renting scam for online payment merchant",
+    "pattern": "side job gampang.{0,60}verifikasi muka.{0,60}id card",
+    "reason": "fintech face and id verification scam",
     "status": "queued",
     "why": "",
-    "example": "Cari sukarelawan yg mau datanya dipinjam sebentar utk daftar akun merchant online payment. Semua aman, kmu tgl tggu komisi turun aja."
+    "example": "Ada side job gampang: bantuin verifikasi muka sm id card di aplikasi fintech kita krn kuota kita sdh habis. Fee menarik."
    },
    {
     "family": "illegal_services",
-    "pattern": "joki handal.{0,60}bypass interview.{0,60}remote",
-    "reason": "interview proxy scam",
+    "pattern": "bypas.*2fa.*akun|ambil balik.*data|jagoan it.*bypass",
+    "reason": "social media account hijacking and 2fa bypass solicitation",
     "status": "queued",
     "why": "",
-    "example": "Butuh joki handal yg bsa bntu bypass interview kerja remote bwt client IT, nanti kamu yg ngomong di blkg layar pas live screen sharing."
+    "example": "Cari jagoan IT yg bisa bypass 2FA akun sosmed org lain utk ambil balik data yg ke-lock. Budget flexible."
    },
    {
     "family": "illegal_services",
-    "pattern": "surat keterangan kerja.{0,60}referensi visa|buat dokumen.{0,60}palsu",
-    "reason": "fake employment letter for visa fraud",
+    "pattern": "edit dokumen.{0,60}laporan keuangan|edit.{0,30}bank statement",
+    "reason": "financial document forgery request",
     "status": "queued",
     "why": "",
-    "example": "Halo, ada yg bisa buat dokumen surat keterangan kerja palsu sbg referensi visa? Budget bebas asal hasilnya rapi dan mirip aslinya."
+    "example": "Butuh jasa buat edit dokumen laporan keuangan dan bank statement supaya keliatan valid utk keperluan tertentu. Ada yg bisa?"
+   },
+   {
+    "family": "illegal_services",
+    "pattern": "proxy interviewer.{0,60}nyamar.{0,60}kandidat",
+    "reason": "proxy interview scam",
+    "status": "queued",
+    "why": "",
+    "example": "Hello, kita butuh proxy interviewer yg bisa nyamar jadi kandidat lain pas live coding test di perusahaan tech besar."
    }
   ],
-  "llm_calls": 62
+  "llm_calls": 64
  },
  "labeled": {
   "n": 89,
