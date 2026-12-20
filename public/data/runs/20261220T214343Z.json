@@ -1,0 +1,833 @@
+{
+ "summary": {
+  "run_at": "2026-12-20T21:43:43.393136+00:00",
+  "duration_s": 82.8,
+  "fetched": 167,
+  "new": 17,
+  "blocked": 0,
+  "misfit": 0,
+  "llm_calls": 30,
+  "llm_tokens": 21875,
+  "drafts": 1,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 91
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 8
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.1,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4094,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 6.0,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5999,
+   "data": {
+    "ok": true,
+    "jobs": 91
+   }
+  },
+  {
+   "t": 6.0,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5998,
+   "data": {
+    "ok": true,
+    "jobs": 8
+   }
+  },
+  {
+   "t": 6.0,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5998,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 6.0,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 167,
+    "new": 17
+   }
+  },
+  {
+   "t": 6.76,
+   "agent": "guard",
+   "subject": "freelancer:40876611",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legit project description for building a food database using open data sources like Open Food Facts and Python automation.",
+     "LLM: No red flags such as malware executables, pay-to-apply fees, or moving off-platform prematurely."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 6.76,
+   "agent": "guard",
+   "subject": "freelancer:40876551",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 7.9,
+   "agent": "guard",
+   "subject": "freelancer:40876542",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate long-term partnership or sales role inquiry for a built software system",
+     "LLM: No requests for upfront fees, downloads, running external installers, or wallet connections",
+     "LLM: No attempts to move off-platform for payment scams"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 8.8,
+   "agent": "guard",
+   "subject": "freelancer:40876444",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard website migration and development project description.",
+     "LLM: No suspicious requests such as downloading external executables, paying fees, or moving off-platform prematurely.",
+     "LLM: Requests standard portfolio and proposal details."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 8.8,
+   "agent": "guard",
+   "subject": "freelancer:40876272",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 12.69,
+   "agent": "guard",
+   "subject": "freelancer:40876581",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: The user is requesting a custom automation tool (X betting bot) to be built from scratch.",
+     "LLM: The provided URLs are typical betting/white-label exchange sites, but the task is to build a scraper and automation script rather than running an unknown third-party binary or installer provided by a client.",
+     "LLM: No suspicious malware delivery vectors, fee scams, or account rental requests are present."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 12.69,
+   "agent": "guard",
+   "subject": "freelancer:40876779",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 13.45,
+   "agent": "guard",
+   "subject": "freelancer:40876687",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate web development job post for a local business website",
+     "LLM: No requests for upfront downloads, malware execution, off-platform movement, or fee payments",
+     "LLM: Clear project scope with standard deliverables and portfolio request"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 14.29,
+   "agent": "guard",
+   "subject": "freelancer:40876667",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate job posting looking for freelance specialists",
+     "LLM: No requests for malware execution, advance fees, or off-platform migration"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 14.29,
+   "agent": "guard",
+   "subject": "freelancer:40876633",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 14.3,
+   "agent": "guard",
+   "subject": "freelancer:40876554",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 15.79,
+   "agent": "guard",
+   "subject": "freelancer:40847354",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate detailed project post for a full-stack website and personal branding ecosystem",
+     "LLM: No requests for malware, upfront fees, off-platform communication, or wallet connections"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 15.79,
+   "agent": "guard",
+   "subject": "freelancer:40876095",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 16.45,
+   "agent": "guard",
+   "subject": "freelancer:40875306",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard API integration request for legitimate business tools (Planday and Power BI)",
+     "LLM: No red flags such as malware downloads, off-platform communication requests, or fee requirements"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 16.45,
+   "agent": "guard",
+   "subject": "freelancer:40876344",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 17.54,
+   "agent": "guard",
+   "subject": "freelancer:40876300",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate business proposal seeking existing API access for academic software integration.",
+     "LLM: No red flags such as malware, pay-to-apply fees, or requests to move off-platform to evade escrow.",
+     "LLM: Normal B2B service request from a named company and website."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 17.54,
+   "agent": "guard",
+   "subject": "devpost:32319",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 18.55,
+   "agent": "matcher",
+   "subject": "freelancer:40876611",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "python",
+     "web scraping",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.4,
+    "bids": 50,
+    "age_h": 3.8,
+    "lang": "en",
+    "final": 50,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget of 10-20 GBP is extremely low for building a massive, verified global food database across multiple countries with cleaned images and ingredients.",
+    "risks": [
+     "Extremely low budget for a large-scale data collection and cleaning task",
+     "Unrealistic deadline (today or tomorrow)",
+     "Vague scope regarding the total number of products required"
+    ],
+    "deliverable": "Excel spreadsheets and product images in a ZIP file"
+   }
+  },
+  {
+   "t": 19.7,
+   "agent": "matcher",
+   "subject": "freelancer:40876581",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "python",
+     "php",
+     "javascript",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 36,
+    "age_h": 4.2,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget is extremely low for a complex automation task involving X API monitoring, NLP tip parsing, and headless browser integration with specific gambling sites.",
+    "risks": [
+     "Very low budget for complex multi-platform integration",
+     "Target betting websites may use strong anti-bot protections",
+     "X API rate limits and paid tier requirements for reliable monitoring"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 20.51,
+   "agent": "matcher",
+   "subject": "freelancer:40876779",
+   "ms": null,
+   "data": {
+    "score": 74,
+    "skills_hit": [
+     "esp32"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 10,
+    "age_h": 0.2,
+    "lang": "en",
+    "final": 44,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires hardware PCB design and circuit layout for an ESP32 camera, which is outside the freelancer's primary software and firmware development scope.",
+    "risks": [
+     "PCB design and hardware engineering is not a primary skill",
+     "Very low budget for hardware design",
+     "Language barrier (job is in Turkish)"
+    ],
+    "deliverable": "PCB schematic, Gerber files, and BOM"
+   }
+  },
+  {
+   "t": 21.72,
+   "agent": "matcher",
+   "subject": "freelancer:40876633",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 15.0,
+    "bids": 41,
+    "age_h": 3.4,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires UI/UX design in Figma or Adobe XD, which falls outside the developer's core programming and data-focused profile.",
+    "risks": [
+     "Extremely low budget ($8-$15)",
+     "Requires UI/UX design deliverables in Figma/Adobe XD rather than full-stack development",
+     "High competition with 41 bids"
+    ],
+    "deliverable": "HTML/CSS website files based on provided branding."
+   }
+  },
+  {
+   "t": 22.59,
+   "agent": "matcher",
+   "subject": "freelancer:40876444",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "php",
+     "react"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 30.0,
+    "bids": 106,
+    "age_h": 6.6,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 10,
+    "why": "The job requires dedicated WordPress development and migration expertise, which is entirely outside the freelancer's core technology stack of Python, Laravel, and React.",
+    "risks": [
+     "Extremely high competition with 106 bids already",
+     "Low budget for a full custom migration",
+     "No direct WordPress experience listed in the profile"
+    ],
+    "deliverable": "Migrated WordPress website replicating the Lovable site."
+   }
+  },
+  {
+   "t": 23.71,
+   "agent": "matcher",
+   "subject": "freelancer:40876687",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 236.69,
+    "bids": 58,
+    "age_h": 2.2,
+    "lang": "en",
+    "final": 58,
+    "by": "features+llm",
+    "llm_fit": 60,
+    "why": "The freelancer has strong web development skills (React, Laravel, PHP) to build this local business website, though her main strength leans toward data tools and bots rather than pure front-end web design.",
+    "risks": [
+     "Low budget (~$236 USD) with high competition (58 bids already)",
+     "Client asks for specific web design portfolio links which may not be her primary focus"
+    ],
+    "deliverable": "A modern, mobile-friendly multi-page website with an enquiry form and basic SEO setup."
+   }
+  },
+  {
+   "t": 24.46,
+   "agent": "matcher",
+   "subject": "freelancer:40876300",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 100.0,
+    "bids": 32,
+    "age_h": 8.4,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job asks for an existing enterprise iThenticate/Turnitin API provider or reseller, not a software developer.",
+    "risks": [
+     "Requires owning corporate Turnitin/iThenticate API licenses",
+     "Not a software development task",
+     "Low budget for enterprise API access"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 25.58,
+   "agent": "matcher",
+   "subject": "freelancer:40876344",
+   "ms": null,
+   "data": {
+    "score": 49,
+    "skills_hit": [
+     "php",
+     "flutter"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 591.72,
+    "bids": 89,
+    "age_h": 7.7,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The project is a massive, multi-module mobile app requiring Flutter and complex media/subscription features, which exceeds the freelancer's primary stack and is severely underpaid given the 89 competing bids.",
+    "risks": [
+     "High competition with 89 existing bids",
+     "Flutter is listed only under 'some' skills rather than strong expertise",
+     "Massive scope (Kids Bible, audio, community, admin panel, subscriptions, ads) for a very low budget",
+     "Requires app store publishing and post-launch support"
+    ],
+    "deliverable": "Complete Flutter source code for the Bible app, admin panel, and deployment documentation."
+   }
+  },
+  {
+   "t": 28.63,
+   "agent": "matcher",
+   "subject": "freelancer:40876095",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 83,
+    "age_h": 8.0,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The budget is extremely low for a complete financial platform with multiple user roles, and the high number of bids increases competition.",
+    "risks": [
+     "Extremely low budget for a complex loan platform",
+     "High competition with 83 bids",
+     "Regulatory and security compliance risks typical of financial applications"
+    ],
+    "deliverable": "A personal loan application platform with user forms, document upload, and basic approval workflow."
+   }
+  },
+  {
+   "t": 57.1,
+   "agent": "matcher",
+   "subject": "freelancer:40876554",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 138,
+    "age_h": 4.8,
+    "lang": "en",
+    "final": 30,
+    "by": "features",
+    "llm_error": "gemini-flash-lite-latest: HTTP 429"
+   }
+  },
+  {
+   "t": 72.13,
+   "agent": "matcher",
+   "subject": "devpost:32319",
+   "ms": null,
+   "data": {
+    "score": 25,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 30901.0,
+    "bids": 1657,
+    "age_h": null,
+    "lang": "en",
+    "final": 12,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is a competitive online hackathon rather than a direct freelance job, and entering hackathons with thousands of bids does not match the profile's client-work focus.",
+    "risks": [
+     "Extremely high competition with over 1,600 participants",
+     "Uncertain payout structure typical of hackathons versus guaranteed freelance contracts",
+     "Time-bound submission window with no guaranteed return on investment"
+    ],
+    "deliverable": "A hackathon project submission based on one of the event themes"
+   }
+  },
+  {
+   "t": 73.07,
+   "agent": "matcher",
+   "subject": "freelancer:40876551",
+   "ms": null,
+   "data": {
+    "score": 23,
+    "skills_hit": [
+     "python",
+     "automation",
+     "ai agent",
+     "llm"
+    ],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 750.0,
+    "bids": 154,
+    "age_h": 4.8,
+    "lang": "en",
+    "final": 49,
+    "by": "features+llm",
+    "llm_fit": 75,
+    "why": "The job matches the freelancer's core skills in Python, full-stack web development, and AI integration, though it is a network application rather than a direct project.",
+    "risks": [
+     "High number of existing bids (154) reduces chances of selection",
+     "Vague long-term network scope without an immediate specific project",
+     "Pricing model and workflow depend on future agency assignments"
+    ],
+    "deliverable": "A completed freelancer application profile detailing expertise in Python, web development, and AI integration, along with portfolio links."
+   }
+  },
+  {
+   "t": 73.98,
+   "agent": "matcher",
+   "subject": "freelancer:40875306",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "dashboard"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 317.5,
+    "bids": 179,
+    "age_h": 27.1,
+    "lang": "en",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The freelancer has strong general API and dashboard skills, but lacks specific Power BI expertise required for this integration.",
+    "risks": [
+     "No Power BI experience listed in profile",
+     "Planday API not mentioned in past projects",
+     "High competition with 179 bids"
+    ],
+    "deliverable": "A data integration script or connector for Planday data"
+   }
+  },
+  {
+   "t": 75.03,
+   "agent": "matcher",
+   "subject": "freelancer:40847354",
+   "ms": null,
+   "data": {
+    "score": 19,
+    "skills_hit": [
+     "php",
+     "automation",
+     "next.js"
+    ],
+    "avoid_hit": [
+     "lead generation"
+    ],
+    "budget_usd": 975.0,
+    "bids": 257,
+    "age_h": 5.2,
+    "lang": "en",
+    "final": 24,
+    "by": "features+llm",
+    "llm_fit": 30,
+    "why": "The project combines heavy branding, design, and marketing scope that stretches far beyond pure technical execution, compounded by massive bidding competition.",
+    "risks": [
+     "Vague scope spanning branding, copywriting, PR, design, and complex full-stack dev",
+     "High volume of bids (257+) drastically lowers selection probability",
+     "Budget is low for a comprehensive agency-level multi-service scope"
+    ],
+    "deliverable": "Personal brand website with custom CMS, automated publishing workflow, and private book-writing workspace."
+   }
+  },
+  {
+   "t": 76.06,
+   "agent": "matcher",
+   "subject": "freelancer:40876542",
+   "ms": null,
+   "data": {
+    "score": 15,
+    "skills_hit": [
+     "react",
+     "dashboard"
+    ],
+    "avoid_hit": [
+     "sales",
+     "marketing",
+     "lead generation"
+    ],
+    "budget_usd": 487.5,
+    "bids": 6,
+    "age_h": 4.9,
+    "lang": "en",
+    "final": 8,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires enterprise sales, marketing, and business partnership, whereas the freelancer's profile is strictly technical full-stack development, bots, and data tools with no sales experience.",
+    "risks": [
+     "Role is purely sales and business development, outside of developer skillset",
+     "Vague equity/partnership structure with a low upfront budget for sales work",
+     "Targeting defense and enterprise organizations requires specialized network and sales background"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 82.07,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40876687",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "12000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 130,
+      "fixes": [
+       "Remove generic text that could fit any job",
+       "Add concrete proof or links matching the job requirements (web design/local business sites)",
+       "Remove AI-sounding phrasing"
+      ]
+     },
+     {
+      "round": 1,
+      "words": 140,
+      "fixes": [
+       "Remove irrelevant mentions of Solana token analytics and Telegram bots since the job is for a local service business website.",
+       "Add examples or mention of relevant web design/frontend work, as no website portfolio is listed in the facts.",
+       "Remove AI-sounding phrasing and generic filler."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 144,
+      "fixes": [
+       "Remove AI-sounding phrasing and generic intro text.",
+       "Address the fact that the candidate's actual experience is in blockchain, AI, and Python, while this job requires a standard local business website which she ha",
+       "Remove reference to the restaurant demo since no such portfolio item is listed in the facts."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove AI-sounding phrasing and generic intro text.",
+     "Address the fact that the candidate's actual experience is in blockchain, AI, and Python, while this job requires a standard local business website which she ha",
+     "Remove reference to the restaurant demo since no such portfolio item is listed in the facts."
+    ]
+   }
+  }
+ ]
+}
