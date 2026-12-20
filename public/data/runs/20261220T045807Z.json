@@ -1,0 +1,548 @@
+{
+ "summary": {
+  "run_at": "2026-12-20T04:58:07.732240+00:00",
+  "duration_s": 33.0,
+  "fetched": 178,
+  "new": 10,
+  "blocked": 1,
+  "misfit": 0,
+  "llm_calls": 19,
+  "llm_tokens": 15262,
+  "drafts": 1,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 102
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 8
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.31,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4309,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.13,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5131,
+   "data": {
+    "ok": true,
+    "jobs": 102
+   }
+  },
+  {
+   "t": 5.13,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5131,
+   "data": {
+    "ok": true,
+    "jobs": 8
+   }
+  },
+  {
+   "t": 5.13,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5130,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.13,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 178,
+    "new": 10
+   }
+  },
+  {
+   "t": 5.85,
+   "agent": "guard",
+   "subject": "projects.co.id:256c1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Task involves standard social media research within platform rules",
+     "LLM: Uses official escrow platform (Projects.co.id)",
+     "LLM: No requests for malware downloads, wallet connections, or KYC/account rentals"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 5.85,
+   "agent": "guard",
+   "subject": "freelancer:40875525",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "buys fake reviews"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.83,
+   "agent": "guard",
+   "subject": "freelancer:40875517",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate job posting seeking an AI-assisted Python automation assistant",
+     "LLM: Requires proof of past work via chat logs or screenshots, which is normal for portfolio screening",
+     "LLM: No requests for upfront payments, downloading untrusted installers, seed phrases, or moving off-platform to avoid escrow"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 7.96,
+   "agent": "guard",
+   "subject": "freelancer:40875623",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard and well-structured MVP project brief for a real estate marketplace.",
+     "LLM: Mentions milestones and payment upon completion without requesting free work, malware downloads, or off-platform fees.",
+     "LLM: Clear scope of work using standard tech stack (Flutter, React, Node/Django/Laravel)."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 7.96,
+   "agent": "guard",
+   "subject": "freelancer:40875647",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.88,
+   "agent": "guard",
+   "subject": "freelancer:40875531",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate e-commerce development job post",
+     "LLM: Uses common industry platforms and stacks (Shopify, WooCommerce, React)",
+     "LLM: Clear deliverables and standard acceptance criteria (staging walkthrough)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 8.88,
+   "agent": "guard",
+   "subject": "freelancer:40875509",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.88,
+   "agent": "guard",
+   "subject": "freelancer:40875690",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.88,
+   "agent": "guard",
+   "subject": "freelancer:40875680",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.88,
+   "agent": "guard",
+   "subject": "freelancer:40875651",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 10.08,
+   "agent": "matcher",
+   "subject": "freelancer:40875623",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "laravel",
+     "php",
+     "mysql",
+     "react",
+     "next.js",
+     "node",
+     "flutter"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 59.17,
+    "bids": 37,
+    "age_h": 3.4,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 5,
+    "why": "The budget is extremely low (~$59 USD) for a massive 10-14 week cross-platform MVP (Android, iOS, Web) with UI/UX, backend, admin panel, and app store deployments.",
+    "risks": [
+     "Insanely low budget for a multi-platform MVP",
+     "Massive scope including mobile apps, web, and admin panel requiring Flutter, React, Backend, and Cloud deployments",
+     "High competition with 37+ bids already"
+    ],
+    "deliverable": "Not applicable due to extreme budget-to-scope mismatch."
+   }
+  },
+  {
+   "t": 10.99,
+   "agent": "matcher",
+   "subject": "freelancer:40875509",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 14.79,
+    "bids": 9,
+    "age_h": 6.7,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 5,
+    "why": "The budget of ~$14.80 is extremely low and unrealistic for building a game prediction bot, despite having the Python and bot-building skills.",
+    "risks": [
+     "Extremely low budget (~$14.80)",
+     "Game prediction bots may rely on opaque APIs or game mechanics that are impossible to predict accurately",
+     "High competition with 9 bids already"
+    ],
+    "deliverable": "Working prediction bot with setup and usage instructions."
+   }
+  },
+  {
+   "t": 12.04,
+   "agent": "matcher",
+   "subject": "freelancer:40875690",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 35,
+    "age_h": 1.2,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job is for a general virtual assistant focusing on administrative tasks, graphic design, and video editing, which heavily underutilizes the freelancer's core technical stack of full-stack development and automation.",
+    "risks": [
+     "Low budget for ongoing scope",
+     "Heavy emphasis on non-technical tasks like Canva design and video editing outside core profile",
+     "High competition with 35 bids"
+    ],
+    "deliverable": "Completed administrative tasks, data entry, and basic digital support services."
+   }
+  },
+  {
+   "t": 13.07,
+   "agent": "matcher",
+   "subject": "freelancer:40875517",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "python",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 3.0,
+    "bids": 48,
+    "age_h": 6.5,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget is extremely low (implied $2-3 total or hourly for 6 hours/day) and requires sharing private chat logs/creation history with LLMs, which is tedious and undervalues the candidate's skills.",
+    "risks": [
+     "Extremely low or unclear budget",
+     "Requires sharing private AI chat history/logs",
+     "Hourly commitment (6 hours/day) may conflict with freelance flexibility"
+    ],
+    "deliverable": "Proof of AI-assisted Python scripts and daily automation work"
+   }
+  },
+  {
+   "t": 13.87,
+   "agent": "matcher",
+   "subject": "freelancer:40875647",
+   "ms": null,
+   "data": {
+    "score": 49,
+    "skills_hit": [
+     "react",
+     "flutter"
+    ],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 443.79,
+    "bids": 23,
+    "age_h": 3.0,
+    "lang": "en",
+    "final": 24,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job posting is from a design agency looking to sell their design and UI/UX services, not a development job that the freelancer can fulfill.",
+    "risks": [
+     "Misunderstanding of the job post intent",
+     "Wrong profile match (freelancer is a developer, post is offering design services)"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 14.92,
+   "agent": "matcher",
+   "subject": "freelancer:40875651",
+   "ms": null,
+   "data": {
+    "score": 44,
+    "skills_hit": [
+     "php",
+     "javascript",
+     "computer vision"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 180.0,
+    "bids": 121,
+    "age_h": 2.9,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The project requires highly specialized computer vision and architectural plan analysis which exceeds the freelancer's experience level, and the budget is severely underpriced for a senior-level complex software overhaul.",
+    "risks": [
+     "Massively underpriced budget for senior-level AI and architectural plan processing",
+     "High technical complexity in automated blueprint and vector geometry recognition"
+    ],
+    "deliverable": "Improved PHP source code and documentation for STRUKTIVA"
+   }
+  },
+  {
+   "t": 15.9,
+   "agent": "matcher",
+   "subject": "freelancer:40875531",
+   "ms": null,
+   "data": {
+    "score": 38,
+    "skills_hit": [
+     "php",
+     "react",
+     "next.js",
+     "node"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 11834.32,
+    "bids": 46,
+    "age_h": 6.0,
+    "lang": "en",
+    "final": 56,
+    "by": "features+llm",
+    "llm_fit": 75,
+    "why": "The project matches your full-stack React and PHP/Laravel capabilities, though the competition with 46 bids is high.",
+    "risks": [
+     "High number of bids already submitted",
+     "Scope might lean heavily into e-commerce CMS setup rather than custom dev"
+    ],
+    "deliverable": "Fully responsive e-commerce storefront with user accounts, wishlist, order tracking, and an admin panel."
+   }
+  },
+  {
+   "t": 16.89,
+   "agent": "matcher",
+   "subject": "projects.co.id:256c1d",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 6.13,
+    "bids": 17,
+    "age_h": 2.6,
+    "lang": "id",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires manual Facebook group research and social media tasks, which does not match a technical full-stack and data development profile.",
+    "risks": [
+     "Low budget",
+     "Requires active Facebook account management rather than development skills"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 17.91,
+   "agent": "matcher",
+   "subject": "freelancer:40875680",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 234,
+    "age_h": 1.5,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The job focuses heavily on web design and non-profit CMS integration, which is outside the developer's core data/backend/bot profile.",
+    "risks": [
+     "High competition with 234 bids already",
+     "Lacks specific WordPress/CMS expertise typically requested for easy non-profit maintenance",
+     "Vague scope regarding donation and event management integrations"
+    ],
+    "deliverable": "A redesigned non-profit website with CMS capabilities for managing text, photos, news, and events."
+   }
+  },
+  {
+   "t": 32.36,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40875531",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "750000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 123,
+      "fixes": [
+       "Proposal is completely generic and could fit any e-commerce job.",
+       "Claims ability to build an e-commerce clothing store using platforms like Shopify or WooCommerce, but facts list only shows backend/AI/Solana/Python experience ",
+       "Lacks connection to specific facts from the facts list."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 160,
+      "fixes": [
+       "Remove claims about building e-commerce websites, Shopify, WordPress, or clothing stores since the facts only mention crypto bots, analytics dashboards, YOLO so",
+       "Remove AI-sounding phrasing and generic project management steps.",
+       "Align the proposal with actual experience in Python/FastAPI/Node rather than claiming generic e-commerce specialization."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 168,
+      "fixes": [
+       "Remove claims about specializing in e-commerce or custom backend logic for clothing stores, as facts only show crypto, AI, and Python/YOLO projects.",
+       "Remove Python and Node as the proposed stack for an e-commerce platform, as the applicant's experience is in bots, analytics, and AI, not web store platforms li",
+       "Remove the 3-week timeline as it is an unverified over-promise.",
+       "Remove generic AI-sounding filler phrasing."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove claims about specializing in e-commerce or custom backend logic for clothing stores, as facts only show crypto, AI, and Python/YOLO projects.",
+     "Remove Python and Node as the proposed stack for an e-commerce platform, as the applicant's experience is in bots, analytics, and AI, not web store platforms li",
+     "Remove the 3-week timeline as it is an unverified over-promise.",
+     "Remove generic AI-sounding filler phrasing."
+    ]
+   }
+  }
+ ]
+}
