@@ -1,0 +1,988 @@
+{
+ "summary": {
+  "run_at": "2026-12-21T05:38:53.472703+00:00",
+  "duration_s": 192.4,
+  "fetched": 169,
+  "new": 21,
+  "blocked": 0,
+  "misfit": 0,
+  "llm_calls": 44,
+  "llm_tokens": 32854,
+  "drafts": 4,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 93
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 8
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.17,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4166,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.94,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5940,
+   "data": {
+    "ok": true,
+    "jobs": 93
+   }
+  },
+  {
+   "t": 5.94,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5940,
+   "data": {
+    "ok": true,
+    "jobs": 8
+   }
+  },
+  {
+   "t": 5.94,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5940,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.94,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 169,
+    "new": 21
+   }
+  },
+  {
+   "t": 5.95,
+   "agent": "guard",
+   "subject": "projects.co.id:586c1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.95,
+   "agent": "guard",
+   "subject": "projects.co.id:556c1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.95,
+   "agent": "guard",
+   "subject": "projects.co.id:526c1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.95,
+   "agent": "guard",
+   "subject": "projects.co.id:0b6b1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.95,
+   "agent": "guard",
+   "subject": "projects.co.id:ba6a1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.15,
+   "agent": "guard",
+   "subject": "freelancer:40877153",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: This is a standard 'Build in Public' showcase post sharing a personal software project (AuraSync) with a GitHub link. It does not contain any job solicitation, requests to download malware, requests for payment, off-platform chat redirects, or other scam indicators."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 9.15,
+   "agent": "guard",
+   "subject": "freelancer:40877160",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.15,
+   "agent": "guard",
+   "subject": "freelancer:40877061",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.15,
+   "agent": "guard",
+   "subject": "freelancer:40877155",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.15,
+   "agent": "guard",
+   "subject": "freelancer:40877154",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.15,
+   "agent": "guard",
+   "subject": "freelancer:40877125",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.15,
+   "agent": "guard",
+   "subject": "freelancer:40877101",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.15,
+   "agent": "guard",
+   "subject": "freelancer:40877046",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 14.08,
+   "agent": "guard",
+   "subject": "freelancer:40876979",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard web development task to fix a registration form and add OTP verification",
+     "LLM: No suspicious requests such as running arbitrary external installers, downloading malware, or moving off-platform for payment scams",
+     "LLM: Reference link points to a normal website registration review rather than a credential harvesting or wallet drainer site"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 16.56,
+   "agent": "guard",
+   "subject": "freelancer:40876936",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Detailed project description for an existing platform completion (GitHub repository review).",
+     "LLM: Standard full-stack development tasks including website, investor portal, dashboards, and email infrastructure.",
+     "LLM: No suspicious requests for external downloads, upfront fees, off-platform chat redirection, or wallet signing."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 16.56,
+   "agent": "guard",
+   "subject": "freelancer:40876905",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 19.19,
+   "agent": "guard",
+   "subject": "freelancer:40876884",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate UK legal services request for an SRA-regulated solicitor",
+     "LLM: Clear project scope involving document review and specific regulatory questions",
+     "LLM: No scam indicators such as malware downloads, off-platform escrow evasion, or upfront fees"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 19.19,
+   "agent": "guard",
+   "subject": "freelancer:40876823",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 19.19,
+   "agent": "guard",
+   "subject": "freelancer:40877178",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 22.09,
+   "agent": "guard",
+   "subject": "freelancer:40876328",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate business requirement for CRM and WhatsApp API integration",
+     "LLM: No suspicious download requests or malware indicators",
+     "LLM: No requests for upfront fees, wallet connections, or off-platform avoidance"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 22.09,
+   "agent": "guard",
+   "subject": "devpost:30359",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 29.32,
+   "agent": "matcher",
+   "subject": "freelancer:40877153",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 16,
+    "age_h": 0.3,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job description is a project showcase/build-in-public post rather than an actual freelance job offer.",
+    "risks": [
+     "Not a genuine freelance job posting",
+     "Requires Swift and macOS native development which is outside the freelancer's core stack",
+     "Vague scope and low budget for native desktop app development"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 35.78,
+   "agent": "matcher",
+   "subject": "freelancer:40877154",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 5,
+    "age_h": 0.4,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires an ethical cybersecurity specialist for penetration testing and account hardening, which falls outside the candidate's core full-stack and automation profile.",
+    "risks": [
+     "Extremely low budget (~$17.75) for security auditing",
+     "Scope includes personal and business account security hardening rather than software development",
+     "Cybersecurity/pentesting is listed only as a minor skill ('some')"
+    ],
+    "deliverable": "Vulnerability assessment report and security recommendations"
+   }
+  },
+  {
+   "t": 39.47,
+   "agent": "matcher",
+   "subject": "freelancer:40877160",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "python",
+     "php",
+     "web scraping",
+     "data processing"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 270.0,
+    "bids": 75,
+    "age_h": 0.4,
+    "lang": "en",
+    "final": 52,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The project requires importing CSV data into a specific e-commerce platform (Gambio) which uses a specialized database structure, and the competition with 75 bids makes it economically inefficient.",
+    "risks": [
+     "High competition with 75 existing bids",
+     "Gambio-specific proprietary data structure and import quirks",
+     "Potential issues with image downloading timeouts and server limits"
+    ],
+    "deliverable": "A custom PHP or Python script/process to parse supplier CSVs and import products, categories, images, and variants into Gambio."
+   }
+  },
+  {
+   "t": 42.68,
+   "agent": "matcher",
+   "subject": "freelancer:40877178",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "dashboard",
+     "data processing",
+     "excel"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 443.79,
+    "bids": 16,
+    "age_h": 0.1,
+    "lang": "en",
+    "final": 78,
+    "by": "features+llm",
+    "llm_fit": 90,
+    "why": "The freelancer lists Excel and dashboard skills, making this data visualization task a straightforward fit.",
+    "risks": [
+     "Competitive bidding with 16 existing bids",
+     "Client may prefer advanced Excel VBA/macros over python-based data processing"
+    ],
+    "deliverable": "A functional Excel workbook containing the retail comparison dashboard, charts, summary views, and supporting calculations."
+   }
+  },
+  {
+   "t": 50.83,
+   "agent": "matcher",
+   "subject": "freelancer:40876884",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 317.5,
+    "bids": 17,
+    "age_h": 5.5,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a UK-regulated solicitor with an SRA number and professional indemnity insurance, which does not match the freelancer's software development and technical writing profile.",
+    "risks": [
+     "Legal liability for practicing law without a license",
+     "Strict requirement for SRA regulation and PII",
+     "Job scope is entirely legal and regulatory, not technical"
+    ],
+    "deliverable": "Reviewed Word documents with tracked changes, comments, and answers to legal questions by an SRA-regulated solicitor"
+   }
+  },
+  {
+   "t": 55.61,
+   "agent": "matcher",
+   "subject": "freelancer:40877155",
+   "ms": null,
+   "data": {
+    "score": 59,
+    "skills_hit": [
+     "react",
+     "javascript",
+     "next.js"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 85,
+    "age_h": 0.4,
+    "lang": "en",
+    "final": 70,
+    "by": "features+llm",
+    "llm_fit": 80,
+    "why": "The job matches the freelancer's React and JavaScript skill set for ongoing website content updates, though Next.js is only in her 'some' skills.",
+    "risks": [
+     "High competition with 85+ bids",
+     "Very low budget"
+    ],
+    "deliverable": "Updated website images, text content, and optimized assets integrated into the existing Next.js repository."
+   }
+  },
+  {
+   "t": 58.17,
+   "agent": "matcher",
+   "subject": "freelancer:40877101",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "web scraping",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 99,
+    "age_h": 1.1,
+    "lang": "en",
+    "final": 75,
+    "by": "features+llm",
+    "llm_fit": 95,
+    "why": "The job requires basic web scraping and Excel organization, which directly aligns with the freelancer's strong skills.",
+    "risks": [
+     "Extremely high competition with 99 bids already placed",
+     "Low budget range"
+    ],
+    "deliverable": "An Excel file containing the scraped names, email addresses, and phone numbers from the specified website."
+   }
+  },
+  {
+   "t": 61.94,
+   "agent": "matcher",
+   "subject": "freelancer:40876979",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 120,
+    "age_h": 3.7,
+    "lang": "en",
+    "final": 72,
+    "by": "features+llm",
+    "llm_fit": 90,
+    "why": "The job requires fixing a web registration error and adding OTP verification, which aligns well with full-stack web development skills in PHP/Laravel or similar stacks.",
+    "risks": [
+     "High competition with 120 bids already placed.",
+     "Exact tech stack of the existing site is unknown from the prompt."
+    ],
+    "deliverable": "Fixed registration page with integrated OTP verification and full end-to-end testing."
+   }
+  },
+  {
+   "t": 64.72,
+   "agent": "matcher",
+   "subject": "freelancer:40877061",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "react",
+     "javascript",
+     "typescript",
+     "solana",
+     "next.js"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 166,
+    "age_h": 1.8,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "Although the Next.js and frontend tech stack aligns with some skills, the budget is extremely low ($41) for a complex cloning task plus heavy mentorship and AI coaching.",
+    "risks": [
+     "Extremely low budget for the time-intensive scope of cloning a site like Solana.com plus providing live mentorship and A",
+     "Next.js is listed only under 'some' skills.",
+     "High competition with over 166 bids already."
+    ],
+    "deliverable": "A responsive single-page Next.js clone of the Solana homepage with component code and accompanying technical explanations/mentorship."
+   }
+  },
+  {
+   "t": 70.52,
+   "agent": "matcher",
+   "subject": "freelancer:40877046",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "dashboard",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 181,
+    "age_h": 2.2,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The project asks for both a responsive website and a mobile app within a very short one-week timeframe and a vague scope, competing against 181 bids.",
+    "risks": [
+     "Vague scope requesting both a website and a mobile-friendly application",
+     "Extremely high competition with 181 bids already",
+     "Tight one-week deadline for multiple pages, auth, dashboard, and automation tools"
+    ],
+    "deliverable": "A responsive web application featuring user authentication, a dashboard, and basic automation features."
+   }
+  },
+  {
+   "t": 73.75,
+   "agent": "matcher",
+   "subject": "projects.co.id:0b6b1d",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 30.67,
+    "bids": 25,
+    "age_h": 195.4,
+    "lang": "id",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a UI/UX designer to act as an expert evaluator for Figma prototypes using heuristic evaluation, which does not match the freelancer's full-stack development, Python, and bot-building profile.",
+    "risks": [
+     "Role is for a UI/UX designer/evaluator, not a developer",
+     "Requires specific expertise in SMART Heuristics evaluation",
+     "Extremely competitive with 25 existing bids"
+    ],
+    "deliverable": "Heuristic evaluation report of the Figma prototype"
+   }
+  },
+  {
+   "t": 76.37,
+   "agent": "matcher",
+   "subject": "projects.co.id:ba6a1d",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 30.67,
+    "bids": 19,
+    "age_h": 195.4,
+    "lang": "id",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a UI/UX designer and evaluator for heuristic testing, which does not match the freelancer's technical full-stack development and data-focused skill set.",
+    "risks": [
+     "Role mismatch (development vs UX design/evaluation)",
+     "Requires specific methodology expertise in SMART Heuristics",
+     "Low budget"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 77.35,
+   "agent": "matcher",
+   "subject": "devpost:30359",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 335.0,
+    "bids": 69,
+    "age_h": null,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is a low-budget online hackathon with high competition and a speculative reward structure, not a direct freelance job matching the freelancer's profile for paid client work.",
+    "risks": [
+     "Hackathons do not guarantee payment or return on time invested",
+     "High number of competing bids (69) reduces win probability",
+     "Short submission window and vague project scope"
+    ],
+    "deliverable": "A hackathon project submission within the Education, Gaming, or Web themes"
+   }
+  },
+  {
+   "t": 80.75,
+   "agent": "matcher",
+   "subject": "freelancer:40876328",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "automation"
+    ],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 25.0,
+    "bids": 79,
+    "age_h": 3.9,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires specific CRM configuration and Meta Business API support, which does not align with the freelancer's core development and coding profile.",
+    "risks": [
+     "Extremely low budget for complex CRM and Meta compliance work",
+     "High competition with 79 existing bids",
+     "Administrative and support tasks rather than custom software development"
+    ],
+    "deliverable": "Configured Kommo CRM and Meta Business API integration for WhatsApp numbers"
+   }
+  },
+  {
+   "t": 85.03,
+   "agent": "matcher",
+   "subject": "projects.co.id:556c1d",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 9.2,
+    "bids": 24,
+    "age_h": 3.2,
+    "lang": "id",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 10,
+    "why": "The job requires historical article writing and copywriting about an Indonesian national hero, which does not leverage the freelancer's core technical stack of Python, Laravel, and data tools.",
+    "risks": [
+     "Extremely low budget (~$5-10 USD)",
+     "High competition with 24 existing bids",
+     "Outside the primary software development and data-focused profile"
+    ],
+    "deliverable": "A biographical article about Daan Mogot in Indonesian"
+   }
+  },
+  {
+   "t": 114.64,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40877178",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "15000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 142,
+      "fixes": [
+       "The proposal is for an Excel dashboard, but all facts relate to Python, Telegram bots, Solana, AI, and web development with no mention of Excel skills.",
+       "Remove AI-sounding phrasing and generic proposal language."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 159,
+      "fixes": [
+       "The proposal is for an Excel dashboard, but the applicant has no Excel or data analyst experience in the facts list (only Python, bots, and AI projects).",
+       "Remove the claim about structuring Excel data models since it is outside the provided skill set."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 161,
+      "fixes": [
+       "The job requires an Excel retail dashboard, but the applicant's background is in Python, Telegram bots, and backend analytics.",
+       "Claims and experience listed in the proposal do not match the facts provided.",
+       "Proposal mentions spreadsheet design and Excel workflows which are outside the candidate's actual fact list of Python, YOLO, and API projects."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "The job requires an Excel retail dashboard, but the applicant's background is in Python, Telegram bots, and backend analytics.",
+     "Claims and experience listed in the proposal do not match the facts provided.",
+     "Proposal mentions spreadsheet design and Excel workflows which are outside the candidate's actual fact list of Python, YOLO, and API projects."
+    ]
+   }
+  },
+  {
+   "t": 142.77,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40877101",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "20.0 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 134,
+      "fixes": [
+       "Remove AI-sounding phrasing and overly polished introductory text.",
+       "Add concrete proof or mention relevant technical skills from the facts list instead of making generic claims.",
+       "Ensure the proposal directly addresses the specific data scraping and Excel requirements without generic padding."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 121,
+      "fixes": [
+       "Remove AI-sounding phrasing and generic intro text.",
+       "Add a brief mention of relevant technical experience from the facts list."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 145,
+      "fixes": [
+       "Remove irrelevant mentions of blockchain, Telegram bots, and analytics dashboards as they do not match a basic web scraping job.",
+       "Remove AI-sounding framing and ensure the tone is direct and focused on data scraping.",
+       "Provide a concrete offer or past scraping example as requested by the job description instead of general backend work."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove irrelevant mentions of blockchain, Telegram bots, and analytics dashboards as they do not match a basic web scraping job.",
+     "Remove AI-sounding framing and ensure the tone is direct and focused on data scraping.",
+     "Provide a concrete offer or past scraping example as requested by the job description instead of general backend work."
+    ]
+   }
+  },
+  {
+   "t": 158.92,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40876979",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "20000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 135,
+      "fixes": [
+       "Remove claims about fixing registration errors and implementing OTP, as none of the facts mention web registration forms, bug fixing, or OTP integration.",
+       "Remove irrelevant project mentions (voice AI phone receptionist, technical documentation) since they do not match web registration bug fixing or security/OTP wo",
+       "Add a realistic plan addressing the specific job requirements based on actual web development capabilities."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 140,
+      "fixes": [
+       "Remove irrelevant project examples like the Telegram token risk bot and launchpad analytics dashboard as they do not relate to user registration or OTP implemen",
+       "Add a concrete estimate for cost and turnaround time as requested in the job description.",
+       "Address the web form and authentication requirements directly instead of highlighting a mismatch in background."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 131,
+      "fixes": [
+       "Remove generic phrasing that could fit any job.",
+       "Address the fact that there is no experience mentioned in the facts list regarding fixing registration bugs or implementing OTP verification.",
+       "Remove the claim about 4 days turnaround time and 20000 INR price since they are not supported by the facts list."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove generic phrasing that could fit any job.",
+     "Address the fact that there is no experience mentioned in the facts list regarding fixing registration bugs or implementing OTP verification.",
+     "Remove the claim about 4 days turnaround time and 20000 INR price since they are not supported by the facts list."
+    ]
+   }
+  },
+  {
+   "t": 191.91,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40877155",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "12500 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 147,
+      "fixes": [
+       "Remove generic opening and closing filler phrases.",
+       "Add concrete examples from the facts list, such as technical documentation or Next.js/React-adjacent web development experience."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 158,
+      "fixes": [
+       "Remove irrelevant facts about Telegram bots, YOLO, and voice AI which do not match the Next.js website maintenance job.",
+       "Fix wrong language proposal since the job is in English but the applicant has Indonesian facts, though the proposal is in English, ensure tone matches the speci",
+       "Remove AI-sounding phrasing like 'takes careful attention to the existing codebase'."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 158,
+      "fixes": [
+       "Remove the unrelated fact about English technical docs and README files",
+       "Remove mention of building Telegram bots, MCP servers, and AI voice receptionists as they are irrelevant to a Next.js content update job",
+       "Add concrete mention of Next.js and Tailwind CSS experience from the job description rather than just repeating it generically"
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove the unrelated fact about English technical docs and README files",
+     "Remove mention of building Telegram bots, MCP servers, and AI voice receptionists as they are irrelevant to a Next.js content update job",
+     "Add concrete mention of Next.js and Tailwind CSS experience from the job description rather than just repeating it generically"
+    ]
+   }
+  }
+ ]
+}
