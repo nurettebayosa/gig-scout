@@ -1,0 +1,1265 @@
+{
+ "summary": {
+  "run_at": "2026-12-22T14:15:02.060848+00:00",
+  "duration_s": 438.0,
+  "fetched": 178,
+  "new": 37,
+  "blocked": 9,
+  "misfit": 0,
+  "llm_calls": 49,
+  "llm_tokens": 35958,
+  "drafts": 4,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 102
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 8
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.18,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4173,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.95,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5946,
+   "data": {
+    "ok": true,
+    "jobs": 102
+   }
+  },
+  {
+   "t": 5.95,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5946,
+   "data": {
+    "ok": true,
+    "jobs": 8
+   }
+  },
+  {
+   "t": 5.95,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5945,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.95,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 178,
+    "new": 37
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "guard",
+   "subject": "projects.co.id:c16c1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "guard",
+   "subject": "projects.co.id:be6c1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "guard",
+   "subject": "projects.co.id:bb6c1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "guard",
+   "subject": "projects.co.id:b86c1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "guard",
+   "subject": "projects.co.id:b56c1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "guard",
+   "subject": "projects.co.id:b26c1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 15.72,
+   "agent": "guard",
+   "subject": "freelancer:40879257",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate software development job post for an ML and Python project",
+     "LLM: No suspicious requirements such as running unknown executables or moving off-platform prematurely"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 28.23,
+   "agent": "guard",
+   "subject": "freelancer:40879187",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard engineering consulting and FEA simulation project",
+     "LLM: Uses industry-standard open-source tools (CalculiX, Gmsh)",
+     "LLM: No suspicious download links, upfront payments, malware vectors, or off-platform communication requests"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 29.02,
+   "agent": "guard",
+   "subject": "freelancer:40879124",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: asks the developer to install and run code before hiring and releasing payment",
+     "LLM: very low non-negotiable budget combined with executing untrusted code environment"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "malware",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 29.02,
+   "agent": "guard",
+   "subject": "freelancer:40878951",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 29.03,
+   "agent": "guard",
+   "subject": "freelancer:40878936",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 29.03,
+   "agent": "guard",
+   "subject": "freelancer:40878906",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 29.03,
+   "agent": "guard",
+   "subject": "freelancer:40878850",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 29.03,
+   "agent": "guard",
+   "subject": "freelancer:40878769",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 45.0,
+   "agent": "guard",
+   "subject": "freelancer:40878952",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard freelance software development task involving standard payment gateway integration.",
+     "LLM: No requests for malware execution, upfront fees, off-platform communication, or credential harvesting."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 45.0,
+   "agent": "guard",
+   "subject": "freelancer:40878927",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 45.74,
+   "agent": "guard",
+   "subject": "freelancer:40878960",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate web development job posting",
+     "LLM: No suspicious download or run requests",
+     "LLM: No requests for off-platform communication or payments",
+     "LLM: Standard portfolio and estimate request"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 45.74,
+   "agent": "guard",
+   "subject": "freelancer:40878770",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 45.74,
+   "agent": "guard",
+   "subject": "freelancer:40879148",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 64.78,
+   "agent": "guard",
+   "subject": "freelancer:40878827",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard marketing and channel management job post",
+     "LLM: Payment through official platform milestones",
+     "LLM: No requests for upfront downloads, payments, or off-platform redirection"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 66.83,
+   "agent": "guard",
+   "subject": "freelancer:40879255",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard e-commerce website development request",
+     "LLM: No suspicious download links, malware indicators, or off-platform payment requests",
+     "LLM: Normal project requirements for an online store"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 83.19,
+   "agent": "guard",
+   "subject": "freelancer:40879220",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard web scraping request using provided login access",
+     "LLM: No suspicious download links or executables requested",
+     "LLM: No request to move off-platform inappropriately",
+     "LLM: No mention of fees or payment scams"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 83.19,
+   "agent": "guard",
+   "subject": "freelancer:40879161",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 83.19,
+   "agent": "guard",
+   "subject": "freelancer:40879076",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 83.19,
+   "agent": "guard",
+   "subject": "freelancer:40878953",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 92.83,
+   "agent": "guard",
+   "subject": "freelancer:40878905",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate request for professional legal services to review a contract",
+     "LLM: No suspicious links, file downloads, malware, or off-platform payment scams mentioned",
+     "LLM: Standard requirements for professional credentials (SRA, CILEX, or paralegal qualification)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 92.83,
+   "agent": "guard",
+   "subject": "freelancer:40879171",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 92.83,
+   "agent": "guard",
+   "subject": "freelancer:40879099",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 102.02,
+   "agent": "guard",
+   "subject": "freelancer:40878987",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Requests creation of Flash USDT software",
+     "LLM: Flash USDT is a well-known scam and malware vector used to simulate fake token transactions"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "malware",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 102.02,
+   "agent": "guard",
+   "subject": "freelancer:40878984",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 103.74,
+   "agent": "guard",
+   "subject": "freelancer:40878930",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate web development project description for a full-stack community website",
+     "LLM: No red flags such as malicious downloads, fake escrow, off-platform payment requests, or credential harvesting"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 105.37,
+   "agent": "guard",
+   "subject": "freelancer:40878911",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate software development request for a logistics dashboard with OCR capabilities",
+     "LLM: No scam indicators such as malware delivery, requests to run external executables, fake payment notifications, or off-platform redirection"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 106.09,
+   "agent": "guard",
+   "subject": "freelancer:40878838",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate full-stack software development project specification for an e-learning platform.",
+     "LLM: No requests for malware execution, fake payment release, upfront fees, off-platform communication, or credential harvesting."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 125.7,
+   "agent": "guard",
+   "subject": "freelancer:40879110",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: The job post provides a clear technical specification for an AI agent research cohort and QA task.",
+     "LLM: It explicitly states that communication and payment must stay on the platform ('Keep communication and payment on Freelancer').",
+     "LLM: No malware delivery mechanisms, fake check scams, or requests to connect wallets/sign messages are present.",
+     "LLM: The requirements ask for standard engineering, uptime, and documentation deliverables."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 126.45,
+   "agent": "guard",
+   "subject": "freelancer:40879127",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: seeking to purchase or rent existing authorized instructor accounts",
+     "LLM: circumvention of platform terms of service regarding account sharing and reselling"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "aged accounts",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 136.91,
+   "agent": "guard",
+   "subject": "freelancer:40878826",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Buying existing fully approved Meta developer apps and transferring ownership violates Meta platform terms of service",
+     "LLM: High-risk acquisition of pre-verified third-party accounts and developer assets often associated with malicious bypass operations"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "aged accounts / asset buying",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 136.91,
+   "agent": "guard",
+   "subject": "freelancer:40878809",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 145.37,
+   "agent": "matcher",
+   "subject": "freelancer:40879220",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "web scraping",
+     "data processing",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 28,
+    "age_h": 1.1,
+    "lang": "en",
+    "final": 88,
+    "by": "features+llm",
+    "llm_fit": 90,
+    "why": "The job requires web scraping and Excel data delivery, which directly matches the freelancer's strong skills and previous experience.",
+    "risks": [
+     "Low budget (~$148 USD)",
+     "High competition with 28 bids already",
+     "Requires manual verification checks"
+    ],
+    "deliverable": "A clean, well-organized Excel spreadsheet containing verified business leads."
+   }
+  },
+  {
+   "t": 146.34,
+   "agent": "matcher",
+   "subject": "freelancer:40878953",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "php",
+     "react",
+     "javascript",
+     "next.js"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 27,
+    "age_h": 4.3,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is a commission-based sales and business development role rather than a software engineering job, offering an extremely low fixed budget of under $20.",
+    "risks": [
+     "Extremely low budget for the scope",
+     "Requires sales/lead generation instead of software development",
+     "High competition with 27 existing bids"
+    ],
+    "deliverable": "Client leads and secured web development projects"
+   }
+  },
+  {
+   "t": 147.13,
+   "agent": "matcher",
+   "subject": "freelancer:40879171",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "php",
+     "dashboard",
+     "data processing",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 27,
+    "age_h": 1.6,
+    "lang": "en",
+    "final": 62,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The project requires Power BI which is not listed in the profile's skillset, though data processing and dashboards in general are.",
+    "risks": [
+     "Power BI is not in the listed skills",
+     "Low budget",
+     "High competition with 27 bids"
+    ],
+    "deliverable": "A functional Power BI dashboard tracking permit data with heat maps and data refresh process."
+   }
+  },
+  {
+   "t": 158.47,
+   "agent": "matcher",
+   "subject": "freelancer:40878936",
+   "ms": null,
+   "data": {
+    "score": 73,
+    "skills_hit": [
+     "python",
+     "yolo",
+     "computer vision"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 45,
+    "age_h": 4.6,
+    "lang": "en",
+    "final": 56,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The project requires custom YOLO pest detection for an FMCG facility, which matches the freelancer's computer vision experience, but the budget is extremely low for a real-time multi-camera industrial deployment.",
+    "risks": [
+     "Extremely low budget for an industrial computer vision deployment",
+     "Lack of dataset for specific indoor FMCG pests (rats, lizards, cockroaches)",
+     "High competition with 45 existing bids"
+    ],
+    "deliverable": "Trained YOLO object detection model, deployment setup on GPU server, and real-time pest detection workflow script."
+   }
+  },
+  {
+   "t": 159.47,
+   "agent": "matcher",
+   "subject": "projects.co.id:c16c1d",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 122.7,
+    "bids": 0,
+    "age_h": 6.4,
+    "lang": "id",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires physical on-site wiring of industrial control panels in Jakarta or Purwakarta, whereas the freelancer is a remote software and IoT developer.",
+    "risks": [
+     "Requires physical presence in Jakarta or Purwakarta",
+     "Involves hands-on electrical wiring and hardware assembly rather than software development",
+     "Low budget for physical labor and travel"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 168.1,
+   "agent": "matcher",
+   "subject": "freelancer:40878906",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 14,
+    "age_h": 5.0,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The freelancer is a technical full-stack and data developer, whereas the job requests career coaching and professional resume writing services for transitioning into Product Management.",
+    "risks": [
+     "Job requires career consulting and resume rewriting, not software development",
+     "Extremely low budget for professional resume overhaul services",
+     "Requires strategic positioning outside the freelancer's core engineering profile"
+    ],
+    "deliverable": "A rewritten Product Management resume tailored to the client's specifications."
+   }
+  },
+  {
+   "t": 181.36,
+   "agent": "matcher",
+   "subject": "freelancer:40878905",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [
+     "data processing"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 30.0,
+    "bids": 16,
+    "age_h": 4.7,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a UK-qualified lawyer, solicitor, or legal professional, which is completely outside the freelancer's technical and development skill set.",
+    "risks": [
+     "Not a UK-qualified lawyer",
+     "Lack of legal credentials and professional indemnity insurance required for the task",
+     "Vioates strict job requirements regarding legal qualifications"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 190.87,
+   "agent": "matcher",
+   "subject": "freelancer:40879187",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 28,
+    "age_h": 1.4,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires mechanical engineering and finite element analysis (FEA) using CalculiX and Gmsh, which do not match the freelancer's software development and data tools skill set.",
+    "risks": [
+     "Lacks mechanical engineering background",
+     "No experience with CalculiX, Gmsh, or FEA simulation"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 191.84,
+   "agent": "matcher",
+   "subject": "freelancer:40878850",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "python",
+     "dashboard",
+     "excel",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 66,
+    "age_h": 5.9,
+    "lang": "en",
+    "final": 48,
+    "by": "features+llm",
+    "llm_fit": 30,
+    "why": "The job spans deep learning, statistical analysis, and academic research support which fall outside the freelancer's core web and automation stack.",
+    "risks": [
+     "Vague catch-all scope covering everything from ML/DL to PowerPoint and statistical analysis",
+     "High competition with 66 bids",
+     "Requirements include PyTorch/TensorFlow and advanced statistics which are only peripheral skills for the freelancer"
+    ],
+    "deliverable": "Python code, data analysis reports, and documentation as requested by the client"
+   }
+  },
+  {
+   "t": 206.32,
+   "agent": "matcher",
+   "subject": "freelancer:40878930",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 60,
+    "age_h": 4.6,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget of ~$148 USD is extremely low for a comprehensive full-stack social platform with user auth, profiles, community features, mini-games, and an admin dashboard.",
+    "risks": [
+     "Massive scope for a tiny budget (~$148 USD)",
+     "High competition with 60 existing bids",
+     "Unrealistic pricing for building a complete forum, blog, and gaming site from scratch"
+    ],
+    "deliverable": "Source code and deployment documentation for the web application."
+   }
+  },
+  {
+   "t": 218.24,
+   "agent": "matcher",
+   "subject": "freelancer:40879161",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 99,
+    "age_h": 1.7,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The client demands a free working demo on their TV before awarding the project and competes against 99 other bids for a complex multi-platform IPTV app and admin panel.",
+    "risks": [
+     "Demands unpaid speculative work (free 1-day demo on personal TV)",
+     "Extremely high competition (99+ bids)",
+     "Underpriced for building a cross-platform IPTV player with Xtream Codes integration and license management panel"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 237.13,
+   "agent": "matcher",
+   "subject": "freelancer:40878952",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "laravel",
+     "php",
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 150,
+    "age_h": 4.3,
+    "lang": "en",
+    "final": 72,
+    "by": "features+llm",
+    "llm_fit": 95,
+    "why": "The job requires a Laravel and MySQL payment gateway integration which directly matches the freelancer's strong stack.",
+    "risks": [
+     "Low budget (~$148) for the scope and high competition (150 bids)."
+    ],
+    "deliverable": "Integrated Cashfree payment gateway in Laravel with webhook handling, sandbox/live modes, and wallet/order status updates."
+   }
+  },
+  {
+   "t": 244.61,
+   "agent": "matcher",
+   "subject": "freelancer:40878838",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 257,
+    "age_h": 6.0,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget is extremely low for a massive full-stack LMS scope with RBAC, payments, OTP, video MCQs, exams, certificates, and instructor onboarding.",
+    "risks": [
+     "Massive scope for a $250 maximum budget",
+     "Too many competing bids (257 so far)",
+     "Complex features like payment gateways, SMS OTP, and certificate QR codes require significant development time"
+    ],
+    "deliverable": "Incomplete phase 1 modules of an LMS platform"
+   }
+  },
+  {
+   "t": 245.64,
+   "agent": "matcher",
+   "subject": "freelancer:40879099",
+   "ms": null,
+   "data": {
+    "score": 48,
+    "skills_hit": [
+     "php",
+     "dashboard",
+     "node",
+     "flutter"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 3000.0,
+    "bids": 164,
+    "age_h": 2.4,
+    "lang": "en",
+    "final": 24,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "Building a full-scale cross-platform live streaming and voice chat mobile app with real-time video/audio and PK battles (like Bigo Live) requires a dedicated team and mobile streaming infrastructure, which exceeds a single full-stack developer's scope and the provided budget.",
+    "risks": [
+     "Massive scope for a single developer",
+     "Requires specialized real-time streaming/Agora-like SDK integration",
+     "Mobile app development (Android and iOS) is only in the freelancer's 'some' skills list"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 246.49,
+   "agent": "matcher",
+   "subject": "freelancer:40879148",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 88,
+    "age_h": 1.8,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job asks for a gambling predictor bot which promotes unethical or scam-adjacent features, and the market is oversaturated with 88 bids.",
+    "risks": [
+     "Gambling predictor bots are technically impossible to make reliably and often associated with scams",
+     "High competition with 88 existing bids",
+     "Unclear scope and unrealistic expectations regarding gambling algorithms"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 319.94,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40879220",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 131,
+      "fixes": [
+       "Remove claims of web scraping experience since it is not supported by the facts list.",
+       "Remove generic text that could fit any job.",
+       "Eliminate AI-sounding phrasing from the introduction and conclusion."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 131,
+      "fixes": [
+       "Remove the proposal entirely as it is for web scraping, which is completely unsupported by the facts list (only blockchain, YOLO, voice AI, and technical writin",
+       "Do not apply for jobs that mismatch your actual technical skills."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 0,
+      "fixes": [
+       "too short (0 words), add a concrete plan",
+       "end with one specific question for the client"
+      ]
+     }
+    ],
+    "open_fixes": [
+     "too short (0 words), add a concrete plan",
+     "end with one specific question for the client"
+    ]
+   }
+  },
+  {
+   "t": 353.91,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40878952",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "8000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 141,
+      "fixes": [
+       "Remove claim about Cashfree integration experience as it is not supported by the facts list.",
+       "Remove claims about building payment gateways, Laravel, or PHP projects which are absent from the facts.",
+       "Remove AI-sounding phrasing and structure that mirrors generic proposal templates."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 136,
+      "fixes": [
+       "Remove claims not supported by the facts list, as there is no PHP or Laravel experience listed.",
+       "Remove generic text that mirrors the job description.",
+       "Remove AI-sounding phrasing."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 123,
+      "fixes": [
+       "Remove generic text that does not mention Laravel or Cashfree specifically.",
+       "Add relevant experience since facts do not include Laravel, PHP, or payment gateway integration work."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove generic text that does not mention Laravel or Cashfree specifically.",
+     "Add relevant experience since facts do not include Laravel, PHP, or payment gateway integration work."
+    ]
+   }
+  },
+  {
+   "t": 423.3,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40879171",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 165,
+      "fixes": [
+       "Remove claims or implications about Power BI experience, as the facts list no Power BI projects (only Python, dashboards, MCP, YOLO, and Twilio).",
+       "Ensure the proposal relies on verified facts rather than generic dashboard-building expertise not present in the fact list."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 189,
+      "fixes": [
+       "The job requires Power BI, but the candidate admits background is in Python, not Power BI.",
+       "None of the candidate's actual facts (Telegram bot, MCP server, YOLO sorting, voice AI, launchpad analytics) support building a Power BI permit heat map.",
+       "Over-promises on delivering a Power BI solution using Python data modeling without verified Power BI expertise."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 0,
+      "fixes": [
+       "too short (0 words), add a concrete plan",
+       "end with one specific question for the client"
+      ]
+     }
+    ],
+    "open_fixes": [
+     "too short (0 words), add a concrete plan",
+     "end with one specific question for the client"
+    ]
+   }
+  },
+  {
+   "t": 437.35,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40878936",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "9000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 137,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  }
+ ]
+}
