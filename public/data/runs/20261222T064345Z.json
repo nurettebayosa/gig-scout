@@ -1,0 +1,861 @@
+{
+ "summary": {
+  "run_at": "2026-12-22T06:43:45.613996+00:00",
+  "duration_s": 194.1,
+  "fetched": 160,
+  "new": 19,
+  "blocked": 0,
+  "misfit": 0,
+  "llm_calls": 30,
+  "llm_tokens": 22351,
+  "drafts": 2,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 84
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 8
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.1,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4099,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5863,
+   "data": {
+    "ok": true,
+    "jobs": 84
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5862,
+   "data": {
+    "ok": true,
+    "jobs": 8
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5862,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 160,
+    "new": 19
+   }
+  },
+  {
+   "t": 5.87,
+   "agent": "guard",
+   "subject": "projects.co.id:ac6c1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.87,
+   "agent": "guard",
+   "subject": "projects.co.id:0a6c1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.87,
+   "agent": "guard",
+   "subject": "projects.co.id:976c1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.87,
+   "agent": "guard",
+   "subject": "freelancer:40878604",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.87,
+   "agent": "guard",
+   "subject": "freelancer:40878467",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.87,
+   "agent": "guard",
+   "subject": "freelancer:40878625",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 13.19,
+   "agent": "guard",
+   "subject": "freelancer:40878413",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate freelance job post for a 3D VTuber avatar.",
+     "LLM: No suspicious download links, external chat requests, or malware indicators.",
+     "LLM: Asks for relevant portfolio pieces and standard project estimates."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 13.19,
+   "agent": "guard",
+   "subject": "freelancer:40878397",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 13.19,
+   "agent": "guard",
+   "subject": "freelancer:40878626",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 13.19,
+   "agent": "guard",
+   "subject": "freelancer:40878607",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 13.19,
+   "agent": "guard",
+   "subject": "freelancer:40878529",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 14.13,
+   "agent": "guard",
+   "subject": "freelancer:40878507",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard software development job description for a mobile app project",
+     "LLM: No suspicious requests such as running arbitrary external installers, off-platform communication, or upfront fees",
+     "LLM: Clear functional requirements typical of legitimate SaaS development"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 15.0,
+   "agent": "guard",
+   "subject": "freelancer:40878511",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard academic writing and literature review task",
+     "LLM: No suspicious links, software downloads, or malware vectors",
+     "LLM: No requests for upfront payments, fees, or account rentals",
+     "LLM: No attempts to move off-platform to evade escrow"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 15.0,
+   "agent": "guard",
+   "subject": "freelancer:40878500",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 21.0,
+   "agent": "guard",
+   "subject": "freelancer:40878489",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 2,
+    "reasons": [
+     "commission-only, no guaranteed pay",
+     "LLM: Standard commission-based sales partnership offer",
+     "LLM: No upfront fees, malware, or request for sensitive information",
+     "LLM: Clear terms and transparent commission structure"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 21.0,
+   "agent": "guard",
+   "subject": "freelancer:40878425",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 21.0,
+   "agent": "guard",
+   "subject": "freelancer:40878601",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 30.79,
+   "agent": "guard",
+   "subject": "freelancer:40878602",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard software development request for a marketplace and booking backend",
+     "LLM: No suspicious download links, installers, or requests to run untrusted code",
+     "LLM: No off-platform communication requests or payment fee scams",
+     "LLM: Clear project scope involving standard web development deliverables"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 30.79,
+   "agent": "guard",
+   "subject": "devpost:32390",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 37.97,
+   "agent": "matcher",
+   "subject": "freelancer:40878601",
+   "ms": null,
+   "data": {
+    "score": 75,
+    "skills_hit": [
+     "dashboard",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 52,
+    "age_h": 1.4,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget is extremely low for building a complex multi-platform AI video generation and social media automation system requiring heavy API integrations and video rendering.",
+    "risks": [
+     "Budget of ~$440 is drastically underpriced for building an enterprise-grade video automation platform.",
+     "Scope requires integrating numerous expensive third-party APIs (HeyGen, Leonardo, Creatomate) which exceed the entire bu",
+     "Designed for an agency or company rather than an individual solo freelancer."
+    ],
+    "deliverable": "Not feasible to deliver within the stated budget and scope constraints."
+   }
+  },
+  {
+   "t": 45.63,
+   "agent": "matcher",
+   "subject": "projects.co.id:ac6c1d",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 73.62,
+    "bids": 20,
+    "age_h": 2.4,
+    "lang": "id",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires manual quality control and content review for civil servant exam (CPNS) modules based on Indonesian regulations, which does not match the freelancer's software engineering and data tools profile.",
+    "risks": [
+     "Low budget for 14 days of work",
+     "Task is content/administrative review rather than software development",
+     "High competition with 20 bids already"
+    ],
+    "deliverable": "Reviewed and checked CPNS learning modules based on official government documents."
+   }
+  },
+  {
+   "t": 52.45,
+   "agent": "matcher",
+   "subject": "freelancer:40878604",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "python",
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 50.0,
+    "bids": 68,
+    "age_h": 1.3,
+    "lang": "id",
+    "final": 72,
+    "by": "features+llm",
+    "llm_fit": 80,
+    "why": "The job requires building a modern, responsive website using JavaScript and Python, which directly matches the freelancer's core stack.",
+    "risks": [
+     "Extremely low budget (25-50 USD) for a custom modern website",
+     "High competition with 68 bids already placed",
+     "Vague scope regarding specific features and backend requirements"
+    ],
+    "deliverable": "A responsive, modern website with clean code deployed remotely."
+   }
+  },
+  {
+   "t": 53.42,
+   "agent": "matcher",
+   "subject": "freelancer:40878511",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 487.5,
+    "bids": 29,
+    "age_h": 3.0,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a biomedical/medical researcher to write a rigorous academic review for a peer-reviewed medical journal with a strict ban on generative AI, whereas the freelancer is a full-stack software and data developer.",
+    "risks": [
+     "Strict prohibition of AI tools which contradicts the freelancer's AI skill set",
+     "Requires domain expertise in biomedical research and pain biomarker literature synthesis",
+     "Scope requires specialized academic manuscript writing for a high-tier medical journal"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 62.84,
+   "agent": "matcher",
+   "subject": "freelancer:40878467",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "python",
+     "react",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 138,
+    "age_h": 3.6,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget is very low for a mobile application, and the freelancer's mobile development experience is limited to 'some' Flutter with no production mobile apps listed.",
+    "risks": [
+     "Low budget for a full customer-facing mobile app",
+     "Freelancer lacks strong production mobile app development experience",
+     "High competition with 138 bids"
+    ],
+    "deliverable": "Source code for a customer-facing mobile application"
+   }
+  },
+  {
+   "t": 71.39,
+   "agent": "matcher",
+   "subject": "freelancer:40878413",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "react"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 952.5,
+    "bids": 70,
+    "age_h": 5.1,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires 3D character modeling, sculpting, texturing, and rigging for a VRM VTuber avatar, which falls entirely outside the freelancer's software development and data tool skill set.",
+    "risks": [
+     "Complete lack of 3D art, character design, and rigging skills in the profile",
+     "Inability to create .VRM files, Blender character sculpts, or ARKit blendshapes",
+     "Requires specialized portfolio work in 3D character art that the freelancer does not possess"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 77.6,
+   "agent": "matcher",
+   "subject": "devpost:32390",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 500.0,
+    "bids": 910,
+    "age_h": null,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is a hackathon (Larpathon) with 910 bids and a prize-based model rather than a guaranteed freelance contract, which does not fit standard remote freelance work.",
+    "risks": [
+     "Extremely high competition with 910 participants",
+     "Prize-based uncertainty rather than guaranteed compensation for time",
+     "Vague project scope"
+    ],
+    "deliverable": "A hackathon project submission"
+   }
+  },
+  {
+   "t": 85.45,
+   "agent": "matcher",
+   "subject": "freelancer:40878625",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "laravel",
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 152,
+    "age_h": 0.9,
+    "lang": "en",
+    "final": 58,
+    "by": "features+llm",
+    "llm_fit": 75,
+    "why": "The job matches the freelancer's Laravel and PHP skills for a custom e-commerce build, though the budget is low for a high-end design.",
+    "risks": [
+     "High competition with 152 bids",
+     "Low budget for custom e-commerce design"
+    ],
+    "deliverable": "A Laravel-based e-commerce website for women's clothing with user accounts and product reviews."
+   }
+  },
+  {
+   "t": 90.98,
+   "agent": "matcher",
+   "subject": "freelancer:40878507",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 2160.0,
+    "bids": 230,
+    "age_h": 2.6,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The project requires a massive multi-tenant SaaS condo management ecosystem for iOS and Android in French and English, whereas the profile's mobile experience is limited to 'some' Flutter and lacks French language capability.",
+    "risks": [
+     "Massive enterprise-level SaaS scope with complex accounting and role-based access control.",
+     "Requires bilingual support including French, but the profile only has Indonesian and English.",
+     "High competition with 230 bids already placed."
+    ],
+    "deliverable": "Not feasible based on profile limitations."
+   }
+  },
+  {
+   "t": 91.87,
+   "agent": "matcher",
+   "subject": "freelancer:40878529",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 108,
+    "age_h": 2.5,
+    "lang": "en",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires graphic design and illustration skills for cartoon character creation, which are entirely outside the freelancer's software development and data tool profile.",
+    "risks": [
+     "Complete lack of graphic design and digital illustration skills",
+     "High competition with 108 existing bids",
+     "Outside core technical competencies"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 104.7,
+   "agent": "matcher",
+   "subject": "freelancer:40878626",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 205,
+    "age_h": 0.9,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The project requires extensive mobile-first frontend work, custom astrology calculation logic, e-commerce integration, and specific portfolio samples (live mobile links) that the freelancer's profile does not support.",
+    "risks": [
+     "Extremely low budget for a massive scope including quiz, blog, digital store, natal charts, and funnel design",
+     "High competition with 205+ bids already",
+     "Requires specific astrology domain knowledge and pre-existing mobile-first design portfolio links"
+    ],
+    "deliverable": "A polished mobile-first astrology web hub with quiz, store, and natal chart features."
+   }
+  },
+  {
+   "t": 105.61,
+   "agent": "matcher",
+   "subject": "freelancer:40878500",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 159,
+    "age_h": 3.1,
+    "lang": "en",
+    "final": 52,
+    "by": "features+llm",
+    "llm_fit": 75,
+    "why": "The freelancer has solid full-stack web development skills (React, Laravel) to build a professional business website, though the project leans more towards frontend design and branding than her usual data/bot focus.",
+    "risks": [
+     "High competition with 159 bids already submitted",
+     "Scope is slightly vague regarding exact page count and content creation"
+    ],
+    "deliverable": "A responsive, modern, and secure business website deployed and configured."
+   }
+  },
+  {
+   "t": 114.33,
+   "agent": "matcher",
+   "subject": "freelancer:40878602",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "php",
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 14.79,
+    "bids": 106,
+    "age_h": 1.3,
+    "lang": "en",
+    "final": 15,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget of ~$14.79 is drastically too low for building a complete backend with auth, payments, subscriptions, messaging, and booking workflows.",
+    "risks": [
+     "Extremely underpaid project scope",
+     "High competition with 106 existing bids",
+     "Vague requirements for payment gateways and notification systems"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 115.19,
+   "agent": "matcher",
+   "subject": "projects.co.id:0a6c1d",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [
+     "sales",
+     "marketing"
+    ],
+    "budget_usd": 184.05,
+    "bids": 0,
+    "age_h": 2.4,
+    "lang": "id",
+    "final": 10,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires physical presence in Surabaya and B2B/B2C software agency sales experience, whereas the profile is for a remote technical full-stack developer and data tool builder.",
+    "risks": [
+     "Location requirement: Must stay in or near Surabaya",
+     "Role mismatch: Sales consulting instead of software development"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 124.24,
+   "agent": "matcher",
+   "subject": "freelancer:40878425",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [
+     "sales",
+     "marketing"
+    ],
+    "budget_usd": 25.0,
+    "bids": 7,
+    "age_h": 4.6,
+    "lang": "id",
+    "final": 10,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is a commission-based sales role for e-commerce software, which completely mismatches the freelancer's technical development and engineering profile.",
+    "risks": [
+     "Role requires sales and business development, not software development",
+     "Pure commission-based compensation with no base salary",
+     "Requires existing local business network and B2B closing skills"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 156.8,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40878604",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "40.0 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 89,
+      "fixes": [
+       "Remove generic claims about building web interfaces and dashboards since they are not supported by the facts list.",
+       "Add specific examples from the facts list, such as building live dashboards for analytics or computer vision projects."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 97,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 193.58,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40878625",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "28000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 126,
+      "fixes": [
+       "Remove claims about building e-commerce platforms, luxury fashion stores, and handling clothing variants, as none of these are supported by the facts list.",
+       "Remove AI-sounding phrasing and generic text that does not connect to the candidate's actual projects (Solana bots, MCP servers, YOLO object sorting, voice AI).",
+       "Ensure the proposal relies on actual proven experience rather than promising capabilities not present in the facts."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 126,
+      "fixes": [
+       "Remove AI-sounding phrasing and generic filler text.",
+       "Address the lack of relevant facts (the candidate has no e-commerce or Shopify/Laravel experience listed, only crypto/AI/Python projects).",
+       "Align the proposal with actual factual background or decline the job."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 135,
+      "fixes": [
+       "Proposal is for an e-commerce website, but facts only mention Python, AI, bots, and analytics tools without e-commerce or frontend experience.",
+       "Proposal admits lack of relevant experience for the job.",
+       "Contains AI-sounding phrasing and generic structure.",
+       "Fails to match the required tech stack (Shopify, WooCommerce, or PHP/Laravel)."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Proposal is for an e-commerce website, but facts only mention Python, AI, bots, and analytics tools without e-commerce or frontend experience.",
+     "Proposal admits lack of relevant experience for the job.",
+     "Contains AI-sounding phrasing and generic structure.",
+     "Fails to match the required tech stack (Shopify, WooCommerce, or PHP/Laravel)."
+    ]
+   }
+  }
+ ]
+}
