@@ -183,3 +183,19 @@ def test_reposts_share_one_title():
     from gigscout.orchestrator import same_post
     assert same_post("Homes for Sale Listings Website -- 2") == same_post("Homes for Sale Listings Website")
     assert same_post("Phase - 2 of the app") != same_post("Phase of the app")
+
+
+def test_budget_from_pasted_text():
+    from gigscout.agents.matcher import budget_from_text
+    assert budget_from_text("Budget $800, 3 weeks") == (800, "USD")
+    assert budget_from_text("Pay: USD 1,200 fixed") == (1200, "USD")
+    assert budget_from_text("around 1.5k USD for the MVP") == (1500, "USD")
+    assert budget_from_text("Budget Rp 5.000.000 untuk landing page") == (5000000, "IDR")
+    assert budget_from_text("dana 5 juta, deadline minggu depan") == (5000000, "IDR")
+    assert budget_from_text("$300 to $500 depending on scope") == (500, "USD")
+    assert budget_from_text("We pay $25/hour for 10 hours a week") == (None, None)
+    assert budget_from_text("$15 per hour, ongoing") == (None, None)
+    assert budget_from_text("No budget mentioned, 3 apps needed") == (None, None)
+    assert budget_from_text("gaji 8,5 juta per bulan") == (8500000, "IDR")
+    assert budget_from_text("Fee 2.5jt") == (2500000, "IDR")
+    assert budget_from_text("Python 3.12 dan Django 5") == (None, None)

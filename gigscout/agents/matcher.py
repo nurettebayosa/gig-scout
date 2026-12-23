@@ -22,6 +22,41 @@ def to_usd(amount, currency):
     return round(amount * rate, 2) if rate else None
 
 
+_MONEY = re.compile(
+    r"(?:(?P<c1>us\$|\$|usd|rp\.?|idr)\s?(?P<n1>\d[\d.,]*)\s?(?P<k1>k|rb|ribu|jt|juta)?"
+    r"|(?P<n2>\d[\d.,]*)\s?(?P<k2>k|rb|ribu|jt|juta)?\s?(?P<c2>usd|dollars?|idr|rupiah)"
+    r"|(?P<n3>\d[\d.,]*)\s?(?P<k3>jt|juta))(?![a-z])", re.I)
+_SCALE = {"k": 1e3, "rb": 1e3, "ribu": 1e3, "jt": 1e6, "juta": 1e6}
+_HOURLY = re.compile(r"^\s*(?:/\s*(?:h|hr|hour|jam)\b|per\s+(?:hour|jam)|an\s+hour|hourly)", re.I)
+
+
+def budget_from_text(text: str) -> tuple[float | None, str | None]:
+    """The largest fixed budget written in a pasted post ("$800", "USD 1,200", "Rp 5.000.000", "5 juta").
+    Hourly rates are skipped. Returns (amount, currency) or (None, None)."""
+    best: tuple[float, float, str] | None = None
+    for m in _MONEY.finditer(text or ""):
+        if _HOURLY.match(text[m.end():m.end() + 14]):
+            continue
+        cur_raw = (m["c1"] or m["c2"] or "idr").lower()
+        cur = "IDR" if cur_raw.startswith(("rp", "idr", "rupiah")) else "USD"
+        s = (m["n1"] or m["n2"] or m["n3"]).rstrip(".,")
+        scale = _SCALE.get((m["k1"] or m["k2"] or m["k3"] or "").lower(), 1)
+        if scale > 1 and re.fullmatch(r"\d+[.,]\d{1,2}", s):  # "8,5 juta", "1.5k": a decimal, not thousands
+            s = s.replace(",", ".")
+        elif cur == "IDR" or re.fullmatch(r"\d{1,3}(\.\d{3})+", s):
+            s = s.replace(".", "").replace(",", "")
+        else:
+            s = s.replace(",", "")
+        try:
+            amount = float(s) * scale
+        except ValueError:
+            continue
+        usd = to_usd(amount, cur) or 0
+        if best is None or usd > best[0]:
+            best = (usd, amount, cur)
+    return (best[1], best[2]) if best else (None, None)
+
+
 def detect_lang(text: str) -> str:
     id_words = len(re.findall(r"\b(yang|dan|untuk|dengan|saya|kami|tidak|akan|bisa|dalam|membuat|proyek)\b", text.lower()))
     return "id" if id_words >= 3 else "en"

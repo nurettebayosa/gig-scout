@@ -13,7 +13,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel, Field
 
 from gigscout.agents.guard import guard
-from gigscout.agents.matcher import match
+from gigscout.agents.matcher import budget_from_text, match
 from gigscout.agents.message_guard import analyse_thread
 from gigscout.agents.writer import write_and_review
 from gigscout.llm import LLM, LLMError
@@ -85,6 +85,9 @@ def check_post(body: Post, request: Request):
         return JSONResponse({"error": "rate limited, try again in a minute"}, status_code=429)
     llm = LLM(max_calls=6, min_gap_s=0.3)
     job = {"key": "live", "source": "pasted", "title": body.title or body.text[:80], "description": body.text}
+    amount, currency = budget_from_text(body.text)
+    if amount:
+        job.update(budget_max=amount, currency=currency)
     g = guard(job, llm)
     out = {"guard": g, "llm": llm.available}
     if g["verdict"] == "block":
