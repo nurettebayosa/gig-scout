@@ -11,7 +11,7 @@ Gig Scout is a team of agents that looks for paid freelance work and stops scams
 | Criterion | Where to look |
 |---|---|
 | Technical Architecture & Engineering Depth (35%) | [How it works](#how-it-works) (eight agents, one diagram) and [Reliability](#reliability): an LLM budget per run, model fallback, validated JSON, a trace of every step, [state, memory and latency](#state-memory-and-latency) measured on 41 real runs, and 32 tests with real scam messages as fixtures |
-| Innovation & Originality (25%) | The Red Team attacks the Guard every day with new scam variants, and the Rule-smith turns each miss into a regex that must pass all 52 legit jobs before a human can merge it. The thread guard reads a whole client chat, not one message |
+| Innovation & Originality (25%) | Scam checkers already exist (Bitdefender Scamio, the JobVerify MCP server, an "AI Job Scam Checker" on Apify): you paste one post or message and get a verdict. Gig Scout differs in three ways. It screens every post before you see it, as one step of finding the work. It attacks itself: the Red Team writes new scam variants every day, and the Rule-smith turns each miss into a regex that must pass all 52 legit jobs before a human can merge it. And the thread guard reads a whole client chat across turns, where the build-it-first and pay-later traps show up |
 | Real-World Utility & Scalability (25%) | [Why](#why) (scams I received), [Does the Guard work?](#does-the-guard-work) (0 of 52 real jobs wrongly blocked), the MCP server any assistant can call, and [Limits](#limits) (what multi-user would take) |
 | Execution & Demo Clarity (15%) | The live dashboard, the video, and [Try it](#try-it): "Check a post or chat" runs the agents live on text you paste |
 
@@ -28,6 +28,8 @@ The Telegram client looked normal at first. Over eight messages he ignored every
 Checking every post and chat by hand takes hours, and one tired click can cost everything. Gig Scout does that checking for me.
 
 ## How it works
+
+The same design on three printable pages, with the agent table, error handling and measurements: [docs/architecture.pdf](docs/architecture.pdf) (the Architecture & Setup Summary filed with the submission).
 
 ```mermaid
 flowchart LR
