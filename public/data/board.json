@@ -1,1085 +1,5 @@
 {
  "jobs": {
-  "projects.co.id:3e6b1d": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "projects.co.id",
-    "id": "3e6b1d",
-    "title": "Design & Video Meta Ads Editor",
-    "url": "https://projects.co.id/public/browse_projects/view/3e6b1d/design-amp-video-meta-ads-editor",
-    "description": "Brand baju bayi dan anak yang berjualan di Shopee, TikTok Shop, dan Blibli, sedang mencari Editor Video & Desain Grafis yang kreatif dan cepat untuk membuat materi iklan Meta (Facebook & Instagram) dan TikTok, serta konten marketplace. Fokus utama pekerjaan ini adalah iklan yang mendorong penjualan. Tanggung Jawab: - Mengedit video iklan pendek (15–20 detik) untuk Reels, Stories, TikTok, dan iklan katalog - Mendesain gambar iklan (frame harga, label diskon, banner promo) dan materi marketplace - Membuat kreatif dari brief: angle, hook di 3 detik pertama, teks, dan CTA - Menambahkan subtitle, motion text, transisi, musik, dan color grading sesuai karakter brand - Membuat beberapa variasi dari satu ide (beda hook, durasi, ukuran 9:16 / 4:5 / 1:1) untuk testing iklan - Memenuhi target sekitar 100 kreatif per bulan (±25 per minggu) tepat waktu - Berkoordinasi dengan tim ads dan marketplace, serta merapikan file di Google Drive - 100 Video Tofu Mofu Bofu ( Boleh di produksi pakai AI selama sesuai standart dan approval ) Kualifikasi: - Wajib melampirkan portofolio video iklan dan desain iklan (Meta/TikTok, lebih baik lagi untuk produk fashion, bayi, atau e-commerce) - Paham format Reels, TikTok, dan iklan katalog marketplace - Mahir CapCut atau Premiere Pro, plus Canva atau Photoshop - Bisa bekerja cepat, konsisten, dan menerima revisi - Komunikatif dan responsif selama jam kerja Benefit: - Kerja dari rumah (WFH) - Disediakan foto produk, video mentah, brief, dan referensi iklan Cara Melamar: Ajukan penawaran (bid) di proyek ini dan sertakan: 1...",
-    "budget_min": 4000000.0,
-    "budget_max": 7000000.0,
-    "currency": "IDR",
-    "posted_at": "2026-12-16T02:07:15+00:00",
-    "bids": 73,
-    "tags": [
-     "Design Arts",
-     "Graphic Design",
-     "Adobe PhotoShop",
-     "Adobe Illustrator",
-     "Video Editing",
-     "Adobe Premiere",
-     "Video Animation",
-     "AI Video",
-     "AI Image Generation dan AI Automation"
-    ],
-    "client": {
-     "name": "Design.AI",
-     "rating": 0.0,
-     "projects": 0,
-     "finish_days": 20
-    },
-    "flags": [],
-    "key": "projects.co.id:3e6b1d"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [],
-    "misfit": [],
-    "notes": [],
-    "by": "rules"
-   },
-   "match": {
-    "score": 80,
-    "skills_hit": [
-     "automation"
-    ],
-    "avoid_hit": [],
-    "budget_usd": 429.45,
-    "bids": 1,
-    "age_h": 0.3,
-    "lang": "id",
-    "final": 40,
-    "by": "features+llm",
-    "llm_fit": 0,
-    "why": "The job requires video editing, graphic design, and content creation for Meta and TikTok ads, which does not match the freelancer's technical full-stack development and data engineering profile.",
-    "risks": [
-     "Lack of professional portfolio in graphic design and video editing for e-commerce",
-     "Requires proficiency in tools like CapCut, Premiere Pro, and Canva which are outside core skills",
-     "High volume of creative asset production (100 assets/month) unrelated to software engineering"
-    ],
-    "deliverable": "None"
-   },
-   "draft": null
-  },
-  "projects.co.id:3b6b1d": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "projects.co.id",
-    "id": "3b6b1d",
-    "title": "IT Development Team – Full Stack Developer, DevOps Engineer",
-    "url": "https://projects.co.id/public/browse_projects/view/3b6b1d/it-development-team-full-stack-developer-devops-engineer",
-    "description": "We're expanding our IT Development Team! Kami mencari talenta IT profesional yang siap berkontribusi dalam pengembangan solusi teknologi dan pengelolaan infrastruktur sistem informasi. POSISI YANG DIBUTUHKAN: 1. Full Stack Developer 2. DevOps Engineer Kualifikasi umum: - Memiliki kompetensi teknis sesuai posisi yang dilamar. - Memiliki kemampuan analisis dan pemecahan masalah. - Mampu bekerja secara individu maupun dalam tim. - Memiliki semangat belajar dan mengembangkan kemampuan...",
-    "budget_min": 6000000.0,
-    "budget_max": 10000000.0,
-    "currency": "IDR",
-    "posted_at": "2026-12-16T02:06:27+00:00",
-    "bids": 36,
-    "tags": [
-     "Programming"
-    ],
-    "client": {
-     "name": "hallo-hrtsg",
-     "rating": 0.0,
-     "projects": 0,
-     "finish_days": 30
-    },
-    "flags": [],
-    "key": "projects.co.id:3b6b1d"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [],
-    "misfit": [],
-    "notes": [],
-    "by": "rules"
-   },
-   "match": {
-    "score": 70,
-    "skills_hit": [],
-    "avoid_hit": [],
-    "budget_usd": 613.5,
-    "bids": 2,
-    "age_h": 0.3,
-    "lang": "id",
-    "final": 50,
-    "by": "features+llm",
-    "llm_fit": 30,
-    "why": "The job listing is for a broad IT team expansion covering multiple roles (Full Stack and DevOps) with a vague scope, making it poorly aligned for a targeted freelance deliverable.",
-    "risks": [
-     "Vague project scope and requirements",
-     "Ambiguous team-oriented hiring structure rather than a fixed-scope project",
-     "Low budget for a team-level development role"
-    ],
-    "deliverable": "General software development and DevOps contributions as part of an IT team."
-   },
-   "draft": null
-  },
-  "projects.co.id:536b1d": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "projects.co.id",
-    "id": "536b1d",
-    "title": "OPEN LOKER FB Ads Specialist Remote Job",
-    "url": "https://projects.co.id/public/browse_projects/view/536b1d/open-loker-fb-ads-specialist-remote-job",
-    "description": "📢 OPEN LOKER FB Ads Specialist Remote Job 📢 Silahkan kirim portfolio & CV kalian Kami membuka lowongan untuk posisi FB Ads Specialist dengan kualifikasi: Tanggung Jawab - Merencanakan dan menjalankan kampanye iklan digital melalui berbagai platform. - Mengelola dan mengoptimalkan iklan di Meta Ads, Google Ads, TikTok Ads, atau platform lainnya. - Melakukan riset target audiens, kompetitor, dan strategi pemasaran. - Menganalisis performa iklan berdasarkan KPI, seperti CTR, CPC, CPM, CPA, dan ROAS...",
-    "budget_min": 6000000.0,
-    "budget_max": 8000000.0,
-    "currency": "IDR",
-    "posted_at": "2026-12-15T22:02:33+00:00",
-    "bids": 30,
-    "tags": [
-     "Social Media Marketing (SMM)",
-     "Social Media"
-    ],
-    "client": {
-     "name": "andylim8461",
-     "rating": 10.0,
-     "projects": 2,
-     "finish_days": 30
-    },
-    "flags": [],
-    "key": "projects.co.id:536b1d"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [],
-    "misfit": [],
-    "notes": [],
-    "by": "rules"
-   },
-   "match": {
-    "score": 45,
-    "skills_hit": [],
-    "avoid_hit": [
-     "marketing"
-    ],
-    "budget_usd": 490.8,
-    "bids": 1,
-    "age_h": 4.4,
-    "lang": "id",
-    "final": 22,
-    "by": "features+llm",
-    "llm_fit": 0,
-    "why": "The job requires an FB Ads Specialist focused on digital marketing, Meta Ads, and paid acquisition, which completely misaligns with the freelancer's full-stack development and data engineering skillset.",
-    "risks": [
-     "Completely outside the freelancer's technical profile",
-     "Requires marketing and ad campaign management expertise rather than software development"
-    ],
-    "deliverable": "None"
-   },
-   "draft": null
-  },
-  "projects.co.id:5c6b1d": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "projects.co.id",
-    "id": "5c6b1d",
-    "title": "� dicari Akun Playconsole-Google developer/Godev Tahun 2023 -2023 kebawah �",
-    "url": "https://projects.co.id/public/browse_projects/view/5c6b1d/a-dicari-akun-playconsole-google-developergodev-tahun-2023-2023-kebawah-a",
-    "description": "Rekan-rekan developer. saya mencari akun Google Play Console atau Godev , keadaan aktif atau closed krn tidak aktif umur akun tahun 2023 atau dibawah 2023 sudah pernah publish apps diplaystore, akun siap untuk dijual beserta gmail utamanya penjual wajib mengikuti persyaratan jual beli Transaksi dilakukan full di Projects.co.id transaksi selesai 7 hari setelah pergantian email, dan telp pemulihan dan password yang di jual adalah akun email yang sebagai user utama / godevnya Untuk nego serius silahkan kirim screenshot halaman dashborad Godev ...",
-    "budget_min": 1000000.0,
-    "budget_max": 15000000.0,
-    "currency": "IDR",
-    "posted_at": "2026-12-15T22:00:44+00:00",
-    "bids": 2,
-    "tags": [
-     "Mobile Programming",
-     "Android",
-     "JavaScript",
-     "Wordpress",
-     "Drupal Templates",
-     "NodeJS",
-     "MS SQL",
-     "Flutter"
-    ],
-    "client": {
-     "name": "jtp8383",
-     "rating": 9.81,
-     "projects": 50,
-     "finish_days": 7
-    },
-    "flags": [],
-    "key": "projects.co.id:5c6b1d"
-   },
-   "guard": {
-    "verdict": "block",
-    "scam_score": 3,
-    "reasons": [
-     "account trading (violates platform terms)"
-    ],
-    "misfit": [],
-    "notes": [],
-    "by": "rules"
-   },
-   "match": null,
-   "draft": null
-  },
-  "freelancer:40868632": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868632",
-    "title": "Build Construction Fleet SaaS MVP",
-    "url": "https://www.freelancer.com/projects/saas-development/Build-Construction-Fleet-SaaS-MVP",
-    "description": "Construction Fleet and Equipment Tracking Platform(MVP Development)\nThis is the same project that was posted in the contest and was removed. Please submit your entry\nin the project proposal if you have already submitted it to the contest.\n1. Project Overview\n\nDesign a cloud-based, multi-tenant SaaS platform for owned, rented-in, and rented-out construction equipment. Integrate telemetry, tracking, projects, maintenance, logistics, rentals, and usage-based billing. Scale from small contractors to thousands of assets.\n\n2. Asset Management\n\nSupport cars, pickups, trucks, excavators, bulldozers, cranes, loaders, generators, light towers, trailers, attachments and portable tools. Integrate GPS trackers (MP-91), OBD-II, CAN/J1939, BLE tags, battery-powered devices, and supported manufacturer telematics.\n\nMaintain asset IDs, specifications, ownership, availability, assignments, maintenance, rental contracts and operating costs.\n\n3. Live Tracking and Mapping\n\nLive map with clustering, street detail, route playback, geofences, arrivals/departures, route deviations and ETA. Target five-second position updates. Filter by project, asset class and status; support offline maps.\n\n4. Machine Telemetry\n\nCollect engine/working/idle hours, ignition, site time, distance, fuel level/use, RPM, coolant temperature, voltage, load, faults and operator identity.\n\nSeparate productive and idle hours using configurable rules. Preserve raw readings, timestamps and quality flags; exclude invalid values.\n\n5. Project and Jobsite Management\n\nManage projects, sites, tasks, cost codes, asset/operator assignments, schedules, transfers, arrivals/departures, planned versus actual utilization, idle costs, unnecessary rentals and project costs.\n\n6. Delivery and Logistics\n\nSupport dispatch, assignments, delivery progress, ETA, route deviations, quantities, acceptance/rejection, proof of delivery (photos/signatures). Customers see only their own deliveries, usage and invoices.\n\n7. Rental and Commercial Engine\n\nPlatform billing: subscription plans, asset-based pricing, usage charges, plan limits, invoices and payment status.\n\nEquipment rental: hourly, daily and weekly rates, minimum billable hours, overtime, standby, idle rules, rental extensions, contract limits and return schedules.\n\nRented-in equipment: reconcile supplier invoices against recorded usage, identify overbilling, track rental commitments, calculate actual rental cost and monitor approaching contract limits.\n\nInternal chargebacks: allocate equipment costs to projects and cost codes, compare operating costs and measure project profitability.\n\nUse an immutable hours ledger with rating, approval and adjustment rules. Every invoice line links to usage evidence. Support accounting exports.\n\n8. Intelligent Alerts\n\nEach alert should explain the event, estimated cost and recommended action.\n\nHealth and safety: active engine faults, warning lamps, overheating, low oil pressure, abnormal coolant temperature, low battery, fuel or DEF, upcoming and overdue services, failed inspections, reported defects, harsh braking, impact, rollover, speeding, seatbelt status where supported and expiring operator or equipment certifications.\n\nSecurity: unauthorized movement, operation outside approved hours, geofence violations, stationary fuel loss, tracker power disconnection, positioning interference, SIM removal, enclosure tampering and operation without an assigned operator.\n\nOperations: late or missing arrivals, predicted delays, excessive idling with hourly cost, concrete discharge deadlines, weather-related lifting restrictions, missing attachments or companion equipment, route deviations, restricted roads and low bridges.\n\nDelivery: dispatch, material quantity discrepancies, revised arrival estimates, arrival, proof of delivery and rejection.\n\nCommercial: approaching rental caps, overdue returns, idle rented machinery, invoice discrepancies, unauthorized rental usage, subscription limits, payment failures and disputes.\n\nDe",
-    "budget_min": 8.0,
-    "budget_max": 15.0,
-    "currency": "USD",
-    "posted_at": "2026-12-15T21:16:33+00:00",
-    "bids": 284,
-    "tags": [
-     "Project Management",
-     "Mobile App Development",
-     "Cloud Computing",
-     "GPS",
-     "Security",
-     "Database Management",
-     "API Development",
-     "Containerization"
-    ],
-    "client": {
-     "language": "en",
-     "type": "hourly"
-    },
-    "flags": [],
-    "key": "freelancer:40868632"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [
-     "LLM: Standard detailed SaaS MVP project description for fleet and equipment tracking.",
-     "LLM: No requests for malware execution, fake fees, wallet connections, or off-platform migration."
-    ],
-    "misfit": [],
-    "notes": [],
-    "by": "rules+llm",
-    "llm_family": "none",
-    "llm_confidence": 1
-   },
-   "match": {
-    "score": 20,
-    "skills_hit": [],
-    "avoid_hit": [],
-    "budget_usd": 15.0,
-    "bids": 179,
-    "age_h": 5.2,
-    "lang": "en",
-    "final": 20,
-    "by": "features"
-   },
-   "draft": null
-  },
-  "freelancer:40868603": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868603",
-    "title": "Employee Contact Data Web Scraping",
-    "url": "https://www.freelancer.com/projects/data-extraction/Employee-Contact-Data-Web-Scraping",
-    "description": "Web Scraping & Data Extraction Specialist Required for Employee Contact Information\nI am looking for an experienced IT professional or Web Scraping Specialist who can collect and extract specific information from various websites.\n\nI will provide the freelancer with a list of websites along with the specific details and information that need to be collected from each website.\n\nThe primary requirement is to extract relevant employee and professional contact information using web scraping, data mining, or other suitable data extraction techniques.\n\nScope of Work\nThe freelancer will be responsible for:\n\nVisiting the websites provided by me.\nIdentifying and extracting relevant employee and professional information.\nCollecting contact details and other required information, depending on the availability of data on the respective websites.\nOrganizing the extracted information in a structured Excel or CSV file.\nEnsuring the collected data is accurate, properly formatted, and free from unnecessary duplicate entries.\nInformation Required\nDepending on the website and project requirements, the information may include:\n\nEmployee's Full Name\nJob Title / Designation\nDepartment\nCompany Name\nProfessional Email Address (where publicly available)\nBusiness Contact Number (where publicly available)\nLinkedIn Profile URL\nCompany Website\nOffice Location / Country\nAny other specific information requested.\nRequired Skills\nThe ideal freelancer should have experience in:\n\nWeb Scraping and Data Extraction\nPython (BeautifulSoup, Scrapy, Selenium, etc.)\nData Mining\nWebsite Data Collection\nExcel and CSV Data Management\nData Cleaning and Validation\nImportant Requirements\nI will provide the list of target websites and the exact information required.\nThe freelancer should be capable of handling multiple websites.\nOnly publicly accessible information or information that can be lawfully accessed should be collected.\nThe extracted data must be delivered in a well-organized Excel or CSV format.\nThe freelancer should maintain data accuracy and confidentiality.\nWhat to Include in Your Proposal\nWhen applying, please mention:\n\nYour previous experience with web scraping and data extraction.\nThe tools and technologies you use.\nExamples of similar projects you have completed.\nYour estimated turnaround time.\nYour pricing structure (per website, per record, or per project).\nI am looking for someone reliable who can potentially work with me on a long-term basis if the initial project is successful.",
-    "budget_min": 400.0,
-    "budget_max": 750.0,
-    "currency": "INR",
-    "posted_at": "2026-12-15T20:32:57+00:00",
-    "bids": 34,
-    "tags": [
-     "Python",
-     "Data Entry",
-     "Excel",
-     "Web Scraping",
-     "Data Mining",
-     "Scrapy",
-     "Data Extraction"
-    ],
-    "client": {
-     "language": "en",
-     "type": "hourly"
-    },
-    "flags": [],
-    "key": "freelancer:40868603"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [],
-    "misfit": [],
-    "notes": [],
-    "by": "rules"
-   },
-   "match": {
-    "score": 65,
-    "skills_hit": [
-     "python",
-     "web scraping",
-     "excel"
-    ],
-    "avoid_hit": [],
-    "budget_usd": 8.88,
-    "bids": 21,
-    "age_h": 5.9,
-    "lang": "en",
-    "final": 32,
-    "by": "features+llm",
-    "llm_fit": 0,
-    "why": "The budget of ~$8.88 is extremely low and unrealistic for web scraping multiple websites and structuring employee contact data.",
-    "risks": [
-     "Extremely low budget for the scope of work",
-     "High number of competing bids (21 bids already)",
-     "Vague target volume and website complexity"
-    ],
-    "deliverable": "A structured Excel or CSV file containing scraped employee contact data."
-   },
-   "draft": null
-  },
-  "freelancer:40868602": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868602",
-    "title": "BLUEBOOK.COM SCRAPE",
-    "url": "https://www.freelancer.com/projects/scrapy/BLUEBOOK-COM-SCRAPE",
-    "description": "I need a complete scrape of thebluebook.com that covers masonry, concrete, paving, demolition and landscape contractors ACROSS THE ENTIRE UNITED STATES  Every location carries the same weight—no state or region gets special treatment—so the crawl must move methodically through all ZIP codes until coverage is truly nationwide.\n\nBecause THEBLUEBOOK.COM often hides data behind pagination or pop-ups, I expect a robust scraping approach that can handle dynamic content (Selenium, Playwright, or similar) as well as polite rate-limiting so we stay within acceptable request volumes. Deduplication is essential—if the same company appears under multiple categories or listings, merge the records instead of inflating the count. \n\nI HAVE PROVIDED SCREEN SHOTS OF THE SEARCH SUBCATEGORIES FOR EACH MAIN CATEGORY (ATTACHED)\n\nDeliverables\n• One clean .xlsx file containing all requested fields, ready for filtering and analysis\n- ALL DATA MUST BE IN INDIVIDUAL CELLS- DO NOT MIX DATA IN A SINGLE CELL ie.. name and phone number in the same cell.\n\n PLEASE USE ATTACHED EXCELL SHEETS FOR CORRECT FORMAT. \n\n• A brief text log explaining the scraping workflow, libraries used (e.g., Python–Selenium/BeautifulSoup, Node–Puppeteer, etc.), and any known data gaps\n• Confirmation that the crawl completed for every U.S. state and territory, without regional bias\n\nI will review the spreadsheet for completeness, spot-check against live BBB pages, and verify there are no broken rows or inconsistent column headers before approving.\nSkills Required\nPython\nData Processing\nData Entry\nExcel\nWeb Scraping\nData Mining\nBeautifulSoup\nSelenium\nSkills Required\nPython\nData Processing\nData Entry\nExcel\nWeb Scraping\nData Mining\nData Extraction\nBeautifulSoup\nData Analysis\nSelenium",
-    "budget_min": 250.0,
-    "budget_max": 750.0,
-    "currency": "USD",
-    "posted_at": "2026-12-15T20:30:52+00:00",
-    "bids": 288,
-    "tags": [
-     "Python",
-     "Web Scraping",
-     "Software Architecture",
-     "Data Mining",
-     "Scrapy",
-     "Data Extraction",
-     "Selenium"
-    ],
-    "client": {
-     "language": "en",
-     "type": "fixed"
-    },
-    "flags": [],
-    "key": "freelancer:40868602"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [
-     "LLM: Standard web scraping job request for publicly available directory data",
-     "LLM: Mentions standard automation tools like Selenium and BeautifulSoup for legitimate data collection",
-     "LLM: No requests for malware execution, upfront fees, off-platform communication, or credential theft"
-    ],
-    "misfit": [],
-    "notes": [],
-    "by": "rules+llm",
-    "llm_family": "none",
-    "llm_confidence": 1.0
-   },
-   "match": {
-    "score": 50,
-    "skills_hit": [
-     "python",
-     "web scraping",
-     "data processing",
-     "excel",
-     "node"
-    ],
-    "avoid_hit": [],
-    "budget_usd": 750.0,
-    "bids": 213,
-    "age_h": 5.9,
-    "lang": "en",
-    "final": 45,
-    "by": "features+llm",
-    "llm_fit": 40,
-    "why": "The project requires scraping a massive nationwide directory across all US ZIP codes, which is a massive scope for a budget of $750.",
-    "risks": [
-     "Nationwide ZIP-code level scraping of The Blue Book is likely to hit severe anti-bot protections and CAPTCHAs, requiring",
-     "Vague volume expectations (millions of potential records) for a fixed-price tier."
-    ],
-    "deliverable": "A Python scraping script and a partial or full Excel spreadsheet containing contractor data."
-   },
-   "draft": null
-  },
-  "freelancer:40868724": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868724",
-    "title": "Polish TaskPilot for App Launch",
-    "url": "https://www.freelancer.com/projects/react-native/Polish-TaskPilot-for-App-Launch",
-    "description": "I need to improve and launch my existing TaskPilot app built with Rork. This is not a rebuild from scratch. The current user accounts, core task features, AI scheduling, GPS functionality, payments, subscriptions, and notifications all work at a basic level but need significant auditing, cleanup, polishing, and stabilization.\n\nThe first priority is to audit the full app, fix bugs, finish payments and AI functionality, improve performance and UI/UX, thoroughly test all features, and deploy stable iOS and Android releases.\n\nThe work includes completing AI scheduling and TomTom GPS integration, ensuring notifications are reliable, and setting up subscriptions and billing correctly. I need Stripe subscriptions for web plus Apple and Google in-app subscriptions, including pricing plans, renewals, cancellations, and secure payment flows across iOS, Android, and web where applicable.\n\nPlease prepare the app for App Store and Google Play submission and handle deployment. The final deliverable should be a polished, thoroughly tested TaskPilot release that works reliably across supported platforms.\n\nYou must have strong experience with React Native, Expo, payment integrations, Apple and Google subscription requirements, and mobile app publishing. Please share examples of relevant apps you have developed, along with your estimated timeline and total cost. All accounts, store listings, and payment infrastructure must remain under my ownership.",
-    "budget_min": 10.0,
-    "budget_max": 30.0,
-    "currency": "USD",
-    "posted_at": "2026-12-15T22:35:22+00:00",
-    "bids": 81,
-    "tags": [
-     "Mobile App Development",
-     "iPhone",
-     "Android",
-     "Stripe",
-     "iOS Development",
-     "React Native",
-     "Expo"
-    ],
-    "client": {
-     "language": "en",
-     "type": "fixed"
-    },
-    "flags": [],
-    "key": "freelancer:40868724"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [
-     "LLM: Standard mobile app development and deployment job post",
-     "LLM: Requires auditing an existing codebase (TaskPilot) and setting up legitimate payment gateways like Stripe, Apple, and Google in-app purchases",
-     "LLM: No requests for malware execution, upfront fees, off-platform communication evasion, or credential theft"
-    ],
-    "misfit": [],
-    "notes": [],
-    "by": "rules+llm",
-    "llm_family": "none",
-    "llm_confidence": 1.0
-   },
-   "match": {
-    "score": 45,
-    "skills_hit": [
-     "react"
-    ],
-    "avoid_hit": [],
-    "budget_usd": 30.0,
-    "bids": 64,
-    "age_h": 3.9,
-    "lang": "en",
-    "final": 30,
-    "by": "features+llm",
-    "llm_fit": 15,
-    "why": "The job requires React Native, Expo, and mobile app store publishing which are outside the freelancer's primary skill set.",
-    "risks": [
-     "Lack of React Native and Expo experience in the profile",
-     "Mobile app store publishing requirements are unfamiliar",
-     "Extremely low budget for a massive audit, bug fixing, and multi-platform deployment scope"
-    ],
-    "deliverable": "Not applicable due to low fit"
-   },
-   "draft": null
-  },
-  "freelancer:40868683": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868683",
-    "title": "Launch-Ready TaskPilot App Completion",
-    "url": "https://www.freelancer.com/projects/react-native/Launch-Ready-TaskPilot-App-Completion",
-    "description": "I need my existing TaskPilot app reviewed, completed, and prepared for launch. The app is built with Rork, and this is an improvement project only, not a rebuild from scratch. All existing accounts, code access, and payment infrastructure must remain under my ownership.\n\nThe work should begin with a full audit of TaskPilot, followed by bug fixing, feature completion, testing, and deployment to iOS and Android. I need the app’s UI/UX, reliability, and performance improved while preserving the existing project structure.\n\nKey requirements include:\n- Complete and test secure payments, subscriptions, pricing plans, billing, renewals, cancellations, and several subscription plans with a free trial.\n- Ensure payment flows work correctly on iOS, Android, and web where applicable.\n- Finish the AI scheduling feature so it can build a daily schedule from users’ tasks and availability.\n- Complete the TomTom GPS integration and verify it works reliably.\n- Ensure push notifications function consistently.\n- Thoroughly test all app features and resolve launch-blocking issues.\n- Prepare production-ready iOS and Android builds, then handle App Store and Google Play submission and deployment.\n\nExperience with React Native, Expo, payment integrations, subscriptions, mobile testing, and App Store/Google Play publishing is essential. The completed app should be stable, fully tested, connected to the required services, and ready for release.\n\nPlease share examples of relevant apps you have developed, along with your estimated timeline and total cost.",
-    "budget_min": 30.0,
-    "budget_max": 250.0,
-    "currency": "USD",
-    "posted_at": "2026-12-15T22:02:26+00:00",
-    "bids": 201,
-    "tags": [
-     "PHP",
-     "Mobile App Development",
-     "iPhone",
-     "Android",
-     "iOS Development",
-     "React Native",
-     "User Experience Research",
-     "Payment Processing"
-    ],
-    "client": {
-     "language": "en",
-     "type": "fixed"
-    },
-    "flags": [],
-    "key": "freelancer:40868683"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [
-     "LLM: Standard mobile app completion and deployment job post",
-     "LLM: Requires normal technical skills like React Native, Expo, and store publishing",
-     "LLM: No red flags such as malware installers, off-platform payment demands, or account rentals"
-    ],
-    "misfit": [],
-    "notes": [],
-    "by": "rules+llm",
-    "llm_family": "none",
-    "llm_confidence": 1.0
-   },
-   "match": {
-    "score": 40,
-    "skills_hit": [
-     "php",
-     "react"
-    ],
-    "avoid_hit": [],
-    "budget_usd": 250.0,
-    "bids": 143,
-    "age_h": 4.4,
-    "lang": "en",
-    "final": 30,
-    "by": "features+llm",
-    "llm_fit": 20,
-    "why": "The job requires React Native, Expo, and mobile app store deployments, which fall outside the freelancer's core skillset.",
-    "risks": [
-     "Requires React Native and Expo experience which is only in the 'some' category or missing entirely",
-     "App Store and Google Play publishing experience not explicitly backed by profile facts",
-     "Vague scope with a low budget for a complex list of requirements including AI features and GPS integration"
-    ],
-    "deliverable": "Completed TaskPilot mobile app builds submitted to the App Store and Google Play."
-   },
-   "draft": null
-  },
-  "freelancer:40868847": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868847",
-    "title": "[US freelancers only] US Designer for Ongoing Branding",
-    "url": "https://www.freelancer.com/projects/branding/Designer-for-Ongoing-Branding",
-    "description": "I need a creative, reliable designer currently based in the United States to support ongoing business branding projects. This is a fully remote, flexible collaboration with the potential for long-term work.\n\nMost assignments will involve branding materials, including:\n\n- Logo concepts and brand style guides\n- Presentation decks and sales materials\n- Business cards, letterheads, and document templates\n\nSome projects will come with existing brand colors, fonts, and logos, while others will require branding to be created from scratch. You should have a good eye for design, basic graphic or web design skills, strong English communication, and a responsive, professional approach.\n\nBoth entry-level and experienced designers are welcome. Please share a brief introduction, your state of residence, and examples of previous design work.",
-    "budget_min": 250.0,
-    "budget_max": 750.0,
-    "currency": "USD",
-    "posted_at": "2026-12-16T00:56:07+00:00",
-    "bids": 95,
-    "tags": [
-     "Graphic Design",
-     "Logo Design",
-     "Branding",
-     "Corporate Identity",
-     "Business Card Design",
-     "Adobe Illustrator",
-     "Adobe Creative Suite",
-     "Adobe Photoshop"
-    ],
-    "client": {
-     "language": "en",
-     "type": "fixed"
-    },
-    "flags": [],
-    "key": "freelancer:40868847"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [],
-    "misfit": [],
-    "notes": [],
-    "by": "rules"
-   },
-   "match": {
-    "score": 10,
-    "skills_hit": [],
-    "avoid_hit": [
-     "sales"
-    ],
-    "budget_usd": 750.0,
-    "bids": 79,
-    "age_h": 1.5,
-    "lang": "en",
-    "final": 10,
-    "by": "features"
-   },
-   "draft": null
-  },
-  "freelancer:40868840": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868840",
-    "title": "DevOps High Availability Multi-Region Setup",
-    "url": "https://www.freelancer.com/projects/devops/DevOps-High-Availability-Multi-Region",
-    "description": "Setup Infrastruktur Server High Availability (Active-Passive Multi-Region)\n\nGambaran Umum:\nKami membutuhkan jasa DevOps Engineer untuk membangun infrastruktur produksi menggunakan 2 VPS identik di dua region berbeda (Primary & Replica/Standby) dengan replikasi database real-time serta sistem backup berlapis.\n\nPoin Pekerjaan (Scope of Work):\n\nSetup & Hardening 2 VPS Identik (Multi-Region)\n\nInstalasi OS, web server (Nginx), runtime aplikasi, serta konfigurasi environment yang identik di Server 1 (Primary) dan Server 2 (Replica).\n\nPengamanan dasar server (SSH Key, Firewall/UFW, Fail2ban) dan penyamaan proses deployment kode di kedua server.\n\nKonfigurasi Database Replication (Real-Time)\n\nMengatur Streaming Replication (Master-Slave / Primary-Replica) pada database (PostgreSQL / MySQL — sesuaikan dengan stack Anda) antar-region dengan latensi sinkronisasi minimal.\n\nMemastikan server replika berjalan dalam mode read-only dan siap dipromosikan menjadi master sewaktu-waktu.\n\nRouting & Mekanisme Failover (Cloudflare)\n\nMenghubungkan domain/API ke server utama melalui Cloudflare, dengan API server replika dalam kondisi standby.\n\nMenyiapkan skrip/prosedur pengalihan traffic (failover) ke server replika jika server utama mengalami down, termasuk mitigasi risiko split-brain.\n\nOtomasi Backup Berlapis (Disaster Recovery)\n\nMembuat skrip otomatis (cronjob) untuk melakukan database dump rutin dari server utama maupun replika, lalu mengunggahnya ke object storage eksternal (Cloudflare R2 / Amazon S3).\n\nMengatur jadwal snapshot VPS berkala pada penyedia cloud.\n\nDokumentasi & Simulasi Uji Coba (Wajib)\n\nMenyusun dokumentasi tertulis (runbook/SOP) langkah demi langkah cara melakukan failover dan restore data dari backup.\n\nMelakukan 1x sesi simulasi langsung (mematikan server utama) untuk memastikan proses failover ke server cadangan berjalan mulus tanpa kehilangan data.",
-    "budget_min": 250.0,
-    "budget_max": 750.0,
-    "currency": "USD",
-    "posted_at": "2026-12-16T00:37:13+00:00",
-    "bids": 67,
-    "tags": [
-     "System Admin",
-     "Linux",
-     "Apache",
-     "MySQL",
-     "Database Administration",
-     "PostgreSQL",
-     "DevOps",
-     "Cloudflare"
-    ],
-    "client": {
-     "language": "id",
-     "type": "fixed"
-    },
-    "flags": [],
-    "key": "freelancer:40868840"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [],
-    "misfit": [],
-    "notes": [],
-    "by": "rules"
-   },
-   "match": {
-    "score": 65,
-    "skills_hit": [
-     "mysql"
-    ],
-    "avoid_hit": [],
-    "budget_usd": 750.0,
-    "bids": 49,
-    "age_h": 1.8,
-    "lang": "id",
-    "final": 42,
-    "by": "features+llm",
-    "llm_fit": 20,
-    "why": "The job requires senior DevOps infrastructure and multi-region high availability expertise, which is outside the developer's core full-stack and data tooling profile.",
-    "risks": [
-     "Strictly a DevOps/infrastructure engineering role rather than full-stack development",
-     "Multi-region failover and database replication carry high stakes and require specialized networking knowledge",
-     "Budget is low for a complex multi-region HA setup with disaster recovery simulation"
-    ],
-    "deliverable": "Configured multi-region VPS, database replication, Cloudflare failover routing, and a disaster recovery runbook"
-   },
-   "draft": null
-  },
-  "freelancer:40868688": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868688",
-    "title": "Shopify Integrated Print-On-Demand App Development -- 2",
-    "url": "https://www.freelancer.com/projects/shopify-development/Shopify-Integrated-Print-Demand-App",
-    "description": "I need a print-on-demand website that integrates seamlessly with other Shopify store and can also be available as a Shopify app. \n\nKey Requirements:\n- Customers are brands can design and order T-shirts and clothing items.\n- Customization options: Upload own artwork.\n- Orders should be sent automatically to my print team after purchase.\n\nIdeal Skills and Experience:\n- Experience with Shopify app development.\n- Familiarity with print-on-demand services.\n- Strong background in web development and API integration.\n- Knowledge of user interface design for a smooth customer experience.\n- Ability to ensure reliable order processing and management.\n\nPlease provide relevant experience and approach to the project.",
-    "budget_min": 12500.0,
-    "budget_max": 37500.0,
-    "currency": "INR",
-    "posted_at": "2026-12-15T22:05:06+00:00",
-    "bids": 64,
-    "tags": [
-     "Website Design",
-     "HTML",
-     "Shopify Templates",
-     "Shopify",
-     "Web Development",
-     "Payment Gateway Integration",
-     "Shopify Development",
-     "App Development"
-    ],
-    "client": {
-     "language": "en",
-     "type": "fixed"
-    },
-    "flags": [],
-    "key": "freelancer:40868688"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [],
-    "misfit": [],
-    "notes": [],
-    "by": "rules"
-   },
-   "match": {
-    "score": 35,
-    "skills_hit": [],
-    "avoid_hit": [],
-    "budget_usd": 443.79,
-    "bids": 64,
-    "age_h": 4.4,
-    "lang": "en",
-    "final": 28,
-    "by": "features+llm",
-    "llm_fit": 20,
-    "why": "The freelancer lacks Shopify app development experience, which is a core requirement for building a Shopify integrated print-on-demand app.",
-    "risks": [
-     "No prior Shopify API or app development experience listed",
-     "High competition with 64 existing bids",
-     "Budget is on the lower side for a complex Shopify app and custom design tool"
-    ],
-    "deliverable": "Not applicable due to lack of Shopify expertise."
-   },
-   "draft": null
-  },
-  "freelancer:40868609": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868609",
-    "title": "Manual QA Testing for Markdown SaaS",
-    "url": "https://www.freelancer.com/projects/saas/Manual-Testing-for-Markdown-SaaS",
-    "description": "I need a QA engineer for the first round of testing of an SaaS platform which manages kind of Markdown documents. The estimated work is 5-10 hours. Testing should focus on manual testing from the user's perspective: sign up to the platform, login/logout, creating/saving/deleting/import/export/sharing document, basic usage/flow, web page glitches, etc.\n\nIn this round there is no need for automated tests nor security/penetration/performance testing. There is a generated WebGl graphics on the platform, its testing is left for the next round, so that part can be neglected for a time being. Knowledge of the Markdown syntax is a plus. Each use case should be concisely documented (not AI generated!), what are the steps performed, the current behavior and in case of the bug the expected behavior. Each bug should be marked by priority.\n\nCandidates which are contacted for a conversation and an agreement will be given a link to the platform to estimate the amount of work. When applying, please describe shortly two projects where you were working on.",
-    "budget_min": 30.0,
-    "budget_max": 250.0,
-    "currency": "EUR",
-    "posted_at": "2026-12-15T20:36:58+00:00",
-    "bids": 155,
-    "tags": [
-     "Testing / QA",
-     "Software Testing",
-     "Usability Testing",
-     "SaaS",
-     "Web Testing"
-    ],
-    "client": {
-     "language": "en",
-     "type": "fixed"
-    },
-    "flags": [],
-    "key": "freelancer:40868609"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [
-     "LLM: Standard manual QA testing task for a SaaS platform",
-     "LLM: No suspicious downloads, malware, payments, or off-platform redirection requests",
-     "LLM: Reasonable application requirements asking for past project experience"
-    ],
-    "misfit": [],
-    "notes": [],
-    "by": "rules+llm",
-    "llm_family": "none",
-    "llm_confidence": 1.0
-   },
-   "match": {
-    "score": 35,
-    "skills_hit": [],
-    "avoid_hit": [],
-    "budget_usd": 270.0,
-    "bids": 104,
-    "age_h": 5.8,
-    "lang": "en",
-    "final": 38,
-    "by": "features+llm",
-    "llm_fit": 40,
-    "why": "The job is for manual QA testing, which is outside the freelancer's core development and data toolbuilding profile.",
-    "risks": [
-     "High competition with 104 bids",
-     "Role is QA-focused rather than development or data tools"
-    ],
-    "deliverable": "A set of documented test use cases and bug reports for the Markdown SaaS platform."
-   },
-   "draft": null
-  },
-  "freelancer:40868597": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868597",
-    "title": "Bold Custom Logo Design",
-    "url": "https://www.freelancer.com/projects/creative-design/Bold-Custom-Logo-Design",
-    "description": "I need a distinctive, custom-made logo with a bold and eye-catching visual style. The design should combine an original symbol with the business name, creating a polished, professional identity that is memorable and visually strong.\n\nPlease provide the final logo in high-resolution, editable source files along with web-ready formats. The completed design should be clean, unique, and suitable for professional brand use.",
-    "budget_min": 250.0,
-    "budget_max": 750.0,
-    "currency": "GBP",
-    "posted_at": "2026-12-15T20:32:41+00:00",
-    "bids": 136,
-    "tags": [
-     "Graphic Design",
-     "Logo Design",
-     "Photoshop",
-     "Illustrator",
-     "Branding",
-     "Creative Design",
-     "Adobe Illustrator",
-     "Adobe Photoshop"
-    ],
-    "client": {
-     "language": "en",
-     "type": "fixed"
-    },
-    "flags": [],
-    "key": "freelancer:40868597"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [
-     "LLM: Standard graphic design request for a custom logo.",
-     "LLM: No suspicious download links, executable files, or requests to move off-platform.",
-     "LLM: No payment required to apply or start work."
-    ],
-    "misfit": [],
-    "notes": [],
-    "by": "rules+llm",
-    "llm_family": "none",
-    "llm_confidence": 1.0
-   },
-   "match": {
-    "score": 35,
-    "skills_hit": [],
-    "avoid_hit": [],
-    "budget_usd": 952.5,
-    "bids": 115,
-    "age_h": 5.9,
-    "lang": "en",
-    "final": 18,
-    "by": "features+llm",
-    "llm_fit": 0,
-    "why": "The job requires graphic design and logo creation, which completely falls outside the freelancer's software development and technical skill set.",
-    "risks": [
-     "Lacks graphic design skills and professional branding experience",
-     "Outside core development profile"
-    ],
-    "deliverable": "None"
-   },
-   "draft": null
-  },
-  "freelancer:40868845": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868845",
-    "title": "FlowPilot AI – SaaS Booking & Business Automation Platform",
-    "url": "https://www.freelancer.com/projects/api/FlowPilot-SaaS-Booking-Business",
-    "description": "I need an experienced developer to debug and fix my existing FlowPilot AI platform, built with Google Apps Script, JavaScript, HTML, Google Sheets, and Firebase Authentication.\n\nThe platform automates appointment bookings, customer notifications, and business management through an online dashboard.\n\nI need someone to identify and fix existing backend errors, review the code, and ensure all features work correctly without rebuilding the entire application.\n\nExperience with Google Apps Script, Firebase, APIs, and debugging is required.",
-    "budget_min": 30.0,
-    "budget_max": 250.0,
-    "currency": "USD",
-    "posted_at": "2026-12-16T00:40:38+00:00",
-    "bids": 325,
-    "tags": [
-     "PHP",
-     "JavaScript",
-     "MySQL",
-     "HTML",
-     "Web Development",
-     "API",
-     "Backend Development",
-     "Frontend Development"
-    ],
-    "client": {
-     "language": "en",
-     "type": "fixed"
-    },
-    "flags": [],
-    "key": "freelancer:40868845"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [],
-    "misfit": [],
-    "notes": [],
-    "by": "rules"
-   },
-   "match": {
-    "score": 50,
-    "skills_hit": [
-     "php",
-     "mysql",
-     "javascript",
-     "dashboard",
-     "automation"
-    ],
-    "avoid_hit": [],
-    "budget_usd": 250.0,
-    "bids": 219,
-    "age_h": 1.8,
-    "lang": "en",
-    "final": 35,
-    "by": "features+llm",
-    "llm_fit": 20,
-    "why": "The job requires specific expertise in Google Apps Script and Google Sheets which are outside the freelancer's core stack.",
-    "risks": [
-     "Unfamiliar tech stack (Google Apps Script, Google Sheets backend)",
-     "Extremely high competition with 219 bids",
-     "Low budget ceiling relative to the applicant pool"
-    ],
-    "deliverable": "Bug fixes for the Google Apps Script and Firebase backend"
-   },
-   "draft": null
-  },
-  "freelancer:40868661": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "freelancer",
-    "id": "40868661",
-    "title": "Amazon SES Integration with TransSingle (SkaDate/Oxwall) – Email Migration",
-    "url": "https://www.freelancer.com/projects/php/Amazon-SES-Integration-with-TransSingle",
-    "description": "Project Overview\n\nI own TransSingle.com, a transgender dating website with approximately **189,275 registered members**.\n\nThe website runs on SkaDate/Oxwall and is hosted on an InMotion VPS.\n\nCurrently, the website uses the hosting server to send outgoing emails. InMotion repeatedly suspends outgoing email when the account exceeds its sending limits. This prevents new members from receiving registration verification emails and interrupts important website notifications.\n\nI want to migrate all outgoing website-generated emails to **Amazon Simple Email Service (Amazon SES)**.\n\nMy existing email accounts and incoming email hosting will remain with InMotion. Only outgoing emails generated by the website should be migrated to Amazon SES.\n\nThe objective is to establish a reliable, scalable email delivery system without disrupting the existing website or email services.\n\n## Project Requirements\n\n### 1. Audit the Existing Email System\n\n- Identify all email-sending functions in SkaDate/Oxwall.\n- Identify plugins, custom code, and other components that send emails.\n- Investigate what causes the current email bursts and excessive sending activity.\n- Identify unnecessary, repeated, or duplicate email activity.\n- Review the existing email queue and cron configuration.\n- Recommend improvements without unnecessarily modifying the existing system.\n\n### 2. Amazon SES Configuration\n\n- Configure and verify my TransSingle.com domain in Amazon SES.\n- Configure DKIM, SPF, and DMARC correctly without disrupting existing email services.\n- Preserve existing authorized email senders and SPF records.\n- Request Amazon SES production access and appropriate sending quotas.\n- Configure appropriate daily sending quotas and sending rates.\n- Configure bounce and complaint monitoring.\n- Ensure AWS services and resources remain under my ownership and control.\n\n### 3. Website Integration\n\n- Integrate Amazon SES with the existing SkaDate/Oxwall installation.\n- Ensure all website-generated outgoing emails use Amazon SES.\n- Preserve existing sender addresses, email templates, and functionality wherever possible.\n- Do not disrupt incoming email or existing mailboxes hosted by InMotion.\n- Determine whether SES SMTP or the SES API is the most reliable integration method for this VPS.\n- Verify that the selected integration method can operate under InMotion's outbound network restrictions.\n\n### 4. Email Queue and Delivery Reliability\n\n- Preserve and optimize the existing SkaDate email queue wherever possible.\n- Review the existing `MAIL_COUNT_PER_CRON_JOB` and cron frequency settings.\n- Implement appropriate queuing, throttling, and retry handling.\n- Prevent unnecessary duplicate notifications.\n- Ensure temporary sending failures do not silently lose important emails.\n- Implement appropriate logging and monitoring for failed or rejected messages.\n- Ensure the system can handle increased email volume as the membership grows.\n\nIf changes to the existing email queue or cron system are necessary, explain the proposed changes before implementation.\n\n### 5. Testing and Gradual Migration\n\nTest the following:\n\n- New member registration and email verification.\n- Welcome emails.\n- Password reset emails.\n- New message notifications.\n- Winks and member activity notifications.\n- Other existing automated website notifications.\n\nAdditionally:\n\n- Test using a limited number of emails before full migration.\n- Verify that emails are successfully accepted by Amazon SES.\n- Verify bounce and complaint reporting.\n- Confirm that all website-generated outgoing emails use SES.\n- Confirm that existing InMotion email accounts and incoming email services continue working.\n- Provide a rollback plan in case problems occur.\n\n### 6. Monitoring and Documentation\n\n- Document the AWS configuration.\n- Document all website code changes.\n- Provide testing results.\n- Explain how to monitor email volume, sending quotas, bounces, and complaints.\n- Explain how to identify failed or delayed emails.\n- Provide inst",
-    "budget_min": 100.0,
-    "budget_max": 150.0,
-    "currency": "USD",
-    "posted_at": "2026-12-15T21:43:09+00:00",
-    "bids": 215,
-    "tags": [
-     "PHP",
-     "Amazon Web Services",
-     "MariaDB",
-     "Web Development",
-     "Software Documentation",
-     "System Administration"
-    ],
-    "client": {
-     "language": "en",
-     "type": "fixed"
-    },
-    "flags": [],
-    "key": "freelancer:40868661"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [
-     "LLM: Standard technical freelance task involving Amazon SES integration and email migration for an existing web platform.",
-     "LLM: No requests for upfront downloads of suspicious files, wallet connections, off-platform payments, or KYC bypass."
-    ],
-    "misfit": [],
-    "notes": [],
-    "by": "rules+llm",
-    "llm_family": "none",
-    "llm_confidence": 1
-   },
-   "match": {
-    "score": 30,
-    "skills_hit": [
-     "php"
-    ],
-    "avoid_hit": [],
-    "budget_usd": 150.0,
-    "bids": 167,
-    "age_h": 4.7,
-    "lang": "en",
-    "final": 25,
-    "by": "features+llm",
-    "llm_fit": 20,
-    "why": "The project requires deep platform-specific knowledge of SkaDate/Oxwall (PHP) and Amazon SES integration, but the low budget and high competition (167 bids) make it an inefficient use of time.",
-    "risks": [
-     "SkaDate/Oxwall is a legacy proprietary PHP dating platform which the freelancer has no explicit experience with.",
-     "Very low budget ($100-150) for a comprehensive email audit, AWS SES production access request, and migration.",
-     "Extremely high competition with 167 bids already submitted."
-    ],
-    "deliverable": "Migrated SkaDate/Oxwall outgoing email system to Amazon SES with DNS configurations (SPF, DKIM, DMARC) and testing verification."
-   },
-   "draft": null
-  },
-  "superteam:5457fede-a7b9-4a35-9f46-f46b7f870fce": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "superteam",
-    "id": "5457fede-a7b9-4a35-9f46-f46b7f870fce",
-    "title": "Build Station: Winter Challenge | Race Updates",
-    "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
-    "description": "Bounty by Superteam Vietnam, deadline 2027-01-19T16:59:59.000Z.",
-    "budget_min": 1000,
-    "budget_max": 1000,
-    "currency": "USDC",
-    "posted_at": "",
-    "bids": 151,
-    "tags": [
-     "bounty"
-    ],
-    "client": {
-     "name": "Superteam Vietnam",
-     "verified": true,
-     "deadline": "2027-01-19T16:59:59.000Z",
-     "region": null
-    },
-    "flags": [
-     "human_only"
-    ],
-    "key": "superteam:5457fede-a7b9-4a35-9f46-f46b7f870fce"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [],
-    "misfit": [],
-    "notes": [
-     "listing does not accept AI-agent submissions: a human must write and submit"
-    ],
-    "by": "rules"
-   },
-   "match": {
-    "score": 25,
-    "skills_hit": [],
-    "avoid_hit": [],
-    "budget_usd": 1000,
-    "bids": 97,
-    "age_h": null,
-    "lang": "en",
-    "final": 22,
-    "by": "features+llm",
-    "llm_fit": 20,
-    "why": "The job description is extremely vague and competitive with 97 bids, making it unclear what specific deliverables are required for the race updates.",
-    "risks": [
-     "High competition with 97 existing bids",
-     "Vague scope of work for the winter challenge",
-     "Uncertain alignment with specific technical skills beyond general development"
-    ],
-    "deliverable": "Not clearly defined due to vague scope"
-   },
-   "draft": null
-  },
-  "devpost:32230": {
-   "first_seen": "2026-12-16T02:26:40.629200+00:00",
-   "job": {
-    "source": "devpost",
-    "id": "32230",
-    "title": "HackTheFashion Global'26",
-    "url": "https://hackthefashion-global-26.devpost.com/",
-    "description": "Online hackathon. Themes: AR/VR, Beginner Friendly, Machine Learning/AI. Submission period: Dec 08 - 31, 2026.",
-    "budget_min": 5000.0,
-    "budget_max": 5000.0,
-    "currency": "USD",
-    "posted_at": "",
-    "bids": 721,
-    "tags": [
-     "AR/VR",
-     "Beginner Friendly",
-     "Machine Learning/AI"
-    ],
-    "client": {
-     "name": "AI SKILLS LAB KIET",
-     "period": "Dec 08 - 31, 2026",
-     "eligibility": ""
-    },
-    "flags": [],
-    "key": "devpost:32230"
-   },
-   "guard": {
-    "verdict": "allow",
-    "scam_score": 0,
-    "reasons": [],
-    "misfit": [],
-    "notes": [],
-    "by": "rules"
-   },
-   "match": {
-    "score": 45,
-    "skills_hit": [],
-    "avoid_hit": [],
-    "budget_usd": 5000.0,
-    "bids": 436,
-    "age_h": null,
-    "lang": "en",
-    "final": 22,
-    "by": "features+llm",
-    "llm_fit": 0,
-    "why": "The job is a competitive online hackathon with low win probability and hundreds of competitors, making it an unsuitable use of time for freelance client work.",
-    "risks": [
-     "High competition with 436+ bids/participants",
-     "Uncertain compensation dependent on winning prizes",
-     "Vague project scope with no guaranteed client deliverable"
-    ],
-    "deliverable": "A hackathon project submission based on fashion themes"
-   },
-   "draft": null
-  },
   "projects.co.id:a76b1d": {
    "first_seen": "2026-12-16T11:44:20.075580+00:00",
    "job": {
@@ -2891,7 +1811,7 @@
     "budget_max": 500001.0,
     "currency": "IDR",
     "posted_at": "2026-12-09T06:43:46+00:00",
-    "bids": 48,
+    "bids": 49,
     "tags": [
      "Internet Marketing",
      "Sales and Marketing",
@@ -4450,7 +3370,7 @@
     "budget_max": 1000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 78,
+    "bids": 79,
     "tags": [
      "Machine Learning/AI"
     ],
@@ -7328,7 +6248,7 @@
     "budget_max": 500000.0,
     "currency": "IDR",
     "posted_at": "2026-12-17T08:36:30+00:00",
-    "bids": 161,
+    "bids": 166,
     "tags": [
      "Presentations",
      "Microsoft PowerPoint"
@@ -9578,7 +8498,7 @@
     "budget_max": 1000,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 412,
+    "bids": 432,
     "tags": [
      "bounty"
     ],
@@ -11882,7 +10802,7 @@
     "budget_max": 3000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-18T04:56:41+00:00",
-    "bids": 157,
+    "bids": 158,
     "tags": [
      "Video Editing"
     ],
@@ -12049,7 +10969,7 @@
     "budget_max": 3000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-18T03:45:30+00:00",
-    "bids": 32,
+    "bids": 33,
     "tags": [
      "Adobe PhotoShop",
      "Adobe Illustrator",
@@ -12110,7 +11030,7 @@
     "budget_max": 12000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-10T06:18:29+00:00",
-    "bids": 225,
+    "bids": 226,
     "tags": [
      "MySQL",
      "JavaScript",
@@ -13229,7 +12149,7 @@
     "budget_max": 10000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-10T22:30:18+00:00",
-    "bids": 136,
+    "bids": 140,
     "tags": [
      "API Gateway"
     ],
@@ -15715,7 +14635,7 @@
     "budget_max": 1000,
     "currency": "USDC",
     "posted_at": "",
-    "bids": 1138,
+    "bids": 1158,
     "tags": [
      "bounty"
     ],
@@ -18012,7 +16932,7 @@
     "budget_max": 50000.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 961,
+    "bids": 999,
     "tags": [
      "Machine Learning/AI",
      "Beginner Friendly",
@@ -23696,7 +22616,7 @@
     "budget_max": 705.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 3996,
+    "bids": 4020,
     "tags": [
      "Beginner Friendly",
      "Open Ended",
@@ -27039,7 +25959,7 @@
     "budget_max": 30901.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 1992,
+    "bids": 2025,
     "tags": [
      "Beginner Friendly",
      "Machine Learning/AI",
@@ -27094,7 +26014,7 @@
     "budget_max": 150000.0,
     "currency": "IDR",
     "posted_at": "2026-12-21T02:25:37+00:00",
-    "bids": 139,
+    "bids": 151,
     "tags": [
      "Writing",
      "Content Writer"
@@ -27141,7 +26061,7 @@
     "budget_max": 150000.0,
     "currency": "IDR",
     "posted_at": "2026-12-21T02:25:32+00:00",
-    "bids": 117,
+    "bids": 126,
     "tags": [
      "Writing",
      "Content Writer"
@@ -27196,7 +26116,7 @@
     "budget_max": 150000.0,
     "currency": "IDR",
     "posted_at": "2026-12-21T02:25:28+00:00",
-    "bids": 117,
+    "bids": 126,
     "tags": [
      "Writing",
      "Content Writer"
@@ -28417,7 +27337,7 @@
     "budget_max": 335.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 99,
+    "bids": 103,
     "tags": [
      "Education",
      "Gaming",
@@ -28472,7 +27392,7 @@
     "budget_max": 150000.0,
     "currency": "IDR",
     "posted_at": "2026-12-21T13:34:24+00:00",
-    "bids": 89,
+    "bids": 94,
     "tags": [
      "Graphic Design"
     ],
@@ -28820,7 +27740,7 @@
     "budget_max": 600000.0,
     "currency": "IDR",
     "posted_at": "2026-12-13T21:43:01+00:00",
-    "bids": 91,
+    "bids": 94,
     "tags": [
      "Web Research",
      "Software Installation",
@@ -28878,7 +27798,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-21T15:15:00+00:00",
-    "bids": 100,
+    "bids": 103,
     "tags": [
      "Python",
      "Machine Learning (ML)",
@@ -28945,7 +27865,7 @@
     "budget_max": 8.0,
     "currency": "USD",
     "posted_at": "2026-12-21T11:40:55+00:00",
-    "bids": 111,
+    "bids": 113,
     "tags": [
      "PHP",
      "Website Design",
@@ -28993,7 +27913,7 @@
     "budget_max": 1250.0,
     "currency": "INR",
     "posted_at": "2026-12-21T11:33:27+00:00",
-    "bids": 107,
+    "bids": 108,
     "tags": [
      "Python",
      "Web Security",
@@ -29164,7 +28084,7 @@
     "budget_max": 8.0,
     "currency": "USD",
     "posted_at": "2026-12-21T08:30:43+00:00",
-    "bids": 284,
+    "bids": 287,
     "tags": [
      "PHP",
      "C Programming",
@@ -29219,7 +28139,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-21T07:25:46+00:00",
-    "bids": 197,
+    "bids": 198,
     "tags": [
      "Python",
      "OCR",
@@ -29480,7 +28400,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-21T10:39:04+00:00",
-    "bids": 289,
+    "bids": 288,
     "tags": [
      "Graphic Design",
      "iPhone",
@@ -29606,7 +28526,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-21T11:19:02+00:00",
-    "bids": 63,
+    "bids": 65,
     "tags": [
      "Internet Marketing",
      "Facebook Marketing",
@@ -29765,7 +28685,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-21T14:16:19+00:00",
-    "bids": 203,
+    "bids": 204,
     "tags": [
      "JavaScript",
      "CSS",
@@ -29835,7 +28755,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-21T13:10:29+00:00",
-    "bids": 150,
+    "bids": 152,
     "tags": [
      "SEO",
      "Google Adwords",
@@ -30705,7 +29625,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-21T14:04:11+00:00",
-    "bids": 443,
+    "bids": 445,
     "tags": [
      "PHP",
      "Website Design",
@@ -30830,7 +29750,7 @@
     "budget_max": 1250.0,
     "currency": "INR",
     "posted_at": "2026-12-21T07:46:09+00:00",
-    "bids": 76,
+    "bids": 77,
     "tags": [
      "CRM",
      "SAP",
@@ -31116,7 +30036,7 @@
     "budget_max": 25563.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 106,
+    "bids": 109,
     "tags": [
      "Beginner Friendly",
      "Machine Learning/AI",
@@ -31163,7 +30083,7 @@
     "budget_max": 500.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 577,
+    "bids": 586,
     "tags": [
      "Education",
      "Machine Learning/AI",
@@ -31217,7 +30137,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-21T21:57:51+00:00",
-    "bids": 327,
+    "bids": 333,
     "tags": [
      "Python",
      "Linux",
@@ -31300,7 +30220,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-21T16:02:29+00:00",
-    "bids": 97,
+    "bids": 98,
     "tags": [
      "JavaScript",
      "Python",
@@ -31389,7 +30309,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-21T21:52:00+00:00",
-    "bids": 424,
+    "bids": 438,
     "tags": [
      "Website Design",
      "Graphic Design",
@@ -31495,7 +30415,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-21T17:32:16+00:00",
-    "bids": 80,
+    "bids": 82,
     "tags": [
      "Java",
      "Website Design",
@@ -31564,7 +30484,7 @@
     "budget_max": 1500.0,
     "currency": "USD",
     "posted_at": "2026-12-21T21:52:28+00:00",
-    "bids": 476,
+    "bids": 482,
     "tags": [
      "PHP",
      "Website Design",
@@ -32651,7 +31571,7 @@
     "budget_max": 50.0,
     "currency": "USD",
     "posted_at": "2026-12-22T05:28:07+00:00",
-    "bids": 78,
+    "bids": 82,
     "tags": [
      "PHP",
      "Website Design",
@@ -32731,7 +31651,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T03:08:09+00:00",
-    "bids": 176,
+    "bids": 180,
     "tags": [
      "JavaScript",
      "Python",
@@ -32794,7 +31714,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T05:48:12+00:00",
-    "bids": 224,
+    "bids": 230,
     "tags": [
      "PHP",
      "Website Design",
@@ -32959,7 +31879,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T01:12:22+00:00",
-    "bids": 289,
+    "bids": 297,
     "tags": [
      "JavaScript",
      "Website Design",
@@ -33015,7 +31935,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-22T05:48:39+00:00",
-    "bids": 269,
+    "bids": 271,
     "tags": [
      "PHP",
      "Mobile App Development",
@@ -33130,7 +32050,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-22T04:17:32+00:00",
-    "bids": 138,
+    "bids": 141,
     "tags": [
      "Graphic Design",
      "Illustrator",
@@ -33188,7 +32108,7 @@
     "budget_max": 3000.0,
     "currency": "CAD",
     "posted_at": "2026-12-22T04:08:27+00:00",
-    "bids": 299,
+    "bids": 300,
     "tags": [
      "PHP",
      "Mobile App Development",
@@ -33507,7 +32427,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T05:23:12+00:00",
-    "bids": 77,
+    "bids": 81,
     "tags": [
      "After Effects",
      "Video Production",
@@ -33569,7 +32489,7 @@
     "budget_max": 1250.0,
     "currency": "INR",
     "posted_at": "2026-12-22T05:24:54+00:00",
-    "bids": 149,
+    "bids": 154,
     "tags": [
      "PHP",
      "Website Design",
@@ -33693,7 +32613,7 @@
     "budget_max": 2000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-22T07:53:02+00:00",
-    "bids": 0,
+    "bids": 1,
     "tags": [
      "Electronic Design",
      "Electronic Circuit Design",
@@ -33950,7 +32870,7 @@
     "budget_max": 750.0,
     "currency": "GBP",
     "posted_at": "2026-12-22T13:41:21+00:00",
-    "bids": 259,
+    "bids": 271,
     "tags": [
      "Java",
      "Python",
@@ -34009,7 +32929,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-22T12:54:03+00:00",
-    "bids": 40,
+    "bids": 43,
     "tags": [
      "Python",
      "Engineering",
@@ -34075,7 +32995,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T12:09:10+00:00",
-    "bids": 22,
+    "bids": 23,
     "tags": [
      "Python",
      "Software Architecture",
@@ -34121,7 +33041,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-22T09:59:14+00:00",
-    "bids": 186,
+    "bids": 188,
     "tags": [
      "Python",
      "Data Processing",
@@ -34176,7 +33096,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T09:43:26+00:00",
-    "bids": 55,
+    "bids": 56,
     "tags": [
      "Python",
      "Software Architecture",
@@ -34251,7 +33171,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T09:17:13+00:00",
-    "bids": 20,
+    "bids": 21,
     "tags": [
      "Product Management",
      "Business Strategy"
@@ -34306,7 +33226,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T08:26:48+00:00",
-    "bids": 75,
+    "bids": 79,
     "tags": [
      "Python",
      "Software Architecture",
@@ -34370,7 +33290,7 @@
     "budget_max": 1250.0,
     "currency": "INR",
     "posted_at": "2026-12-22T07:27:36+00:00",
-    "bids": 93,
+    "bids": 95,
     "tags": [
      "Python",
      "Web Scraping",
@@ -34429,7 +33349,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T09:59:54+00:00",
-    "bids": 183,
+    "bids": 190,
     "tags": [
      "PHP",
      "Software Architecture",
@@ -34531,7 +33451,7 @@
     "budget_max": 500.0,
     "currency": "USD",
     "posted_at": "2026-12-22T12:13:55+00:00",
-    "bids": 224,
+    "bids": 230,
     "tags": [
      "Mobile App Development",
      "iPhone",
@@ -34647,7 +33567,7 @@
     "budget_max": 750.0,
     "currency": "CAD",
     "posted_at": "2026-12-22T07:50:44+00:00",
-    "bids": 290,
+    "bids": 297,
     "tags": [
      "JavaScript",
      "Intuit QuickBooks",
@@ -34702,7 +33622,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-22T12:33:32+00:00",
-    "bids": 95,
+    "bids": 98,
     "tags": [
      "Machine Learning (ML)",
      "Data Science",
@@ -34763,7 +33683,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T08:17:21+00:00",
-    "bids": 24,
+    "bids": 26,
     "tags": [
      "Graphic Design",
      "Internet Marketing",
@@ -34822,7 +33742,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T13:41:53+00:00",
-    "bids": 150,
+    "bids": 172,
     "tags": [
      "PHP",
      "Website Design",
@@ -34986,7 +33906,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-22T12:38:13+00:00",
-    "bids": 115,
+    "bids": 118,
     "tags": [
      "PHP",
      "JavaScript",
@@ -35048,7 +33968,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T11:38:48+00:00",
-    "bids": 205,
+    "bids": 230,
     "tags": [
      "PHP",
      "Website Design",
@@ -35232,7 +34152,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T12:44:18+00:00",
-    "bids": 47,
+    "bids": 52,
     "tags": [
      "PHP",
      "Data Processing",
@@ -35331,7 +34251,7 @@
     "budget_max": 3000.0,
     "currency": "USD",
     "posted_at": "2026-12-22T11:52:13+00:00",
-    "bids": 188,
+    "bids": 192,
     "tags": [
      "PHP",
      "Website Design",
@@ -35395,7 +34315,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T10:26:56+00:00",
-    "bids": 72,
+    "bids": 73,
     "tags": [
      "PHP",
      "C Programming",
@@ -35441,7 +34361,7 @@
     "budget_max": 3000.0,
     "currency": "USD",
     "posted_at": "2026-12-22T10:23:09+00:00",
-    "bids": 485,
+    "bids": 490,
     "tags": [
      "PHP",
      "Website Design",
@@ -35495,7 +34415,7 @@
     "budget_max": 12500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T09:40:22+00:00",
-    "bids": 71,
+    "bids": 77,
     "tags": [
      "Website Design",
      "Graphic Design",
@@ -35561,7 +34481,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T09:21:11+00:00",
-    "bids": 134,
+    "bids": 138,
     "tags": [
      "Mobile App Development",
      "Android",
@@ -35618,7 +34538,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-22T08:21:01+00:00",
-    "bids": 275,
+    "bids": 278,
     "tags": [
      "PHP",
      "Mobile App Development",
@@ -35792,7 +34712,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-22T08:15:33+00:00",
-    "bids": 100,
+    "bids": 103,
     "tags": [
      "PHP",
      "Website Design",
@@ -35838,7 +34758,7 @@
     "budget_max": 1250.0,
     "currency": "INR",
     "posted_at": "2026-12-22T08:01:53+00:00",
-    "bids": 89,
+    "bids": 92,
     "tags": [
      "PHP",
      "Python",
@@ -35893,7 +34813,7 @@
     "budget_max": 1000000.0,
     "currency": "IDR",
     "posted_at": "2026-12-22T21:49:33+00:00",
-    "bids": 1,
+    "bids": 12,
     "tags": [
      "Internet Marketing"
     ],
@@ -35990,7 +34910,7 @@
     "budget_max": 18.0,
     "currency": "EUR",
     "posted_at": "2026-12-22T19:38:05+00:00",
-    "bids": 173,
+    "bids": 200,
     "tags": [
      "Python",
      "Data Processing",
@@ -36056,7 +34976,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-22T18:44:49+00:00",
-    "bids": 203,
+    "bids": 243,
     "tags": [
      "PHP",
      "JavaScript",
@@ -36126,7 +35046,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T17:44:35+00:00",
-    "bids": 21,
+    "bids": 22,
     "tags": [
      "Python",
      "Data Processing",
@@ -36189,7 +35109,7 @@
     "budget_max": 750.0,
     "currency": "EUR",
     "posted_at": "2026-12-22T17:27:05+00:00",
-    "bids": 137,
+    "bids": 143,
     "tags": [
      "PHP",
      "Website Design",
@@ -36257,7 +35177,7 @@
     "budget_max": 8.0,
     "currency": "USD",
     "posted_at": "2026-12-22T17:08:04+00:00",
-    "bids": 73,
+    "bids": 95,
     "tags": [
      "Python",
      "Mobile App Development",
@@ -36310,7 +35230,7 @@
     "budget_max": 5000.0,
     "currency": "USD",
     "posted_at": "2026-12-22T15:33:53+00:00",
-    "bids": 214,
+    "bids": 242,
     "tags": [
      "Website Design",
      "Graphic Design",
@@ -36377,7 +35297,7 @@
     "budget_max": 5000.0,
     "currency": "USD",
     "posted_at": "2026-12-22T15:13:34+00:00",
-    "bids": 169,
+    "bids": 188,
     "tags": [
      "Mobile App Development",
      "iPhone",
@@ -36448,7 +35368,7 @@
     "budget_max": 37500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T14:47:14+00:00",
-    "bids": 13,
+    "bids": 14,
     "tags": [
      "Research",
      "Sales",
@@ -36504,7 +35424,7 @@
     "budget_max": 1500.0,
     "currency": "INR",
     "posted_at": "2026-12-22T21:08:19+00:00",
-    "bids": 9,
+    "bids": 18,
     "tags": [
      "Graphic Design",
      "Logo Design",
@@ -36571,7 +35491,7 @@
     "budget_max": 25.0,
     "currency": "USD",
     "posted_at": "2026-12-22T17:29:07+00:00",
-    "bids": 30,
+    "bids": 33,
     "tags": [
      "Animation",
      "YouTube",
@@ -36636,7 +35556,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-22T21:41:31+00:00",
-    "bids": 133,
+    "bids": 164,
     "tags": [
      "JavaScript",
      "CSS",
@@ -36726,7 +35646,7 @@
     "budget_max": 250.0,
     "currency": "USD",
     "posted_at": "2026-12-22T20:52:52+00:00",
-    "bids": 106,
+    "bids": 124,
     "tags": [
      "PHP",
      "JavaScript",
@@ -36825,7 +35745,7 @@
     "budget_max": 10.0,
     "currency": "EUR",
     "posted_at": "2026-12-22T19:08:18+00:00",
-    "bids": 5,
+    "bids": 7,
     "tags": [
      "Sales",
      "Customer Service",
@@ -36886,7 +35806,7 @@
     "budget_max": 1000.0,
     "currency": "USD",
     "posted_at": "2026-12-22T17:31:40+00:00",
-    "bids": 64,
+    "bids": 68,
     "tags": [
      "Graphic Design",
      "Photography",
@@ -36939,7 +35859,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-22T15:48:27+00:00",
-    "bids": 437,
+    "bids": 489,
     "tags": [
      "PHP",
      "Website Design",
@@ -36992,7 +35912,7 @@
     "budget_max": 10000.0,
     "currency": "USD",
     "posted_at": "2026-12-22T20:36:21+00:00",
-    "bids": 195,
+    "bids": 271,
     "tags": [
      "PHP",
      "Mobile App Development",
@@ -37046,7 +35966,7 @@
     "budget_max": 750.0,
     "currency": "USD",
     "posted_at": "2026-12-22T20:29:41+00:00",
-    "bids": 134,
+    "bids": 172,
     "tags": [
      "Graphic Design",
      "Mobile App Development",
@@ -37114,7 +36034,7 @@
     "budget_max": 15.0,
     "currency": "USD",
     "posted_at": "2026-12-22T22:39:17+00:00",
-    "bids": 155,
+    "bids": 256,
     "tags": [
      "PHP",
      "Java",
@@ -37175,7 +36095,7 @@
     "budget_max": 300.0,
     "currency": "USD",
     "posted_at": "2026-12-22T16:48:52+00:00",
-    "bids": 55,
+    "bids": 57,
     "tags": [
      "Cloud Computing",
      "Azure",
@@ -37239,7 +36159,7 @@
     "budget_max": 50.0,
     "currency": "USD",
     "posted_at": "2026-12-22T16:13:43+00:00",
-    "bids": 96,
+    "bids": 102,
     "tags": [
      "System Admin",
      "Linux",
@@ -37307,7 +36227,7 @@
     "budget_max": 2500.0,
     "currency": "USD",
     "posted_at": "",
-    "bids": 90,
+    "bids": 118,
     "tags": [
      "AR/VR",
      "Machine Learning/AI",
@@ -37348,7 +36268,2636 @@
     "deliverable": "An AR/VR hackathon project submission"
    },
    "draft": null
+  },
+  "projects.co.id:e86c1d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "e86c1d",
+    "title": "Meta Ads Specialist",
+    "url": "https://projects.co.id/public/browse_projects/view/e86c1d/meta-ads-specialist",
+    "description": "Posisi: Meta Ads Specialist Lokasi: Remote / Work From Home (WFH) Deskripsi Pekerjaan Kami sedang mencari Digital Marketing Specialist yang kreatif, analitis, dan berorientasi pada hasil untuk bergabung dengan tim kami. Kandidat bertanggung jawab dalam merancang, menjalankan, dan mengoptimalkan strategi pemasaran digital guna meningkatkan brand awareness, traffic, engagement, serta pencapaian target perusahaan. Tanggung Jawab Pekerjaan - Merancang dan menjalankan strategi pemasaran digital melalui berbagai platform...",
+    "budget_min": 6000000.0,
+    "budget_max": 8000000.0,
+    "currency": "IDR",
+    "posted_at": "2026-12-23T05:11:56+00:00",
+    "bids": 2,
+    "tags": [
+     "Social Media Marketing (SMM)",
+     "Social Media"
+    ],
+    "client": {
+     "name": "andylim8461",
+     "rating": 10.0,
+     "projects": 2,
+     "finish_days": 30
+    },
+    "flags": [],
+    "key": "projects.co.id:e86c1d"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 490.8,
+    "bids": 2,
+    "age_h": 0.8,
+    "lang": "id",
+    "final": 45,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "projects.co.id:d36c1d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "d36c1d",
+    "title": "konsultasi b2b saas indo market akuisisi",
+    "url": "https://projects.co.id/public/browse_projects/view/d36c1d/konsultasi-b2b-saas-indo-market-akuisisi",
+    "description": "Lagi cari praktisi yg uda masuk k niche b2b saas u/ indo, yang kali ini u/ supertim, saas u/ backend lengkap di indonesia . Cari orang yang uda berpengalaman u/ marketing saas b2b lokal indo, bedanya dgn market luar/ bule gimana, knp org2 jarang self serve signup sndri, belajar sndri, dll. Cari yg bisa ngobrol 2 jam zoom, cerita pengalaman mrka, online offline u/ masuk market indo ini, yang basicsally mrka g 'nyariin' solsi dr problem yg mntr mrka bukan problem krna g aware, being stuck di wa group,dst...",
+    "budget_min": 500000.0,
+    "budget_max": 1000000.0,
+    "currency": "IDR",
+    "posted_at": "2026-12-23T05:10:42+00:00",
+    "bids": 0,
+    "tags": [
+     "Business Consultation",
+     "Internet Marketing",
+     "Sales and Marketing",
+     "Market Research",
+     "Consultancy",
+     "Consulting & Advisory"
+    ],
+    "client": {
+     "name": "visimedia123",
+     "rating": 9.65,
+     "projects": 55,
+     "finish_days": 7
+    },
+    "flags": [],
+    "key": "projects.co.id:d36c1d"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Looking for an experienced B2B SaaS practitioner for a consultation session.",
+     "LLM: No suspicious file downloads, malware, off-platform escrow evasion, or scam patterns detected.",
+     "LLM: Legitimate market research and advisory request for the Indonesian B2B SaaS market."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   },
+   "match": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [
+     "sales",
+     "marketing"
+    ],
+    "budget_usd": 61.35,
+    "bids": 0,
+    "age_h": 0.8,
+    "lang": "id",
+    "final": 20,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "projects.co.id:ca6c1d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "ca6c1d",
+    "title": "Dicari 4 Evaluator UI/UX Designer untuk Pengujian Usability Prototipe Figma di Smartphone (Metode SMART Heuristics – Live Zoom Recorded)",
+    "url": "https://projects.co.id/public/browse_projects/view/ca6c1d/dicari-4-evaluator-uiux-designer-untuk-pengujian-usability-prototipe-figma-di-smartphone-metode-smart-heuristics-live-zoom-recorded",
+    "description": "Tentang Proyek Kami membutuhkan 4 orang UI/UX Designer (atau praktisi desain antarmuka aplikasi mobile ) untuk berperan sebagai Evaluator Ahli dalam pengujian usability menggunakan metode Heuristic Evaluation (12 Prinsip SMART Heuristics – Joyce et al., 2016) pada high-fidelity prototype Figma aplikasi jual beli hewan berbasis Android (keperluan penelitian tugas akhir/skripsi). Pembagian Peran & Ruang Lingkup Evaluasi Evaluasi dilakukan secara individu/terpisah (1 evaluator per sesi) agar penilaian tetap objektif: 2 Evaluator Sisi Pembeli ( Customer ): Menginspeksi 5 fitur utama, yaitu Penelusuran Katalog Hewan, Pemesanan Online, Pembayaran Digital, Pelacakan Status Transaksi, dan Penerimaan Dokumentasi Bukti...",
+    "budget_min": 250000.0,
+    "budget_max": 500000.0,
+    "currency": "IDR",
+    "posted_at": "2026-12-23T05:09:12+00:00",
+    "bids": 2,
+    "tags": [
+     "Android",
+     "UI Design",
+     "UX Design"
+    ],
+    "client": {
+     "name": "AsySyafii",
+     "rating": 0.0,
+     "projects": 0,
+     "finish_days": 7
+    },
+    "flags": [],
+    "key": "projects.co.id:ca6c1d"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 30.67,
+    "bids": 2,
+    "age_h": 0.8,
+    "lang": "id",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires acting as an expert UI/UX evaluator for Figma prototypes using SMART Heuristics, which falls entirely outside the freelancer's technical full-stack and data development profile.",
+    "risks": [
+     "Role is for a UI/UX Designer/Evaluator, not a developer",
+     "Requires live Zoom recorded evaluation sessions",
+     "Methodology-specific task (SMART Heuristics)"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "projects.co.id:7f691d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "7f691d",
+    "title": "DICARI akun Google developer Console (GODEV) Tahun 2023 kebawah.!!",
+    "url": "https://projects.co.id/public/browse_projects/view/7f691d/dicari-akun-google-developer-console-godev-tahun-2023-kebawah",
+    "description": "Dicari Akun Google Play Console Developer GODEV Bekas yang sudah tidak terurus berisi app aktif maupun tidak aktif. Kebutuhan 1xx Account Google Developer Max tahun November 2023 ( makin tua makin baik ) Berisi app minimal 1 yang live Jika ada suspend app masih bisa ditawarkan(harga tidak bisa tinggi) Tidak ada history Transfer APP(Jika ada boleh di tawarkan tetapi harga tidak bisa tinggi) Dibeli beserta akun email utamanya Akun wajib sudah terverifikasi Identitas/Id card nya di sertakan unutk proses verifk dikemudian hari...",
+    "budget_min": 3000000.0,
+    "budget_max": 14500000.0,
+    "currency": "IDR",
+    "posted_at": "2026-12-03T03:34:48+00:00",
+    "bids": 4,
+    "tags": [
+     "3D Animation",
+     "3D Architecture",
+     "3D Modelling",
+     "3ds Max",
+     ".NET/Mono",
+     ".NET Micro Framework",
+     ".NET Framework",
+     "3D Rendering",
+     "3D Render Artlantis",
+     "3D Printing"
+    ],
+    "client": {
+     "name": "rizky14",
+     "rating": 10.0,
+     "projects": 105,
+     "finish_days": 7
+    },
+    "flags": [],
+    "key": "projects.co.id:7f691d"
+   },
+   "guard": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": null,
+   "draft": null
+  },
+  "projects.co.id:10691d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "10691d",
+    "title": "� dicari Akun Playconsole - Google developer/Godev Tahun 2023 -2023 kebawah �",
+    "url": "https://projects.co.id/public/browse_projects/view/10691d/a-dicari-akun-playconsole-google-developergodev-tahun-2023-2023-kebawah-a",
+    "description": "Rekan-rekan developer. saya mencari akun Google Play Console atau Godev , keadaan aktif atau closed krn tidak aktif umur akun tahun 2023 atau dibawah 2023 sudah pernah publish apps diplaystore, akun siap untuk dijual beserta gmail utamanya penjual wajib mengikuti persyaratan jual beli Transaksi dilakukan full di Projects.co.id transaksi selesai 7 hari setelah pergantian email, dan telp pemulihan dan password yang di jual adalah akun email yang sebagai user utama / godevnya Untuk nego serius silahkan kirim screenshot halaman dashborad Godev ...",
+    "budget_min": 2000000.0,
+    "budget_max": 15500000.0,
+    "currency": "IDR",
+    "posted_at": "2026-11-30T05:35:40+00:00",
+    "bids": 3,
+    "tags": [
+     "Java",
+     "Android",
+     "JavaScript",
+     "PHP",
+     "Drupal",
+     "E-Commerce",
+     "Laravel Framework",
+     "Flutter"
+    ],
+    "client": {
+     "name": "jtp8383",
+     "rating": 9.82,
+     "projects": 50,
+     "finish_days": 7
+    },
+    "flags": [],
+    "key": "projects.co.id:10691d"
+   },
+   "guard": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": null,
+   "draft": null
+  },
+  "projects.co.id:af691d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "af691d",
+    "title": "Lowongan kerja Video Designer WFH",
+    "url": "https://projects.co.id/public/browse_projects/view/af691d/lowongan-kerja-video-designer-wfh",
+    "description": "Kami sedang mencari Video Designer yang kreatif dan memiliki kemampuan dalam mengedit serta menghasilkan konten video yang menarik dan berkualitas untuk kebutuhan media sosial, promosi, advertising, dan branding perusahaan. Tanggung Jawab: - Membuat dan mengedit konten video untuk media sosial dan kebutuhan promosi. - Mengembangkan konsep video sesuai brief dan identitas brand. - Menambahkan efek visual, transisi, animasi, subtitle, dan musik. - Melakukan color grading untuk meningkatkan kualitas visual video...",
+    "budget_min": 6000000.0,
+    "budget_max": 7000000.0,
+    "currency": "IDR",
+    "posted_at": "2026-12-04T05:57:34+00:00",
+    "bids": 90,
+    "tags": [
+     "Adobe PhotoShop",
+     "Adobe Illustrator"
+    ],
+    "client": {
+     "name": "andylim8461",
+     "rating": 10.0,
+     "projects": 2,
+     "finish_days": 30
+    },
+    "flags": [],
+    "key": "projects.co.id:af691d"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard remote video designer job posting",
+     "LLM: No suspicious requests such as downloading external executables, paying fees, or moving off-platform prematurely"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   },
+   "match": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 429.45,
+    "bids": 90,
+    "age_h": 456.0,
+    "lang": "id",
+    "final": 20,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "projects.co.id:b2691d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "b2691d",
+    "title": "Lowongan kerja AI Design Specialist",
+    "url": "https://projects.co.id/public/browse_projects/view/b2691d/lowongan-kerja-ai-design-specialist",
+    "description": "Job Description – AI Design Specialist Kami sedang mencari AI Design Specialist yang kreatif dan inovatif serta mampu memanfaatkan teknologi Artificial Intelligence (AI) untuk menghasilkan desain visual dan konten digital yang menarik, berkualitas, dan sesuai dengan kebutuhan perusahaan. Tanggung Jawab: - Membuat desain visual menggunakan tools berbasis AI. - Mengembangkan gambar, ilustrasi, dan konten kreatif sesuai brief perusahaan. - Menggunakan AI untuk menghasilkan dan mengoptimalkan desain, foto, serta konten visual...",
+    "budget_min": 6000000.0,
+    "budget_max": 7000000.0,
+    "currency": "IDR",
+    "posted_at": "2026-12-04T05:58:04+00:00",
+    "bids": 143,
+    "tags": [
+     "Generative AI",
+     "AI Agent Development",
+     "AI Image Generation (Midjourney/Stable Diffusion)",
+     "AI Video"
+    ],
+    "client": {
+     "name": "andylim8461",
+     "rating": 10.0,
+     "projects": 2,
+     "finish_days": 30
+    },
+    "flags": [],
+    "key": "projects.co.id:b2691d"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 9,
+    "skills_hit": [
+     "ai agent"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 429.45,
+    "bids": 143,
+    "age_h": 456.0,
+    "lang": "id",
+    "final": 9,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "projects.co.id:b5691d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "b5691d",
+    "title": "Lowongan kerja After Effects Specialist",
+    "url": "https://projects.co.id/public/browse_projects/view/b5691d/lowongan-kerja-after-effects-specialist",
+    "description": "Kami sedang mencari After Effects Specialist yang kreatif dan memiliki kemampuan dalam membuat animasi, motion graphics, serta efek visual untuk menghasilkan konten video yang menarik dan profesional sesuai kebutuhan perusahaan. Tanggung Jawab: - Membuat animasi dan motion graphics menggunakan Adobe After Effects. - Mengembangkan efek visual (VFX) untuk konten video promosi dan advertising. - Membuat animasi teks, logo, transisi, dan elemen visual lainnya. - Melakukan compositing dan penyempurnaan visual pada video...",
+    "budget_min": 6000000.0,
+    "budget_max": 7000000.0,
+    "currency": "IDR",
+    "posted_at": "2026-12-04T05:59:16+00:00",
+    "bids": 32,
+    "tags": [
+     "Adobe After Effects"
+    ],
+    "client": {
+     "name": "andylim8461",
+     "rating": 10.0,
+     "projects": 2,
+     "finish_days": 30
+    },
+    "flags": [],
+    "key": "projects.co.id:b5691d"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 40,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 429.45,
+    "bids": 32,
+    "age_h": 456.0,
+    "lang": "id",
+    "final": 40,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "projects.co.id:b3681d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "b3681d",
+    "title": "DICARI akun Google developer Console (GODEV) Tahun 2023 kebawah.!!",
+    "url": "https://projects.co.id/public/browse_projects/view/b3681d/dicari-akun-google-developer-console-godev-tahun-2023-kebawah",
+    "description": "Dicari Akun Google Play Console Developer GODEV Bekas yang sudah tidak terurus berisi app aktif maupun tidak aktif. Kebutuhan 1xx Account Google Developer Max tahun November 2023 ( makin tua makin baik ) Berisi app minimal 1 yang live Jika ada suspend app masih bisa ditawarkan(harga tidak bisa tinggi) Tidak ada history Transfer APP(Jika ada boleh di tawarkan tetapi harga tidak bisa tinggi) Dibeli beserta email utamanya Akun wajib sudah terverifikasi Identitas/Id card nya di sertakan unutk proses verifk dikemudian hari...",
+    "budget_min": 3000000.0,
+    "budget_max": 15000000.0,
+    "currency": "IDR",
+    "posted_at": "2026-11-27T09:24:05+00:00",
+    "bids": 3,
+    "tags": [
+     "3D Animation",
+     "3D Architecture",
+     "3D Modelling",
+     "3ds Max",
+     ".NET/Mono",
+     ".NET Micro Framework",
+     "3D Rendering",
+     "3D Render Artlantis",
+     "3D Printing",
+     "AAA Logo"
+    ],
+    "client": {
+     "name": "rizky14",
+     "rating": 10.0,
+     "projects": 105,
+     "finish_days": 7
+    },
+    "flags": [],
+    "key": "projects.co.id:b3681d"
+   },
+   "guard": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": null,
+   "draft": null
+  },
+  "projects.co.id:bf681d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "bf681d",
+    "title": "DI BELI AKUN ADSENSE 2024 KEBAWAH YANG SUDAH PIN PO PLUS BLOG/DOMAIN",
+    "url": "https://projects.co.id/public/browse_projects/view/bf681d/di-beli-akun-adsense-2024-kebawah-yang-sudah-pin-po-plus-blogdomain",
+    "description": "Saya sedang mencari akun adsense (2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013) yang sudah PO beserta blog dan domainnya. CMS blogger atau wordpress tidak apa2. Cari 5 Akun, silakan tawarkan ya. Trima kasih !",
+    "budget_min": 2500000.0,
+    "budget_max": 25000000.0,
+    "currency": "IDR",
+    "posted_at": "2026-11-27T23:02:49+00:00",
+    "bids": 4,
+    "tags": [
+     "Blog",
+     "Blogspot",
+     "Wordpress",
+     "Google Adsense",
+     "Google Adwords"
+    ],
+    "client": {
+     "name": "iluhakim",
+     "rating": 10.0,
+     "projects": 6,
+     "finish_days": 100
+    },
+    "flags": [],
+    "key": "projects.co.id:bf681d"
+   },
+   "guard": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": null,
+   "draft": null
+  },
+  "projects.co.id:b0681d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "b0681d",
+    "title": "Cari Akun Linked 2025",
+    "url": "https://projects.co.id/public/browse_projects/view/b0681d/cari-akun-linked-2025",
+    "description": "Anda Punya Akun Linkedin Umur Lebih dari 1 tahun atau buatan tahun 2025 dan minimal Koneksi 71+. Langsung Tawarkan kepada Saya dengan ikuti Bid. NB: Berlaku di Picture",
+    "budget_min": 150000.0,
+    "budget_max": 225000.0,
+    "currency": "IDR",
+    "posted_at": "2026-11-27T09:04:06+00:00",
+    "bids": 16,
+    "tags": [
+     "Data Entry",
+     "Data Analysis",
+     "Data Mining",
+     "Data Integration",
+     "Data Science"
+    ],
+    "client": {
+     "name": "akiranazuka21",
+     "rating": 10.0,
+     "projects": 1,
+     "finish_days": 90
+    },
+    "flags": [],
+    "key": "projects.co.id:b0681d"
+   },
+   "guard": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": null,
+   "draft": null
+  },
+  "projects.co.id:1e6a1d": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "projects.co.id",
+    "id": "1e6a1d",
+    "title": "Cari Akun Linked 2025 atau Lebih Tua.",
+    "url": "https://projects.co.id/public/browse_projects/view/1e6a1d/cari-akun-linked-2025-atau-lebih-tua",
+    "description": "Jika Anda Punya Akun Linkedin Buatan Tahun 2025 atau lebih tua, dengan koneksi 50 atau lebih. Langsung Tawarkan kepada saya, dan. Lakukan Bid di Project ini.",
+    "budget_min": 150000.0,
+    "budget_max": 200000.0,
+    "currency": "IDR",
+    "posted_at": "2026-12-06T21:47:29+00:00",
+    "bids": 5,
+    "tags": [
+     "Data Analysis",
+     "Data Mining",
+     "Data Integration",
+     "Data Science"
+    ],
+    "client": {
+     "name": "AgentBogen",
+     "rating": 0.0,
+     "projects": 0,
+     "finish_days": 120
+    },
+    "flags": [],
+    "key": "projects.co.id:1e6a1d"
+   },
+   "guard": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": null,
+   "draft": null
+  },
+  "freelancer:40880184": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880184",
+    "title": "Algorithm Development -- 2",
+    "url": "https://www.freelancer.com/projects/algorithm/Algorithm-Development-40880184",
+    "description": "I’m looking for highly skilled individuals with deep technical expertise in Bio-Inspired Algorithms, ArduPilot, and Linux-based robotics development, particularly in autonomous systems and UAVs.\n\nDesired expertise:\n\n* Bio-Inspired Algorithms (e.g. Genetic Algorithms, Particle Swarm Optimization, Ant Colony Optimization, Artificial Bee Colony, and other nature-inspired optimization techniques).\n* ArduPilot development, customization, and flight-control systems.\n* Strong knowledge of Ubuntu and Linux environments, including system configuration, development, debugging, and software integration.\n* Robotics, autonomous systems, and intelligent decision-making.\n* Strong programming skills in Python and C++.\n* Integration of algorithms with real-world robotic and UAV platforms.\n* Flight-control systems, navigation, sensor integration, and autonomous guidance.\n* Simulation, testing, and real-world implementation.\n\nI’m particularly interested in individuals with proven hands-on engineering experience, research backgrounds, or successful projects involving autonomous drones, robotics, bio-inspired algorithms, and flight-control systems.\n\nIf you have exceptional technical expertise in these areas, I’d be interested in connecting and exploring potential collaboration.",
+    "budget_min": 150.0,
+    "budget_max": 200.0,
+    "currency": "USD",
+    "posted_at": "2026-12-23T05:32:34+00:00",
+    "bids": 52,
+    "tags": [
+     "Linux",
+     "Algorithm",
+     "Machine Learning (ML)",
+     "Data Mining",
+     "Robotics",
+     "Data Science",
+     "Artificial Intelligence",
+     "Computer Science"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880184"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 65,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 200.0,
+    "bids": 52,
+    "age_h": 0.5,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires specialized expertise in ArduPilot, UAV flight-control systems, and robotics hardware, which do not align with the freelancer's profile of web, data, and bot development.",
+    "risks": [
+     "Lack of ArduPilot and UAV flight control experience",
+     "Missing C++ proficiency required for robotics systems",
+     "No background in bio-inspired optimization algorithms for hardware"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "freelancer:40880107": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880107",
+    "title": "Strategic Partnerships on a Profit-Sharing Basis",
+    "url": "https://www.freelancer.com/projects/financial-analysis/Strategic-Partnerships-Profit-Sharing",
+    "description": "I am a CA Finalist with extensive cross-industry experience in Taxation, Audit, Financial Reporting, Process Automation, and Risk Advisory. I am seeking to collaborate with professionals or firms on a profit-sharing basis to provide high-value financial and operational solutions. My background is well-suited for partners looking to streamline processes, improve financial accuracy, and drive growth.\n\nKey Expertise:\n- Audit & Advisory: Internal Audits, IFC Audits, Risk Control Matrices (RCM), and SOP drafting.\n- Strategic Analysis: Financial reporting, MIS reporting, KPI dashboards, investor presentations, and mutual fund market analysis.\n- Automation & Technology: Process automation and data-driven decision-making.\n\nTechnical Proficiency:\nAdvance Excel, Python, Power BI, KNIME, Azure, Microsoft Dynamics, Tally, and ERP systems.\n\nIf you are looking for a dedicated partner to provide expert advisory or enhance your financial operations, I would welcome the opportunity to discuss a mutually beneficial collaboration.",
+    "budget_min": 1250.0,
+    "budget_max": 2500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-23T04:21:42+00:00",
+    "bids": 3,
+    "tags": [
+     "Accounting",
+     "Financial Research",
+     "Finance",
+     "Tax",
+     "Business Analysis",
+     "Audit",
+     "Financial Analysis",
+     "Financial Consulting"
+    ],
+    "client": {
+     "language": "en",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40880107"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 100,
+    "skills_hit": [
+     "python",
+     "excel",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 29.59,
+    "bids": 3,
+    "age_h": 1.6,
+    "lang": "en",
+    "final": 50,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is a strategic partnership for accounting, tax, and audit services requiring a CA Finalist, which does not match the freelancer's software development and data engineering profile.",
+    "risks": [
+     "Requires financial/audit domain expertise the freelancer lacks",
+     "Budget is extremely low",
+     "Role is for partnership/advisory rather than software delivery"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "freelancer:40880075": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880075",
+    "title": "URGENT: Senior marketer, automations assistant! Multiple projects",
+    "url": "https://www.freelancer.com/projects/python/URGENT-Senior-marketer-automations",
+    "description": "I’m looking for an experienced marketer-technologist who can plan, build, and quality-check high-volume campaigns without leaning on unchecked AI output. Over the first 30-day paid trial (about 15 h/week, likely more later) I’ll need you to touch every major channel—email marketing and automation, content/video/social, and backlink outreach for SEO—so broad, hands-on expertise is essential.\n\nWhat you’ll tackle during the trial\n• Segment and deploy email campaigns, set up automations, and track performance.\n• Draft event-driven blog posts, edit accompanying video/motion graphics, and publish them.\n• Source and secure high-DA backlinks through genuine, manual outreach.\n• Produce short-form videos and posts for social channels around special events.\n• Build or refine Python-based automations; prepare design assets and flows in Figma.\n\nMy current stack includes: email marketing & social media platforms, Figma and pro video/design tools, plus Python, spreadsheets, and other automation utilities. If you’re fluent across that toolkit—or can show equivalent mastery—you’ll ramp up quickly.\n\nBefore anything goes live—email, post, video, or script—I expect a full check of brand style, spelling, links, audience targeting, data accuracy, tracking, and every last design or automation detail. I value speed, but never at the expense of quality.\n\nIf you thrive on juggling multiple channels, love building automations that actually work, and take personal responsibility for QA, let’s talk.",
+    "budget_min": 2.0,
+    "budget_max": 8.0,
+    "currency": "AUD",
+    "posted_at": "2026-12-23T03:42:01+00:00",
+    "bids": 36,
+    "tags": [
+     "Python",
+     "SEO",
+     "Link Building",
+     "Email Marketing",
+     "Social Media Marketing",
+     "Video Production",
+     "Digital Marketing",
+     "Marketing Strategy"
+    ],
+    "client": {
+     "language": "en",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40880075"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 25,
+    "skills_hit": [
+     "python",
+     "automation"
+    ],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 5.2,
+    "bids": 36,
+    "age_h": 2.3,
+    "lang": "en",
+    "final": 25,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40880012": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880012",
+    "title": "Senior .NET Python GKE Backend Engineer",
+    "url": "https://www.freelancer.com/projects/dot-net/Senior-NET-Python-GKE-Backend",
+    "description": "The ideal candidate for this role has 5 to 10 years of relevant work experience. Designs, modifies, develops, writes and implements software programming applications. Supports and/or installs software applications/operating systems. Participates in the testing process through test review and analysis, test witnessing and certification of software. Familiar with a variety of the field's concepts, practices, and procedures. Relies on experience and judgment to plan and accomplish goals. Performs a variety of complicated tasks. A wide degree of creativity and latitude is expected.\n\n \n\nNeed Python development for a backend services. A senior backend-leaning full-stack engineer with GKE experience.Required QualificationsStrong experience developing enterprise applications using C#/.NET.Proficiency in TypeScript/JavaScript.Hands-on experience developing, deploying, and supporting containerized applications using Google Kubernetes Engine (GKE), with a strong understanding of Kubernetes concepts.Experience designing and developing RESTful APIs, backend services, and enterprise integrations.Experience with GitHub, CI/CD pipelines, automated testing, and modern software development practices.Strong understanding of cloud-native application architecture, distributed systems, and asynchronous processing.Demonstrated ability to independently troubleshoot complex application issues and support production environments.Experience collaborating with cross-functional engineering teams to deliver enterprise solutions.Preferred QualificationsExperience with Temporal or similar workflow orchestration technologies.Experience with React and Next.js.Familiarity with event-driven architectures and messaging systems.Experience integrating enterprise applications with third-party platforms and services.Experience with application observability, monitoring, and performance optimization.",
+    "budget_min": 37500.0,
+    "budget_max": 75000.0,
+    "currency": "INR",
+    "posted_at": "2026-12-23T02:04:11+00:00",
+    "bids": 53,
+    "tags": [
+     "JavaScript",
+     "Python",
+     ".NET",
+     "Django",
+     "C++ Programming",
+     "Typescript",
+     "RESTful API",
+     "Kubernetes"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880012"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard professional job description for a Senior .NET Python GKE Backend Engineer",
+     "LLM: No suspicious requests for downloads, malware execution, off-platform chat, or fees"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   },
+   "match": {
+    "score": 85,
+    "skills_hit": [
+     "python",
+     "react",
+     "javascript",
+     "typescript",
+     "next.js"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 887.57,
+    "bids": 53,
+    "age_h": 3.9,
+    "lang": "en",
+    "final": 50,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires senior-level C#/.NET and Google Kubernetes Engine (GKE) enterprise experience, which are completely absent from the freelancer's profile.",
+    "risks": [
+     "Lack of C#/.NET enterprise experience",
+     "No Google Kubernetes Engine (GKE) or container orchestration background",
+     "Seniority expectations (5-10 years experience) exceed profile level"
+    ],
+    "deliverable": "Enterprise backend services and APIs"
+   },
+   "draft": null
+  },
+  "freelancer:40879889": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40879889",
+    "title": "Emotion Analysis from Videos",
+    "url": "https://www.freelancer.com/projects/artificial-intelligence/Emotion-Analysis-from-Videos",
+    "description": "I need a freelancer to explain to me in python how to analyze  videos to understand people's emotions using unsupervised learning. there are coded online to do this but I want someone to give me examples and explain how to do it so I can understand it.\n\nKey Requirements:\n- Use of unsupervised learning techniques\n- Focus on social media or online videos\n- Detailed emotion analysis for each individual\n\nIdeal Skills and Experience:\n- Expertise in video analysis\n- Proficiency in machine learning, especially unsupervised learning\n- Experience with social media video content\n- Strong analytical skills",
+    "budget_min": 10.0,
+    "budget_max": 30.0,
+    "currency": "AUD",
+    "posted_at": "2026-12-22T23:21:15+00:00",
+    "bids": 41,
+    "tags": [
+     "Python",
+     "Research",
+     "Research Writing",
+     "Machine Learning (ML)",
+     "Statistical Analysis",
+     "Data Science",
+     "Artificial Intelligence",
+     "Data Analysis"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40879889"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 65,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 19.5,
+    "bids": 41,
+    "age_h": 6.7,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget is extremely low for a personalized tutoring and code explanation session, and unsupervised emotion analysis from video is misaligned with the freelancer's specific computer vision experience.",
+    "risks": [
+     "Extremely low budget for teaching time",
+     "Vague scope regarding unsupervised emotion models",
+     "High competition with 41 bids"
+    ],
+    "deliverable": "Python code examples and an explanation of unsupervised video emotion analysis"
+   },
+   "draft": null
+  },
+  "freelancer:40880202": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880202",
+    "title": "Voxoa Monthly Retainer",
+    "url": "https://www.freelancer.com/projects/kotlin/Voxoa-Monthly-Retainer",
+    "description": "VOXOA, an AI interview and communication training platform for healthcare students and professionals, integrating a real-time AI avatar interviewer, voice AI patient simulations, OpenAI scoring and feedback reports, and webcam-based nonverbal analysis.\n\nWhat the platform includes?\n\n\nAI avatar mock interviews (LiveAvatar/HeyGen via LiveKit) with Private Practice, Public Practice or combined modes, question categories and CV-based questions\nPatient communication practice with an ElevenLabs voice AI agent across scenarios and patient personas\nPer-answer scoring, detailed end-of-session reports and employer-perspective feedback, with PDF export\nNonverbal analysis of eye contact, posture, attentiveness and professionalism from webcam snapshots\nStats dashboard, interview history, progress tracking and Communication Academy achievements\nOrganisation portal, super admin panel and Stripe subscriptions for individuals and organisations\n\n\nTech stack: React, NestJS (Node.js), MongoDB, OpenAI API, LiveAvatar (HeyGen), LiveKit, ElevenLabs, Stripe, AWS S3 and AWS hosting with nginx.",
+    "budget_min": 25.0,
+    "budget_max": 50.0,
+    "currency": "AUD",
+    "posted_at": "2026-12-23T05:46:49+00:00",
+    "bids": 180,
+    "tags": [
+     "PHP",
+     "JavaScript",
+     "Website Design",
+     "Graphic Design",
+     "Mobile App Development",
+     "iPhone",
+     "Android",
+     "HTML"
+    ],
+    "client": {
+     "language": "en",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40880202"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "react",
+     "javascript",
+     "dashboard",
+     "node",
+     "ai agent"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 32.5,
+    "bids": 180,
+    "age_h": 0.2,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget is extremely low for a monthly retainer, the tech stack (NestJS, MongoDB, AWS, HeyGen) diverges from the primary profile, and the scope is massive.",
+    "risks": [
+     "Extremely low budget for a monthly retainer role",
+     "Tech stack mismatch (NestJS, MongoDB, AWS instead of Laravel/FastAPI)",
+     "High competition with 180 bids"
+    ],
+    "deliverable": "Various full-stack maintenance and AI integration tasks for the Voxoa platform"
+   },
+   "draft": null
+  },
+  "freelancer:40880077": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880077",
+    "title": "Razorpay Live Payment Integration Fix",
+    "url": "https://www.freelancer.com/projects/nextjs/Razorpay-Live-Payment-Integration-Fix",
+    "description": "I need the existing Pingakasha Eye Health V9 application updated from Razorpay Test Mode to Live Mode. The project is built with Next.js / React, hosted on GitHub and Vercel, and must be fixed within the current codebase, not rebuilt as a new project.\n\nRazorpay KYC is already complete. Please securely configure the Live API Key ID and Secret, enable UPI, debit cards, credit cards, and net banking, and ensure real ₹200 customer payments work correctly.\n\nPayment verification and PDF report generation are handled through Next.js server/API routes. I need secure server-side Razorpay payment verification, with the PDF report generated and unlocked only after a successful verified payment. Please also confirm that successful payments are correctly settled to our company bank account.\n\nThe work should include end-to-end testing of the live Razorpay checkout flow and payment verification in the deployed Vercel application.",
+    "budget_min": 600.0,
+    "budget_max": 1500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-23T03:42:34+00:00",
+    "bids": 52,
+    "tags": [
+     "JavaScript",
+     "Web Development",
+     "Payment Gateway Integration",
+     "Backend Development",
+     "Frontend Development",
+     "GitHub",
+     "API Integration",
+     "Next.js"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880077"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate web development task for integrating a well-known payment gateway (Razorpay)",
+     "LLM: Client specifies working within the existing codebase (Next.js/React, GitHub, Vercel)",
+     "LLM: No requests to run suspicious external installers, buy aged accounts, pay fees, or move off-platform"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 85,
+    "skills_hit": [
+     "react",
+     "javascript",
+     "vercel",
+     "next.js"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 52,
+    "age_h": 2.3,
+    "lang": "en",
+    "final": 78,
+    "by": "features+llm",
+    "llm_fit": 70,
+    "why": "The job matches the freelancer's React and Next.js skills and Vercel hosting experience, though the budget is extremely low.",
+    "risks": [
+     "Extremely low budget (~$17.75 USD)",
+     "High competition with 52 bids already placed",
+     "Requires handling live payment gateway configuration"
+    ],
+    "deliverable": "Updated Next.js codebase configured with live Razorpay keys, secure server-side verification, unlocked PDF generation, and tested on Vercel."
+   },
+   "draft": {
+    "status": "needs_human",
+    "proposal": "",
+    "price_suggestion": "",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 132,
+      "fixes": [
+       "Remove claim about asking backend framework since the job description already states the project is built with Next.js/React.",
+       "Remove generic phrasing and ensure the proposal directly references the Next.js API routes mentioned in the facts or job.",
+       "Ensure tone is direct and not AI-sounding."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 130,
+      "fixes": [
+       "Remove the proposal completely as the freelancer's facts show experience in Python, Solana, and AI/bots, with no mentioned experience in Next.js, React, or Razo",
+       "This proposal is completely irrelevant to the freelancer's actual skills and fact list."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 0,
+      "fixes": [
+       "too short (0 words), add a concrete plan",
+       "end with one specific question for the client"
+      ]
+     }
+    ],
+    "open_fixes": [
+     "too short (0 words), add a concrete plan",
+     "end with one specific question for the client"
+    ]
+   }
+  },
+  "freelancer:40879909": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40879909",
+    "title": "Ultra-Fast Depop Discord Listing Bot",
+    "url": "https://www.freelancer.com/projects/bot-development/Ultra-Fast-Depop-Discord-Listing",
+    "description": "I need a bot that posts NEW Depop USA listings matching my searches to Discord. SPEED is the whole point of this project. Budget: 80 EUR maximum, fixed. Please do not bid higher.\n\nI already pay for a very fast monitor. Yours must compete with it:\n- Maximum 20 seconds between a listing going live and the Discord alert.\n- During a 48-hour live test I compare both bots on the same listings. On average, yours must not be more than 10 seconds slower than mine.\n- If you cannot commit to this, please do not bid.\n\nMust have:\n- 4 to 7 searches (keyword, category, max price). Editable from Discord without touching code.\n- Alert with photo, title, price, size and link. No duplicates, no old listings.\n- Runs 24/7 on a server. Total running cost (server + proxy) under 20 EUR/month.\n- Full source code and a simple setup guide.\n- Delivery within 2 days after award.\n- 30 days of free fixes, including if Depop changes its protection.\n\nDepop blocks datacenter and ISP IPs (403 Cloudflare) and the web search has no reliable \"newest\" sort. If you have never beaten this, this project is not for you.\n\nIn your bid, answer these 3 points (generic bids are ignored):\n1. Do you have a real Depop monitor running TODAY? Show a screenshot or short video of its alerts with timestamps. If you really cannot show one, explain exactly how you will get around Depop's blocks.\n2. What alert delay do you get on average?\n3. What will I pay per month?\n\nPayment is released only after the 48-hour test passes.",
+    "budget_min": 30.0,
+    "budget_max": 80.0,
+    "currency": "EUR",
+    "posted_at": "2026-12-22T23:49:03+00:00",
+    "bids": 79,
+    "tags": [
+     "PHP",
+     "Internet Marketing",
+     "Web Scraping",
+     "Software Architecture",
+     "Automation",
+     "API Development",
+     "Discord API",
+     "Bot Development"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40879909"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "web scraping",
+     "automation"
+    ],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 86.4,
+    "bids": 79,
+    "age_h": 6.2,
+    "lang": "en",
+    "final": 40,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40879890": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40879890",
+    "title": "AI Trading Agent Promotion – Targeted Marketing to Trading & AI Communities",
+    "url": "https://www.freelancer.com/projects/digital-marketing/Trading-Agent-Promotion-Targeted",
+    "description": "We are Pitiko Studio, a software and AI product development company based in Sweden.\n\nWe are looking for an experienced digital marketing specialist to promote our AI-powered stock market analysis and forecasting agent to relevant trading, investing, and artificial intelligence communities.\n\n**Product to promote:**\nStock Trading Direction AI – Multilingual Forecast & Alerts\n\n**Product link:**\nhttps://www.agensi.io/r/DOWNLOADX?to=/skills/stock-trading-direction-ai-multilingual-forecast-alerts\n\n**Your responsibilities:**\n\n- Identify active stock trading, algorithmic trading, fintech and AI communities.\n- Share our product through relevant Reddit communities, Discord servers, Telegram groups, Facebook groups, trading forums and other suitable platforms.\n- Submit our AI agent to relevant AI tool directories and trading resource websites.\n- Create engaging, platform-specific promotional content.\n- Reach genuine traders, investors and AI enthusiasts.\n- Identify potential partnerships with trading influencers and community owners.\n- Follow community promotion rules and disclose affiliate links where required.\n\n**Requirements:**\n\n- Experience in cryptocurrency, stock market, fintech or AI product marketing.\n- Strong knowledge of organic community marketing.\n- Genuine, targeted traffic rather than bots or artificial engagement.\n- No spam, fake reviews, misleading financial claims or automated mass posting.\n\n**Expected deliverables:**\n\n- At least 50 relevant promotional placements, subject to community rules.\n- A detailed report containing direct placement links, platform names and publication dates.\n- Traffic and engagement statistics where available.\n- Recommendations for long-term audience growth.\n\nOur primary objective is to attract genuine users and paying customers, not simply generate clicks.\n\nSuccessful freelancers may receive ongoing marketing projects for our growing portfolio of AI agents and software products.",
+    "budget_min": 250.0,
+    "budget_max": 750.0,
+    "currency": "USD",
+    "posted_at": "2026-12-22T23:22:10+00:00",
+    "bids": 48,
+    "tags": [
+     "Internet Marketing",
+     "SEO",
+     "Link Building",
+     "Social Media Marketing",
+     "Digital Marketing",
+     "Cryptocurrency",
+     "AI Chatbot",
+     "AI Content Creation"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40879890"
+   },
+   "guard": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "buys fake reviews"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": null,
+   "draft": null
+  },
+  "freelancer:40880214": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880214",
+    "title": "FREELANCER FROM AUSTRALIA ONLY - Australian .au Web Site Build",
+    "url": "https://www.freelancer.com/projects/php/FREELANCER-FROM-AUSTRALIA-ONLY",
+    "description": "!! ONLY PEPLE WHO HAS EXPERIENCE IN .AU DOMAIN HOSTING HANDLING APPLY !!\nI need help from someone based in Australia who can set up and launch a new .au website focused on guides, resources, and other educational material aimed at students and learners.  \n\nThe job starts with securing (or transferring) an eligible .au domain and moves straight into putting a clean, responsive site in place—WordPress is fine, but I’m open to another CMS if you can justify the choice. Navigation must stay simple so students can move from topic to topic without feeling lost, and the layout needs to present text-heavy pages, downloadable PDFs, and short embedded videos without clutter.\n\nHere’s what I consider a complete hand-off:  \n• the .au domain registered to the correct eligibility details and pointing to live hosting  \n• a lightweight theme customised to my colour palette and logo  \n• four template pages (home, category, single guide, contact) ready for me to duplicate  \n• basic SEO settings configured so new content is indexed quickly  \n• a short walkthrough—video or written—showing how to add future guides and resources\n\nIf you’re comfortable with Australian domain policies, familiar with student-friendly UX, and can deliver the above in a tidy package, let’s get started.",
+    "budget_min": 1500.0,
+    "budget_max": 12500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-23T05:56:53+00:00",
+    "bids": 17,
+    "tags": [
+     "PHP",
+     ".NET",
+     "Website Design",
+     "SEO",
+     "WordPress",
+     "CMS",
+     "HTML",
+     "Website Management"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880214"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 70,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 17,
+    "age_h": 0.1,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job explicitly requires a freelancer based in Australia with experience in .au domain policies, whereas the profile does not indicate an Australian location.",
+    "risks": [
+     "Strict geographic restriction to Australia",
+     "Requires specific .au domain registration knowledge"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "freelancer:40880205": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880205",
+    "title": "Full-Stack IT Corporate Website Development",
+    "url": "https://www.freelancer.com/projects/dot-net-core/Full-Stack-Corporate-Website-Development",
+    "description": "# Project Title: Development of a Professional IT Company Corporate Website Using C#, ASP.NET Core & React.js\n\n## 1. Project Overview\n\nI am looking for an experienced Full-Stack Web Developer to design and develop a modern, professional and fully responsive IT Company Corporate Website.\n\nThe website should represent a software development company and provide complete information about the company, its services, technologies, projects, team and career opportunities.\n\nThe website must have an attractive frontend, a powerful backend, database integration and a dynamic admin dashboard to manage website content without changing the source code.\n\nI am looking for a complete end-to-end website development solution.\n\n## 2. Required Technology Stack\n\n**Frontend Development:**\n- React.js\n- HTML5\n- CSS3\n- JavaScript\n- Bootstrap or Tailwind CSS\n\n**Backend Development:**\n- C#\n- ASP.NET Core / .NET 8 or later\n- ASP.NET Core Web API\n- Entity Framework Core\n- RESTful API integration\n- LINQ\n\n**Database:**\n- Microsoft SQL Server\n\n**Additional Technologies:**\n- JWT Authentication\n- Git / GitHub\n- SMTP or email service integration\n- Cloud or server deployment\n\n## 3. Website Pages and Modules\n\n### A. Home Page\n- Professional company introduction.\n- Attractive homepage banner.\n- Company overview.\n- Services overview.\n- Featured projects.\n- Technologies and expertise.\n- Client testimonials.\n- Call-to-action sections.\n- Contact information.\n\n### B. About Us\n- Company introduction and history.\n- Mission and vision.\n- Company values.\n- Leadership and team information.\n- Company achievements.\n\n### C. Services\nDedicated service pages for:\n- Web Application Development.\n- Mobile Application Development.\n- Software Development.\n- UI/UX Design.\n- Cloud Computing.\n- DevOps Services.\n- IT Consulting.\n- Digital Transformation.\n\n### D. Projects / Portfolio\n- Display completed projects.\n- Project descriptions and images.\n- Technologies used in each project.\n- Project categories and filtering.\n- Individual project detail pages.\n\n### E. Careers\n- Current job openings.\n- Job descriptions and requirements.\n- Online job application form.\n- Resume upload functionality.\n- Admin management of job applications.\n\n### F. Contact Us\n- Contact form.\n- Name, email, phone and message fields.\n- Email notifications.\n- Company address and Google Maps.\n- Social media links.\n\n### G. Blog / News\n- Publish company news and articles.\n- Blog categories.\n- Individual blog pages.\n- Search functionality.\n\n## 4. Admin Dashboard Requirements\n\nThe website should include a secure admin panel where authorized administrators can manage the complete website.\n\nRequired functionality:\n- Admin login and logout.\n- Dashboard with website statistics.\n- Manage homepage content and banners.\n- Add, edit and delete services.\n- Manage projects and portfolio.\n- Manage company information.\n- Manage job openings.\n- View and manage job applications.\n- View and respond to customer enquiries.\n- Manage blog posts and categories.\n- Upload and manage images and documents.\n- Manage website SEO information.\n\n## 5. Backend Development Requirements\n\n- Develop APIs using ASP.NET Core Web API.\n- Implement Entity Framework Core.\n- Design and integrate SQL Server database.\n- Implement secure authentication and authorization.\n- Role-based access control.\n- Implement CRUD operations.\n- Server-side validation.\n- Proper exception handling and logging.\n- Secure file upload and storage.\n- API documentation using Swagger.\n\n## 6. UI/UX and Performance Requirements\n\n- Modern and professional corporate design.\n- Fully responsive across desktop, tablet and mobile.\n- Clean navigation and user-friendly interface.\n- SEO-friendly structure.\n- Optimized website loading speed.\n- Secure website architecture.\n- Professional animations and transitions.\n- Cross-browser compatibility.\n\n## 7. Expected Deliverables\n\n1. Complete frontend source code.\n2. Complete backend source code.\n3. Complete SQL Server database.\n4. Admin dashboard.\n5. All requi",
+    "budget_min": 600.0,
+    "budget_max": 1500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-23T05:51:21+00:00",
+    "bids": 24,
+    "tags": [
+     "JavaScript",
+     "HTML",
+     "Software Development",
+     "Microsoft SQL Server",
+     "Git",
+     "React.js",
+     "LINQ",
+     "CSS3"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880205"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 90,
+    "skills_hit": [
+     "react",
+     "javascript",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 24,
+    "age_h": 0.1,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires C#, ASP.NET Core, and Microsoft SQL Server, which are completely outside the freelancer's tech stack.",
+    "risks": [
+     "Mismatched backend stack (C#/.NET vs Python/Laravel)",
+     "Extremely low budget for a full corporate site with admin dashboard (~$18)"
+    ],
+    "deliverable": "None"
+   },
+   "draft": null
+  },
+  "freelancer:40880178": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880178",
+    "title": "Write High-Converting Product Pages",
+    "url": "https://www.freelancer.com/projects/seo-writing/Write-High-Converting-Product-Pages",
+    "description": "I need professional website copy for product or service detail pages that encourages visitors to buy online. The content should clearly communicate each offer’s value, benefits, features, and key purchase information while maintaining a credible corporate tone.\n\nPlease create polished, persuasive copy that is easy to scan, aligned with conversion-focused web writing, and ready to publish on the website.",
+    "budget_min": 15.0,
+    "budget_max": 25.0,
+    "currency": "USD",
+    "posted_at": "2026-12-23T05:31:53+00:00",
+    "bids": 33,
+    "tags": [
+     "Copywriting",
+     "Data Entry",
+     "Ghostwriting",
+     "Article Writing",
+     "Book Writing",
+     "Copy Typing",
+     "Content Writing",
+     "Copy Editing"
+    ],
+    "client": {
+     "language": "en",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40880178"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 65,
+    "skills_hit": [
+     "copywriting"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 33,
+    "age_h": 0.5,
+    "lang": "en",
+    "final": 52,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The freelancer has copywriting skills, but this is a pure marketing copy gig rather than a technical, data, or development task.",
+    "risks": [
+     "Low budget",
+     "High competition (33 bids)",
+     "Outside the core technical and data-focused profile"
+    ],
+    "deliverable": "Polished, persuasive product page copy ready for publication"
+   },
+   "draft": null
+  },
+  "freelancer:40880111": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880111",
+    "title": "Comprehensive Printing Services Website Development",
+    "url": "https://www.freelancer.com/projects/web-development/Comprehensive-Printing-Services-Website",
+    "description": "I'm looking for a skilled web developer to create a user-friendly website for my printing services. The site should enable visitors to request price quotes for a variety of custom printing jobs.\n\nKey Features:\n- Quote Request: A dedicated section where customers can input the following details:\n  - Product type (e.g., business cards, banners, custom items)\n  - Quantity and size\n  - Paper/material choice, colors, and finishing options\n  - Upload artwork files and provide delivery details\n\nIdeal Skills and Experience:\n- Proficiency in web development and design\n- Experience with quote request forms and file upload functionalities\n- Strong understanding of user experience (UX) principles\n- Attention to detail and ability to create a professional, visually appealing site\n\nTaking reference from \"https://hawkprints.ca/\"\nand https://sinalite.com/en_ca\n\n\nPlease provide examples of similar work done. Looking forward to your proposals!",
+    "budget_min": 250.0,
+    "budget_max": 750.0,
+    "currency": "CAD",
+    "posted_at": "2026-12-23T04:19:31+00:00",
+    "bids": 355,
+    "tags": [
+     "PHP",
+     "JavaScript",
+     "Website Design",
+     "Graphic Design",
+     "WordPress",
+     "CSS",
+     "MySQL",
+     "HTML"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880111"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 540.0,
+    "bids": 355,
+    "age_h": 1.7,
+    "lang": "en",
+    "final": 65,
+    "by": "features+llm",
+    "llm_fit": 80,
+    "why": "The project requires standard web development and form/file upload features which can be easily built using the freelancer's strong React, PHP/Laravel, and full-stack capabilities.",
+    "risks": [
+     "High competition with over 350 bids already",
+     "Scope might require extensive UI/UX design beyond basic functionality"
+    ],
+    "deliverable": "A fully functional printing services website featuring a custom quote request form, file upload capabilities, and a responsive user interface."
+   },
+   "draft": {
+    "status": "needs_human",
+    "proposal": "Building a custom printing website that handles detailed quote requests and artwork uploads requires a clean, straightforward interface so customers can easily configure options like size, material, and finishing. While my core experience is in building data dashboards and interactive web tools, such as a launchpad analytics dashboard tracking token metrics and a live Python computer vision station, I apply that same structured approach to building reliable user interfaces and handling file processing.\n\n1. Review your product catalog and map out the required fields for business cards, banners, and custom items.\n2. Build the quote request form with dynamic options for quantity, paper choices, colors, and finishing.\n3. Integrate secure artwork file upload capabilities and delivery details collection.\n4. Test the user experience and form submission flow to ensure everything works smoothly.\n\nI can complete this within two weeks of getting started. Which specific printing items do you want to feature first on the main quote page?",
+    "price_suggestion": "500 CAD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 133,
+      "fixes": [
+       "Remove claims about building dashboards and interactive tools as they do not match the printing website job.",
+       "Add relevant facts or remove unsupported claims.",
+       "Fix AI-sounding phrasing in the opening paragraph."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 135,
+      "fixes": [
+       "Remove claims about building a printing website since facts only show crypto, AI, and Python projects",
+       "Replace generic text with specific web development experience mentioned in the facts",
+       "Add concrete examples of web/dashboard work from the facts"
+      ]
+     },
+     {
+      "round": 2,
+      "words": 157,
+      "fixes": [
+       "Remove claims about building printing websites as they are not supported by the facts list.",
+       "Remove irrelevant project examples (token dashboards, computer vision) which do not match the job requirements.",
+       "Address the job requirements directly instead of using generic transitional phrasing."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove claims about building printing websites as they are not supported by the facts list.",
+     "Remove irrelevant project examples (token dashboards, computer vision) which do not match the job requirements.",
+     "Address the job requirements directly instead of using generic transitional phrasing."
+    ]
+   }
+  },
+  "freelancer:40880093": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880093",
+    "title": "Affordable Rugged 5G Smartphone Research & Performance Comparison",
+    "url": "https://www.freelancer.com/projects/research/Affordable-Rugged-Smartphone-Research",
+    "description": "I'm looking for a knowledgeable and resourceful freelancer to help me research and identify the cheapest smartphone that meets my requirements for performance, durability, battery endurance, charging speed and long-term reliability.\n\nI've previously enjoyed using the Realme 2 or Realme 3 because of its simplicity and responsive performance.\n\nI'm looking for a significant upgrade without unnecessary features or excessive cost.\n\nMy priorities are affordability, reliability, ruggedness and genuinely smooth everyday performance.\n\n1. Performance and responsiveness\n\nThe smartphone must:\n\nSupport 5G mobile networks in Malaysia.\nRun the full version of PUBG Mobile smoothly, not PUBG Mobile Lite.\nAvoid noticeable lag, freezing, stuttering or delayed responses.\nRespond to normal user interactions within approximately 0.3 seconds, where measurable.\nNever regularly experience delays exceeding one second.\nSwitch between Microsoft Copilot and Discord immediately.\nKeep Copilot and Discord running simultaneously without unnecessary app reloading.\nSupport at least two separate user accounts or user profiles on one device.\nProvide reliable, responsive on-screen Home, Back and Recent Apps buttons.\nHave sufficient physical RAM and processing power for multitasking.\n\nPlease distinguish independently measured performance from manufacturer marketing claims.\n\n2. Extreme durability and drop resistance\n\nI need a very rugged smartphone.\n\nRequirements:\n\nMaximum practical drop resistance.\nDocumented drop-test height in metres.\nResistance to accidental falls from heights greater than one metre.\nDurable screen glass and structural construction.\nStrong protection against impact damage.\nWater and dust resistance.\nPreferably IP68/IP69-rated construction where independently supported.\nReliable operation after ordinary accidental drops.\n\nPlease compare verified drop-test performance, not just marketing claims.\n\nMy priority is durability, not thinness or appearance.\n\nNo smartphone should be described as completely indestructible.\n\n3. Battery endurance\n\nThis is extremely important.\n\nMy desired battery performance is:\n\nAt least five full days per charge.\nBattery endurance must remain at least five days after one year of ownership.\nDaily usage includes several hours of YouTube and several hours of Discord.\nAdditional usage includes Copilot, web browsing and messaging.\nMinimal battery drain while idle.\nExcellent battery longevity.\n\nPlease investigate:\n\nBattery capacity in mAh and Wh.\nMeasured power consumption.\nBattery degradation.\nCharging cycles.\nBattery replacement availability.\nReal-world screen-on time.\n\nIf five-day endurance under this workload is unrealistic, explain why and identify the closest achievable alternatives.\n\n4. Extremely fast charging\n\nI want the fastest practical charging available.\n\nPlease compare:\n\nMaximum charging power in watts (W).\nCharging from 0% to 50%.\nCharging from 0% to 100%.\nCharging efficiency.\nBattery temperature during charging.\nCharging speed after one year of use.\nCharger availability in Malaysia.\n\nFast charging must not come at the expense of unacceptable battery degradation or safety.\n\n5. Camera requirements\n\nI prefer simplicity over unnecessary cameras.\n\nRear camera:\n\nPreferably one main rear camera.\nMinimum 1920 × 1080 resolution at 60 frames per second.\nReliable autofocus and video recording.\n\nFront camera:\n\nMinimum 1920 × 1080 resolution at 60 frames per second.\nSuitable for video calls and recording.\n\nI don't want unnecessary extra cameras merely for marketing purposes.\n\nA phone with additional cameras may be considered if it offers substantially better value.\n\n6. Display\n\nRequirements:\n\nMinimum 60 Hz refresh rate.\nHighly responsive touchscreen.\nSmooth scrolling.\nMinimal touch-input latency.\nReliable navigation controls.\nGood outdoor visibility.\nStrong display durability.\n\nHigher refresh rates are welcome if they provide meaningful benefits without excessive battery consumption.\n\n7. Audio and connectivity\n\nThe smartphone m",
+    "budget_min": 10.0,
+    "budget_max": 30.0,
+    "currency": "USD",
+    "posted_at": "2026-12-23T03:53:53+00:00",
+    "bids": 39,
+    "tags": [
+     "Research",
+     "Technical Writing",
+     "Web Search",
+     "Market Research",
+     "Internet Research",
+     "Mobile App Testing",
+     "Data Analysis",
+     "Product Research"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880093"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: The job post is a standard research and comparison task regarding smartphone specifications.",
+     "LLM: There are no requests to download suspicious files, run unknown installers, or move off-platform.",
+     "LLM: No scam indicators such as fees, wallet connections, or identity verification requests are present."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 40,
+    "skills_hit": [
+     "technical writing"
+    ],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 30.0,
+    "bids": 39,
+    "age_h": 2.1,
+    "lang": "en",
+    "final": 40,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40880092": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880092",
+    "title": "EveryThingz",
+    "url": "https://www.freelancer.com/projects/web-development/EveryThingz",
+    "description": "I have a simple static website built with HTML, CSS, and JavaScript, and the code is currently saved in a folder on my computer. I need it published on a free hosting service that provides a web address, with no domain purchase required.\n\nPlease upload and configure the site so all pages, images, styling, and basic JavaScript work correctly, then provide the working live link. As I am a beginner, please explain the process simply and clearly, including how I can update the website later.",
+    "budget_min": 100.0,
+    "budget_max": 400.0,
+    "currency": "INR",
+    "posted_at": "2026-12-23T03:53:46+00:00",
+    "bids": 72,
+    "tags": [
+     "PHP",
+     "JavaScript",
+     "Website Design",
+     "CSS",
+     "HTML",
+     "Website Management",
+     "Web Hosting",
+     "Web Development"
+    ],
+    "client": {
+     "language": "en",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40880092"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 30,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 4.73,
+    "bids": 72,
+    "age_h": 2.1,
+    "lang": "en",
+    "final": 30,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40880060": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880060",
+    "title": "Online Travel Booking Platform Development",
+    "url": "https://www.freelancer.com/projects/web-development/Online-Travel-Booking-Platform",
+    "description": "We are looking for an experienced web developer or development team to design and develop a modern, professional, responsive website along with a comprehensive Travel Agency Management System.\n\nThe objective is to build an all-in-one digital platform for a travel agency where customers can explore travel packages, plan their trips, submit enquiries, make bookings, and manage their travel requirements. At the same time, the agency administrator should be able to manage packages, bookings, customers, payments, enquiries, and daily business operations through a centralized admin dashboard.\n\nThe platform should be scalable, user-friendly, SEO-friendly, and designed with future expansion in mind.\n\n1. Public Website Features\n\nModern, professional, and responsive website design.\n\nHomepage with featured destinations, travel packages, offers, and highlights.\n\nDestination management with dedicated destination pages.\n\nDomestic and international tour packages.\n\nCustomizable tour packages with detailed itineraries.\n\nPackage details including pricing, duration, inclusions, exclusions, images, and travel schedules.\n\nSearch and filter functionality for destinations and tour packages.\n\nHotel and accommodation information.\n\nTravel services such as flight booking assistance, hotel booking, transportation, sightseeing, and customized tours.\n\nGallery and travel experiences.\n\nAbout Us, Contact Us, FAQs, and other informational pages.\n\nCustomer enquiry and callback request forms.\n\nWhatsApp integration.\n\nCustomer testimonials and reviews.\n\nBlog and travel guides for SEO and organic traffic.\n\nSocial media integration.\n\nGoogle Maps integration.\n\nSEO-friendly URLs, metadata, sitemap, and structured data.\n\nMulti-device compatibility.\n\n2. Customer Portal\n\nCustomers should be able to:\n\nRegister and log in.\n\nManage their personal profiles.\n\nBrowse and save travel packages.\n\nSubmit travel booking requests.\n\nRequest customized tour itineraries.\n\nView booking details and status.\n\nAccess booking history.\n\nView payment details and outstanding balances.\n\nUpload required travel documents.\n\nReceive booking confirmations and notifications.\n\nDownload booking confirmations, invoices, and travel documents.\n\n3. Travel Agency Management System (Admin Panel)\n\nA comprehensive backend system to manage the complete travel agency operation.\n\nDashboard\n\nTotal bookings and enquiries.\n\nTotal customers.\n\nRevenue and pending payments.\n\nUpcoming trips.\n\nRecent activities.\n\nBooking and business performance reports.\n\nTour & Package Management\n\nCreate, edit, and delete travel packages.\n\nManage destinations and tour categories.\n\nAdd itineraries day-wise.\n\nManage package pricing and seasonal pricing.\n\nManage package images and galleries.\n\nConfigure inclusions and exclusions.\n\nManage departure dates, availability, and capacity.\n\nPublish or unpublish packages.\n\nBooking Management\n\nManage all customer bookings.\n\nCreate bookings manually from the admin panel.\n\nUpdate booking status.\n\nManage passenger details.\n\nAssign packages and travel dates.\n\nTrack booking confirmations.\n\nManage cancellations and modifications.\n\nGenerate booking confirmations.\n\nCustomer Management\n\nMaintain customer profiles.\n\nView customer booking history.\n\nManage customer enquiries and communications.\n\nStore customer travel preferences.\n\nManage customer documents.\n\nEnquiry & Lead Management (CRM)\n\nCapture enquiries from website forms, phone calls, and WhatsApp.\n\nManage leads and potential customers.\n\nAssign leads to staff members.\n\nTrack follow-ups.\n\nMaintain enquiry history.\n\nManage lead status (New, Contacted, Follow-up, Converted, Lost).\n\nAdd internal notes and reminders.\n\nPayment & Invoice Management\n\nRecord online and offline payments.\n\nIntegrate payment gateways.\n\nManage advance payments and installments.\n\nTrack pending and completed payments.\n\nGenerate professional invoices and receipts.\n\nManage refunds.\n\nMaintain payment transaction history.\n\nStaff & User Management\n\nCreate staff accounts.\n\nRole-based access and",
+    "budget_min": 12500.0,
+    "budget_max": 37500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-23T03:12:19+00:00",
+    "bids": 161,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "HTML",
+     "Web Development",
+     "Payment Gateway Integration",
+     "Backend Development",
+     "Frontend Development",
+     "Database Management"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880060"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard project description for a web development job",
+     "LLM: No suspicious links, file downloads, or malware vectors requested",
+     "LLM: No requests for off-platform communication to bypass escrow",
+     "LLM: No fees, deposits, or wallet connections required to apply"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 161,
+    "age_h": 2.8,
+    "lang": "en",
+    "final": 40,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40880053": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880053",
+    "title": "Spanish B2B Cold Calling Sales",
+    "url": "https://www.freelancer.com/projects/sales/Spanish-Cold-Calling-Sales",
+    "description": "Necesito realizar llamadas en frío B2B en español para vender directamente durante la llamada a pequeños negocios locales.\n\nLos servicios que se ofrecerán principalmente son:\n- Diseño y creación de páginas web\n- Agentes de IA para atender clientes\n- Automatización de ventas y atención por WhatsApp\n\nQuiero una comunicación profesional, persuasiva y orientada al cierre de ventas. Será importante explicar los beneficios de cada servicio de forma clara, manejar objeciones y convertir las conversaciones en ventas directas.",
+    "budget_min": 2.0,
+    "budget_max": 8.0,
+    "currency": "USD",
+    "posted_at": "2026-12-23T03:01:24+00:00",
+    "bids": 2,
+    "tags": [
+     "Sales",
+     "Spanish Translator",
+     "Customer Service",
+     "Sales Promotion",
+     "Sales Management",
+     "B2B Marketing",
+     "AI Chatbot",
+     "Cold Calling"
+    ],
+    "client": {
+     "language": "es",
+     "type": "hourly"
+    },
+    "flags": [],
+    "key": "freelancer:40880053"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate B2B cold calling and sales job post",
+     "LLM: No suspicious download or execution requests",
+     "LLM: No request for upfront fees or off-platform payment avoidance",
+     "LLM: Services to be sold are standard digital agency offerings"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   },
+   "match": {
+    "score": 0,
+    "skills_hit": [],
+    "avoid_hit": [
+     "sales",
+     "marketing"
+    ],
+    "budget_usd": 8.0,
+    "bids": 2,
+    "age_h": 3.0,
+    "lang": "en",
+    "final": 0,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40880051": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880051",
+    "title": "Sistema Web para Camión Volteo",
+    "url": "https://www.freelancer.com/projects/web-development/Sistema-Web-para-Cami-Volteo",
+    "description": "Necesito un sistema web, que funcione bien en el celular, para un camión volteo que transporta agregados (grava, arena, relleno) en República Dominicana. Lo usará solo el dueño.\n\nDebe incluir:\n\nCotizaciones según ubicación y kilómetros, con combustible al precio del día, peajes, chofer, dieta y ganancia. Con material incluido o solo flete.\nClientes y pedidos, con los viajes pendientes por llevar.\nAgenda de viajes en calendario.\nConduce de entrega en PDF, con firma y sello de la empresa, para enviar por WhatsApp.\nFacturas de las minas digitalizadas (subir foto y registrar los datos).\nGastos del camión y ventas por material.\nAlquiler del camión por kilómetro o por día.\nPosibilidad de agregar más camiones.\n\nNo necesita comprobantes fiscales. Diseño en amarillo, blanco y verde, parecido a la plantilla Loadwise (buildindex.dev).\n\nEn su propuesta indique: precio total, tiempo de entrega, costos mensuales (hosting, mapas u otros) y un sistema similar que haya hecho. Quiero recibir el código fuente y todos los accesos. Comunicación en español.",
+    "budget_min": 1500.0,
+    "budget_max": 3000.0,
+    "currency": "USD",
+    "posted_at": "2026-12-23T02:55:01+00:00",
+    "bids": 170,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "Graphic Design",
+     "Mobile App Development",
+     "HTML",
+     "Web Development",
+     "Database Management",
+     "API Development"
+    ],
+    "client": {
+     "language": "es",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880051"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate software development job posting for a dump truck management web system.",
+     "LLM: No suspicious requests such as downloading external installers, malware, upfront fees, or moving off-platform to avoid escrow.",
+     "LLM: Standard project requirements including pricing, timeline, and tech stack references."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 30,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 3000.0,
+    "bids": 170,
+    "age_h": 3.1,
+    "lang": "en",
+    "final": 30,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40880047": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880047",
+    "title": "Ini thumbnail buat Upwork Project Catalog kamu: Sekarang copy-paste ini persis ke Upwork > Project Catalog > Create Project:",
+    "url": "https://www.freelancer.com/projects/wordpress-plugin/Ini-thumbnail-buat-Upwork-Project",
+    "description": "*1. Project Title (max 70 karakter)*\nYou will get a custom WordPress dashboard plugin for projects & bids\n*2. Category*\nWeb, Mobile & Software Dev > Web Development > WordPress\nService: WordPress Plugin Development\n\n*3. Search Tags (pilih 5)*\n`WordPress Plugin`, `Custom Dashboard`, `PHP`, `MySQL`, `Project Management`\n\n*4. Project Description*\nStop managing your freelance projects and bids in messy spreadsheets.\n\nI will build a lightweight, private, and secure custom WordPress plugin dashboard inside your wp-admin. Log every opportunity, update its status, and see at a glance where each bid stands.\n\nWHAT YOU WILL GET:\n• Clean admin screen to add Project Title, Client Name, and Bid Amount\n• Status workflow: Draft, Submitted, Short-listed, Won, Lost with color-coded badges\n• Sort & filter by client, status, or value + instant search bar\n• Table & card view with totals: Total Bid Value, Wins vs Losses, Win Rate %\n• Role-based access - only users you choose can view or edit\n• CSV Export / Import for backup and bulk updates\n\nBUILT WITH BEST PRACTICES:\nCustom plugin (not a theme hack), custom database table for speed, nonces, capability checks, sanitization, and clean commented code. No page builders, no bloat.\n\nPerfect for freelancers, agencies, consultants, and small teams who want a private system without paying for expensive SaaS tools.\n\nMessage me before ordering and I will confirm your exact fields and workflow for free.\n*5. Pricing Tiers*\nTier\tName\tPrice\tDelivery\tIncludes\nStarter\tBasic Dashboard\t\\$150\t5 days\tCRUD, Status, Search, 1 revision\nStandard\tPro Dashboard\t\\$350\t7 days\tStarter + Filters, CSV, Role Access, 2 revisions\nAdvanced\tPremium + API\t\\$650\t14 days\tStandard + Charts, Email Reminders, REST API, 3 revisions\n*6. Requirements from Client (Questions)*\n1. What fields do you need besides Title, Client, and Amount?\n2. What statuses do you use in your workflow?\n3. Who should have access? Please list user roles.\n4. Do you have WordPress admin access ready for installation?\n\n*7. FAQ*\n- *Will it break when I update my theme?* No, it is a standalone custom plugin.\n- *Is my data private?* Yes, only logged-in users with permission can see it.\n- *Can you add custom fields later?* Yes, the code is built with hooks for easy expansion.",
+    "budget_min": 250.0,
+    "budget_max": 750.0,
+    "currency": "USD",
+    "posted_at": "2026-12-23T02:43:37+00:00",
+    "bids": 73,
+    "tags": [
+     "PHP",
+     "Project Management",
+     "WordPress",
+     "Freelance",
+     "MySQL",
+     "HTML",
+     "Software Development",
+     "Web Development"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880047"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate Upwork Project Catalog setup template",
+     "LLM: No scam indicators such as malware, upfront fees, or off-platform redirection"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   },
+   "match": {
+    "score": 65,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "dashboard",
+     "rest api"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 73,
+    "age_h": 3.3,
+    "lang": "en",
+    "final": 58,
+    "by": "features+llm",
+    "llm_fit": 50,
+    "why": "The freelancer knows PHP and MySQL and has built dashboards, but WordPress plugin development is not explicitly listed in their core skills.",
+    "risks": [
+     "Lacks direct experience with WordPress plugin hooks and architecture",
+     "WordPress ecosystem specifics might slow down delivery"
+    ],
+    "deliverable": "A custom WordPress dashboard plugin for managing projects and bids"
+   },
+   "draft": {
+    "status": "needs_human",
+    "proposal": "Menangani proyek dan mengelola data lewat spreadsheet yang berantakan sering membuat alur kerja lambat, terutama saat harus melacak transaksi atau interaksi penting secara real time. Saya bisa membantu membangun sistem yang terstruktur dan aman menggunakan teknologi yang tepat untuk kebutuhan Anda.\n\n1. Meninjau spesifikasi data dan kebutuhan alur kerja yang ingin Anda otomatisasi.\n2. Membangun backend yang bersih menggunakan FastAPI atau backend server yang aman.\n3. Menguji fungsionalitas sistem agar berjalan stabil tanpa kendala teknis.\n\nSaya bisa menyelesaikan ini dalam waktu 5 hari. Apakah Anda memiliki catatan khusus mengenai format data yang ingin diproses?",
+    "price_suggestion": "USD 250",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 125,
+      "fixes": [
+       "The job is in Indonesian and asks to create a WordPress plugin Upwork Catalog project, but the proposal is in English and applies to a WordPress job, which does",
+       "Remove claims about building custom WordPress plugins and databases, as they are not supported by the facts list.",
+       "Ensure the proposal matches the candidate's actual technical stack (Python, FastAPI, Telegram bots, analytics dashboards, AI)."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 133,
+      "fixes": [
+       "The proposal is in the wrong language (Job description is in Indonesian, proposal is in English, or vice versa).",
+       "Remove claims about WordPress plugin development and Upwork catalog setup as they are not supported by the facts list.",
+       "Replace generic text with specific references to the candidate's actual projects (Solana bot, analytics dashboard, MCP server, or voice AI receptionist)."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 94,
+      "fixes": [
+       "client wrote in English, write the proposal in English"
+      ]
+     }
+    ],
+    "open_fixes": [
+     "client wrote in English, write the proposal in English"
+    ]
+   }
+  },
+  "freelancer:40879927": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40879927",
+    "title": "Virtual Assistant – US AI Market Research",
+    "url": "https://www.freelancer.com/projects/project-management/Virtual-Assistant-Market-Research",
+    "description": "Virtual Assistant\nWe require a Virtual Assistant to undertake research relating to Artificial Intelligence (AI) in the USA.\n\nResponsibilities:\nInvestigate and analyse both established and new AI firms and organisations based in the USA.\nGather information relating to these firms.\nRecognise and analyse the range of services offered and potential areas of business.\nCompile information using Google Sheets and/or Excel.\n\nRequirements:\nEffective web searching ability.\nSome understanding of AI – advantageous.\nGood English.\nResponsible and thorough.\nSelf sufficient.\n\nComputer Specifications:\nA PC or Mac and/or laptop.\nMinimum 8GB (preferably 16GB) memory.\nEither Windows 10/11, Mac or Linux.\nInternet access.\nWeb-cam and microphone.\n\nNo coding skills are needed.\n\nTo Apply:\nPlease outline a brief personal summary, relevant experience, computer details, days available each week and the rate you would charge per hour.\n\nThis is a remote, part time and flexible position.",
+    "budget_min": 3000.0,
+    "budget_max": 5000.0,
+    "currency": "USD",
+    "posted_at": "2026-12-23T00:10:21+00:00",
+    "bids": 28,
+    "tags": [
+     "Project Management",
+     "Data Entry",
+     "Photoshop",
+     "Illustrator",
+     "Virtual Assistant",
+     "Customer Service",
+     "Time Management"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40879927"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 65,
+    "skills_hit": [
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 5000.0,
+    "bids": 28,
+    "age_h": 5.8,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job is for a non-technical Virtual Assistant doing manual market research, which underutilizes and misaligns with a full-stack developer's core programming skills.",
+    "risks": [
+     "Role is manual research/VA work rather than software development",
+     "High competition with 28 bids already",
+     "Low alignment with technical profile and portfolio"
+    ],
+    "deliverable": "Completed Google Sheets or Excel spreadsheets containing AI firm research data"
+   },
+   "draft": null
+  },
+  "freelancer:40880080": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880080",
+    "title": "Complete 9jaTok Social-Commerce Platform",
+    "url": "https://www.freelancer.com/projects/full-stack-development/Complete-jaTok-Social-Commerce-Platform",
+    "description": "# PROJECT: BUILD 9JATOK – NIGERIAN SOCIAL COMMERCE PLATFORM\n\nI'm looking for an experienced full-stack developer or professional software development team to design and develop a complete social-commerce platform called 9jaTok.\n\n## THE IDEA\n\n9jaTok is a Nigerian-focused platform combining three major experiences:\n\n1. A TikTok-style social media platform.\n2. An integrated multi-vendor e-commerce marketplace.\n3. An affiliate marketing ecosystem where users can earn commissions by promoting products.\n\nThe goal is to create a platform where Nigerians can watch videos, create content, discover products, shop, sell and earn money without leaving the platform.\n\n## DESIGN REFERENCE\n\nI have already created an initial visual prototype of 9jaTok using Lovable AI.\n\nI will provide the developer with a preview link to this existing interface.\n\n**The developer is allowed to build the entire platform from scratch. They do not need to continue my existing code.**\n\nHowever, they must use my existing prototype as the design and visual reference.\n\nI want the new website to retain:\n- The 9jaTok branding and wordmark.\n- The minimalist black-and-white aesthetic.\n- The existing marketplace layout.\n- The product card presentation.\n- The bottom navigation structure.\n- The general social media experience.\n- The clean, modern and premium appearance.\n\nThe developer can improve the design and user experience where necessary, but should not change the overall visual direction without approval.\n\n## REQUIRED FEATURES\n\n### 1. SOCIAL MEDIA\n- TikTok-style vertical video feed.\n- For You and Following feeds.\n- User registration and profiles.\n- Follow and unfollow.\n- Likes, comments and sharing.\n- Video uploading.\n- In-app video recording using device camera.\n- Front and rear camera switching.\n- Video editing and trimming.\n- Add text, captions, filters and licensed music.\n- Save videos as drafts.\n- Publish videos with hashtags.\n- Product tagging inside videos.\n\n### 2. MARKETPLACE\n- Multi-vendor marketplace.\n- Seller registration and onboarding.\n- Individual seller storefronts.\n- Product uploads and management.\n- Product categories.\n- Search and filtering.\n- Product variations and inventory.\n- Product reviews and ratings.\n- Shopping cart.\n- Checkout.\n- Order management.\n- Delivery tracking.\n\n### 3. AFFILIATE MARKETING\n- Affiliate registration.\n- Affiliate product catalogue.\n- Unique tracking links.\n- Product promotion through videos and external links.\n- Affiliate product tagging.\n- Click and conversion tracking.\n- Commission calculations.\n- Affiliate earnings dashboard.\n- Commission history.\n- Withdrawal requests to Nigerian bank accounts.\n\nUsers should not need to own inventory or purchase products before promoting them.\n\n### 4. PAYMENTS\n- Flutterwave integration.\n- Nigerian naira payments.\n- Secure payment verification.\n- Order confirmation.\n- Refund processing.\n- Seller settlements.\n- Affiliate commission accounting.\n\n### 5. ADMIN DASHBOARD\n- Manage users.\n- Manage sellers.\n- Manage affiliates.\n- Approve and manage products.\n- Moderate videos and comments.\n- Manage orders.\n- Manage commissions and withdrawals.\n- View sales and platform analytics.\n- Configure platform fees and settings.\n\n### 6. TECHNICAL REQUIREMENTS\n- Fully responsive website.\n- Mobile-first design.\n- Secure authentication.\n- Reliable backend and database.\n- Video storage and streaming infrastructure.\n- Secure payment processing.\n- Proper role-based access.\n- Database security.\n- Testing and bug fixing.\n- SEO and performance optimisation.\n- Deployment and documentation.\n\n## BUSINESS MODEL\n\n9jaTok will generate revenue through:\n- A 6% platform fee on eligible completed marketplace sales, subject to final commercial terms.\n- Potential promoted product placements.\n- Brand advertising and creator campaigns.\n- Future premium seller services.\n\nSellers can independently set affiliate commission rates for eligible products.\n\n## PROJECT EXPECTATIONS\n\nI want a complete, working platform, not a prototype o",
+    "budget_min": 30.0,
+    "budget_max": 250.0,
+    "currency": "USD",
+    "posted_at": "2026-12-23T03:45:02+00:00",
+    "bids": 130,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "Mobile App Development",
+     "eCommerce",
+     "HTML",
+     "Web Development",
+     "Full Stack Development",
+     "Video Streaming"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880080"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Detailed, legitimate software development project description for a social-commerce platform.",
+     "LLM: Mentions standard payment gateways like Flutterwave which are normal for the region.",
+     "LLM: No red flags such as malicious file downloads, off-platform escrow evasion, or fake upfront fees."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   },
+   "match": {
+    "score": 0,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [
+     "sales",
+     "marketing",
+     "affiliate"
+    ],
+    "budget_usd": 250.0,
+    "bids": 130,
+    "age_h": 2.2,
+    "lang": "en",
+    "final": 0,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "freelancer:40880171": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40880171",
+    "title": "Build System Domain Model",
+    "url": "https://www.freelancer.com/projects/software-development/Build-System-Domain-Model",
+    "description": "I need a sharp, analytical developer to create an accurate domain model for an existing system with many entities, services, and APIs. The work should cover all parts of the system equally, using the codebase, API contracts, technical documentation, and discussions with our developers to identify the real domain entities, relationships, responsibilities, and boundaries.\n\nYou will join daily calls with a small group of developers to review findings, clarify how the system works, and explain the model as it develops.\n\nThe final deliverables should include:\n- A clear domain model document\n- Editable entity-relationship and bounded-context diagrams\n- An entity catalog and glossary of domain terms\n- A documented list of inconsistencies, open questions, and your recommendations\n\nThe outcome should give both engineering and product teams one shared, practical understanding of the system and its domain.\n\nDuration: 1-2 Weeks\nPer Day: 8-10 hours",
+    "budget_min": 12500.0,
+    "budget_max": 37500.0,
+    "currency": "INR",
+    "posted_at": "2026-12-23T05:14:15+00:00",
+    "bids": 65,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "Software Architecture",
+     "MySQL",
+     "HTML",
+     "Software Development",
+     "Documentation",
+     "Technical Documentation"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40880171"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 55,
+    "skills_hit": [
+     "php",
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 65,
+    "age_h": 0.8,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires full-time daily calls and intense domain analysis for a low budget, and the freelancer's profile is more hands-on coding than abstract domain modeling architecture.",
+    "risks": [
+     "High time commitment (8-10 hours/day for daily syncs)",
+     "Low budget for the expected scope and meeting overhead",
+     "Domain modeling is outside the core hands-on building focus of the profile"
+    ],
+    "deliverable": "Domain model document, ER/bounded-context diagrams, entity catalog, and list of inconsistencies."
+   },
+   "draft": null
+  },
+  "freelancer:40879918": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "freelancer",
+    "id": "40879918",
+    "title": "Virtual PBX Text Management",
+    "url": "https://www.freelancer.com/projects/google-sheets/Virtual-PBX-Text-Management",
+    "description": "1. When a user presses a phone button, text blobs are removed from greeting text fields within Virtual PBX. (Real-Time).  \n\nText blobs will be consistently formatted with start and end brackets \"[ End: remove_code_id ]\", within the greeting text fields.\n\n2. When a user presses a phone button, he/she can advance (fast-forward) or go back (rewind) to the next text blob within a specific greeting field (partitioned by the same [ ] brackets noted above).\n\nRequirements:\n\nREMOVE\n- Identify text blob and appropriate remove code id within text blob brackets \"[ ]\"\n- Add remove code to Google Sheet 'Enter' page\n\nADVANCE/REWIND:\n- Identify text blob and appropriate remove code id within text blob brackets \"[ ]\"\n- ADVANCE: Temporarily 'hide' / suppress text up until the next bracketed blob within the greeting field so the voice reader goes directly to the appropriate next blob.\n- REWIND: Temporarily Hide entire greeting field text and replace it starting from the appropriate previous blob. \n* Instantly after ADVANCE or REWIND action is done and read-out is complete, restore entire greeting field text.\n\nIdeal Skills and Experience:\n- Familiarity with Virtual PBX and similar voip systems and API\n- Experience with Google Sheets integration\n- Strong coding skills to implement button functionality/\n\nDetails regarding DTMF phone button press data retrieval:\n\nUser’s ’Remove’, ‘Remove Previous’ and ‘Select’ options can be retrieved via VPBx API.\nAPI: https://developer.virtualpbx.com/pivot. Find on “DTMF” and you’ll find instructions for retrieving data from that field (“Digits”).\n\nNote: Webhooks are also an option for data transfer (please confirm security if using this method).: https://developer.virtualpbx.com/Webhooks-a8bfbe0c04ad4993a231488e3dd2f0f2\n",
+    "budget_min": 250.0,
+    "budget_max": 750.0,
+    "currency": "USD",
+    "posted_at": "2026-12-23T00:12:39+00:00",
+    "bids": 259,
+    "tags": [
+     "JavaScript",
+     "Python",
+     "Software Development",
+     "Coding",
+     "Web Development",
+     "API",
+     "Google Sheets",
+     "Automation"
+    ],
+    "client": {
+     "language": "en",
+     "type": "fixed"
+    },
+    "flags": [],
+    "key": "freelancer:40879918"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 50,
+    "skills_hit": [
+     "python",
+     "javascript",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 259,
+    "age_h": 5.8,
+    "lang": "en",
+    "final": 50,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "superteam:6506004c-0442-4233-8af1-cf5e26919d71": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "superteam",
+    "id": "6506004c-0442-4233-8af1-cf5e26919d71",
+    "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
+    "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
+    "description": "Bounty by MultiHopper, deadline 2027-01-11T21:59:59.000Z.",
+    "budget_min": 5000,
+    "budget_max": 5000,
+    "currency": "USDC",
+    "posted_at": "",
+    "bids": 117,
+    "tags": [
+     "bounty"
+    ],
+    "client": {
+     "name": "MultiHopper",
+     "verified": false,
+     "deadline": "2027-01-11T21:59:59.000Z",
+     "region": null
+    },
+    "flags": [
+     "human_only"
+    ],
+    "key": "superteam:6506004c-0442-4233-8af1-cf5e26919d71"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [
+     "listing does not accept AI-agent submissions: a human must write and submit"
+    ],
+    "by": "rules"
+   },
+   "match": {
+    "score": 25,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 5000,
+    "bids": 117,
+    "age_h": null,
+    "lang": "en",
+    "final": 25,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "superteam:591423c3-bb3e-4f91-8ff0-69f163038ede": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "superteam",
+    "id": "591423c3-bb3e-4f91-8ff0-69f163038ede",
+    "title": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards",
+    "url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
+    "description": "Bounty by OOBE Protocol, deadline 2026-12-24T22:59:59.000Z.",
+    "budget_min": 500,
+    "budget_max": 500,
+    "currency": "USDC",
+    "posted_at": "",
+    "bids": 55,
+    "tags": [
+     "bounty"
+    ],
+    "client": {
+     "name": "OOBE Protocol",
+     "verified": false,
+     "deadline": "2026-12-24T22:59:59.000Z",
+     "region": null
+    },
+    "flags": [
+     "human_only"
+    ],
+    "key": "superteam:591423c3-bb3e-4f91-8ff0-69f163038ede"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [
+     "listing does not accept AI-agent submissions: a human must write and submit"
+    ],
+    "by": "rules"
+   },
+   "match": {
+    "score": 55,
+    "skills_hit": [
+     "solana"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 500,
+    "bids": 55,
+    "age_h": null,
+    "lang": "en",
+    "final": 58,
+    "by": "features+llm",
+    "llm_fit": 60,
+    "why": "The project involves building an autonomous agent on Solana, aligning with your Python, Solana, and AI agent skills, but high competition and a fixed $500 reward make it a speculative bounty.",
+    "risks": [
+     "High competition with 55+ bids already",
+     "Bounty model offers no guaranteed payment unless winning",
+     "Vague scope for agent autonomy requirements"
+    ],
+    "deliverable": "Autonomous capital agent repository on GitHub with instructions to run and integrate with OOBE Protocol"
+   },
+   "draft": {
+    "status": "ready",
+    "proposal": "It sounds like you need an autonomous agent on Solana that can handle capital efficiently to compete for the OOBE Protocol rewards. I can help you build this by setting up the right tracking and execution logic.\n\nHere is how I plan to approach your bounty:\n1. Analyze the token metrics needed for the agent, using my experience building a Telegram bot that checks Solana token liquidity, holders, and risk flags.\n2. Set up the logic for evaluating swaps and transactions securely, similar to the MCP server I built that checks swaps before they are signed.\n3. Integrate performance tracking to monitor survival and success rates over specific timeframes, drawing from my work on a launchpad analytics dashboard.\n4. Test the agent thoroughly against the bounty criteria before the deadline.\n\nI can complete this within the timeline leading up to December 24, 2026. What specific risk flags or criteria should the agent prioritize first?",
+    "price_suggestion": "500 USDC",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 154,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  "devpost:31886": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "devpost",
+    "id": "31886",
+    "title": "Build with AI - PICO Space Program",
+    "url": "https://pico-space-program.devpost.com/",
+    "description": "Online hackathon. Themes: AR/VR, Machine Learning/AI, Web. Submission period: Nov 18, 2026 - Feb 01, 2027.",
+    "budget_min": 66000.0,
+    "budget_max": 66000.0,
+    "currency": "USD",
+    "posted_at": "",
+    "bids": 1828,
+    "tags": [
+     "AR/VR",
+     "Machine Learning/AI",
+     "Web"
+    ],
+    "client": {
+     "name": "XR Bootcamp",
+     "period": "Nov 18, 2026 - Feb 01, 2027",
+     "eligibility": ""
+    },
+    "flags": [],
+    "key": "devpost:31886"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 25,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 66000.0,
+    "bids": 1828,
+    "age_h": null,
+    "lang": "en",
+    "final": 25,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "devpost:32071": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "devpost",
+    "id": "32071",
+    "title": "AWS Partnerships re:Imagined - Agents and Automations Hackathon",
+    "url": "https://awspartnerautomation.devpost.com/",
+    "description": "Online hackathon. Themes: Machine Learning/AI, Enterprise, Productivity. Submission period: Nov 18, 2026 - Jan 20, 2027.",
+    "budget_min": 40000.0,
+    "budget_max": 40000.0,
+    "currency": "USD",
+    "posted_at": "",
+    "bids": 217,
+    "tags": [
+     "Machine Learning/AI",
+     "Enterprise",
+     "Productivity"
+    ],
+    "client": {
+     "name": "Amazon",
+     "period": "Nov 18, 2026 - Jan 20, 2027",
+     "eligibility": "AWS Partner employees with active APN membership"
+    },
+    "flags": [],
+    "key": "devpost:32071"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 25,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 40000.0,
+    "bids": 217,
+    "age_h": null,
+    "lang": "en",
+    "final": 25,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "devpost:31893": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "devpost",
+    "id": "31893",
+    "title": "Twilio Voice AI Hackathon",
+    "url": "https://twilio.devpost.com/",
+    "description": "Online hackathon. Themes: Machine Learning/AI, Communication, Voice skills. Submission period: Dec 01, 2026 - Jan 25, 2027.",
+    "budget_min": 30000.0,
+    "budget_max": 30000.0,
+    "currency": "USD",
+    "posted_at": "",
+    "bids": 7127,
+    "tags": [
+     "Machine Learning/AI",
+     "Communication",
+     "Voice skills"
+    ],
+    "client": {
+     "name": "Twilio",
+     "period": "Dec 01, 2026 - Jan 25, 2027",
+     "eligibility": ""
+    },
+    "flags": [],
+    "key": "devpost:31893"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 25,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 30000.0,
+    "bids": 7127,
+    "age_h": null,
+    "lang": "en",
+    "final": 25,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "devpost:31571": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "devpost",
+    "id": "31571",
+    "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+    "url": "https://cloud9.devpost.com/",
+    "description": "Online hackathon. Themes: Databases, Gaming, Machine Learning/AI. Submission period: Nov 17, 2026 - Jan 12, 2027.",
+    "budget_min": 25000.0,
+    "budget_max": 25000.0,
+    "currency": "USD",
+    "posted_at": "",
+    "bids": 5231,
+    "tags": [
+     "Databases",
+     "Gaming",
+     "Machine Learning/AI"
+    ],
+    "client": {
+     "name": "Cloud9",
+     "period": "Nov 17, 2026 - Jan 12, 2027",
+     "eligibility": ""
+    },
+    "flags": [],
+    "key": "devpost:31571"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 25,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 25000.0,
+    "bids": 5231,
+    "age_h": null,
+    "lang": "en",
+    "final": 25,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "devpost:32231": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "devpost",
+    "id": "32231",
+    "title": "Zyrelyx Global AI Hackathon",
+    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+    "description": "Online hackathon. Themes: Machine Learning/AI, Open Ended, Web. Submission period: Dec 01 - 31, 2026.",
+    "budget_min": 15000.0,
+    "budget_max": 15000.0,
+    "currency": "USD",
+    "posted_at": "",
+    "bids": 1303,
+    "tags": [
+     "Machine Learning/AI",
+     "Open Ended",
+     "Web"
+    ],
+    "client": {
+     "name": "Zyrelyx",
+     "period": "Dec 01 - 31, 2026",
+     "eligibility": ""
+    },
+    "flags": [],
+    "key": "devpost:32231"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 25,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 15000.0,
+    "bids": 1303,
+    "age_h": null,
+    "lang": "en",
+    "final": 25,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "devpost:32026": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "devpost",
+    "id": "32026",
+    "title": "Open Agentic Web Challenge",
+    "url": "https://cognizant-agenticweb.devpost.com/",
+    "description": "Online hackathon. Themes: Machine Learning/AI, Web, Social Good. Submission period: Nov 11, 2026 - Jan 11, 2027.",
+    "budget_min": 10000.0,
+    "budget_max": 10000.0,
+    "currency": "USD",
+    "posted_at": "",
+    "bids": 8216,
+    "tags": [
+     "Machine Learning/AI",
+     "Web",
+     "Social Good"
+    ],
+    "client": {
+     "name": "Cognizant",
+     "period": "Nov 11, 2026 - Jan 11, 2027",
+     "eligibility": ""
+    },
+    "flags": [],
+    "key": "devpost:32026"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 25,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 10000.0,
+    "bids": 8216,
+    "age_h": null,
+    "lang": "en",
+    "final": 25,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "devpost:31972": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "devpost",
+    "id": "31972",
+    "title": "SLAY HACKS",
+    "url": "https://slayy-hacks.devpost.com/",
+    "description": "Online hackathon. Themes: Beginner Friendly, Open Ended, Machine Learning/AI. Submission period: Nov 07 - Dec 25, 2026.",
+    "budget_min": 4500.0,
+    "budget_max": 4500.0,
+    "currency": "USD",
+    "posted_at": "",
+    "bids": 1760,
+    "tags": [
+     "Beginner Friendly",
+     "Open Ended",
+     "Machine Learning/AI"
+    ],
+    "client": {
+     "name": "cite & slayy",
+     "period": "Nov 07 - Dec 25, 2026",
+     "eligibility": ""
+    },
+    "flags": [],
+    "key": "devpost:31972"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 4500.0,
+    "bids": 1760,
+    "age_h": null,
+    "lang": "en",
+    "final": 45,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "devpost:31873": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "devpost",
+    "id": "31873",
+    "title": "HackOut! 2027",
+    "url": "https://hackout-branchout.devpost.com/",
+    "description": "Online hackathon. Themes: Quantum, Beginner Friendly, Social Good. Submission period: Nov 03, 2026 - Feb 01, 2027.",
+    "budget_min": 3000.0,
+    "budget_max": 3000.0,
+    "currency": "USD",
+    "posted_at": "",
+    "bids": 433,
+    "tags": [
+     "Quantum",
+     "Beginner Friendly",
+     "Social Good"
+    ],
+    "client": {
+     "name": "BranchOut!",
+     "period": "Nov 03, 2026 - Feb 01, 2027",
+     "eligibility": ""
+    },
+    "flags": [],
+    "key": "devpost:31873"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 3000.0,
+    "bids": 433,
+    "age_h": null,
+    "lang": "en",
+    "final": 45,
+    "by": "features"
+   },
+   "draft": null
+  },
+  "devpost:31787": {
+   "first_seen": "2026-12-23T05:59:05.350531+00:00",
+   "job": {
+    "source": "devpost",
+    "id": "31787",
+    "title": "GenHacks",
+    "url": "https://genhacks-open.devpost.com/",
+    "description": "Online hackathon. Themes: Beginner Friendly, IoT, Machine Learning/AI. Submission period: Nov 01 - Dec 26, 2026.",
+    "budget_min": 1050.0,
+    "budget_max": 1050.0,
+    "currency": "$CAD",
+    "posted_at": "",
+    "bids": 1909,
+    "tags": [
+     "Beginner Friendly",
+     "IoT",
+     "Machine Learning/AI"
+    ],
+    "client": {
+     "name": "Shail & Sharaf",
+     "period": "Nov 01 - Dec 26, 2026",
+     "eligibility": ""
+    },
+    "flags": [],
+    "key": "devpost:31787"
+   },
+   "guard": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   },
+   "match": {
+    "score": 49,
+    "skills_hit": [
+     "iot"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 756.0,
+    "bids": 1909,
+    "age_h": null,
+    "lang": "en",
+    "final": 49,
+    "by": "features"
+   },
+   "draft": null
   }
  },
- "updated": "2026-12-22T23:14:27.925689+00:00"
+ "updated": "2026-12-23T05:59:05.350531+00:00"
 }
