@@ -138,7 +138,7 @@ Tools: `check_post(text)` and `check_thread(messages)`.
 
 ## How to test and run
 
-No key is needed for the tests or for a rules-only run.
+No key is needed for the tests or for a rules-only run. The variables the code reads are listed in [`.env.example`](.env.example).
 
 ```bash
 pip install -r requirements.txt pytest uvicorn
