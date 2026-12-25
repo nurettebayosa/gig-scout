@@ -1,0 +1,666 @@
+{
+ "summary": {
+  "run_at": "2026-12-25T05:58:36.539065+00:00",
+  "duration_s": 193.2,
+  "fetched": 167,
+  "new": 10,
+  "blocked": 1,
+  "misfit": 0,
+  "llm_calls": 36,
+  "llm_tokens": 30405,
+  "drafts": 4,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 92
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 7
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 3.97,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 3969,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.79,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5791,
+   "data": {
+    "ok": true,
+    "jobs": 92
+   }
+  },
+  {
+   "t": 5.79,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5791,
+   "data": {
+    "ok": true,
+    "jobs": 7
+   }
+  },
+  {
+   "t": 5.79,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5791,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.79,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 167,
+    "new": 10
+   }
+  },
+  {
+   "t": 5.8,
+   "agent": "guard",
+   "subject": "freelancer:40882653",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 10.23,
+   "agent": "guard",
+   "subject": "freelancer:40882583",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard freelance task involving reverse engineering an Excel spreadsheet into Python or a new spreadsheet",
+     "LLM: No requests for malware execution, upfront fees, account rentals, or wallet connections",
+     "LLM: Client shares an existing reference file to analyze stock screening logic for Indian markets"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 11.6,
+   "agent": "guard",
+   "subject": "freelancer:40882588",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Detailed, professional job description for an AI and business process automation architect.",
+     "LLM: Focuses on legitimate business operations, workflow optimization, and standard tools like Airtable, Make.com, and APIs.",
+     "LLM: No red flags such as requests to download untrusted executables, pay fees, or move off-platform prematurely."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 11.6,
+   "agent": "guard",
+   "subject": "freelancer:40882724",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "buys fake reviews"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 13.18,
+   "agent": "guard",
+   "subject": "freelancer:40882617",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard freelance web development job post for a classified ads platform",
+     "LLM: Clear scope including standard payment integrations like Stripe and Mollie",
+     "LLM: Mentions third-party ID verification as a feature of the product being built, not as a requirement for the freelancer",
+     "LLM: No red flags such as requests to run untrusted binaries, pay upfront fees, or move off-platform"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 16.59,
+   "agent": "guard",
+   "subject": "freelancer:40882753",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate freelance UI/UX design project for a web application.",
+     "LLM: Client explains the product, scope, and technical context clearly without any scam indicators.",
+     "LLM: No requests for malware execution, upfront payments, off-platform communication evasion, or sensitive credential harvesting."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 18.28,
+   "agent": "guard",
+   "subject": "freelancer:40882595",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard WordPress and WooCommerce e-commerce development project",
+     "LLM: Clear scope with defined milestones and requirements",
+     "LLM: No red flags such as malware downloads, fake payments, or off-platform redirection demands"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 25.2,
+   "agent": "guard",
+   "subject": "freelancer:40882590",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard technical request for local Android live streaming to a web page",
+     "LLM: No malicious indicators like downloading external installers or off-platform payment requests"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 25.2,
+   "agent": "guard",
+   "subject": "freelancer:40882546",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 28.91,
+   "agent": "guard",
+   "subject": "freelancer:40882691",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate job post for a mobile application VAPT security audit",
+     "LLM: Clear scope of work involving standard penetration testing methodologies and OWASP standards",
+     "LLM: No red flags such as malware delivery requests, upfront fees, wallet draining, or off-platform payment evasion"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 29.75,
+   "agent": "matcher",
+   "subject": "freelancer:40882653",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "python",
+     "php",
+     "mysql",
+     "react"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 45,
+    "age_h": 2.9,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires verbal communication in Hindi or Marathi, which the freelancer does not speak, and the budget is extremely low.",
+    "risks": [
+     "Language barrier (requires Hindi or Marathi phone communication)",
+     "Extremely low budget for VPS configuration and deployment guidance"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 35.33,
+   "agent": "matcher",
+   "subject": "freelancer:40882583",
+   "ms": null,
+   "data": {
+    "score": 75,
+    "skills_hit": [
+     "python",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 51,
+    "age_h": 4.9,
+    "lang": "en",
+    "final": 80,
+    "by": "features+llm",
+    "llm_fit": 85,
+    "why": "The freelancer has strong Python, Excel, and data processing skills to reverse engineer the spreadsheet into a script or sheet.",
+    "risks": [
+     "Accessing reliable real-time Indian stock market data via free APIs (NSE/BSE) can be notoriously tricky.",
+     "Budget is low for a complex financial modeling reverse engineering task."
+    ],
+    "deliverable": "A Python script or Google Sheet replicating the stock screener logic with clear documentation."
+   }
+  },
+  {
+   "t": 36.21,
+   "agent": "matcher",
+   "subject": "freelancer:40882588",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "python",
+     "php",
+     "javascript",
+     "automation",
+     "ai agent"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 168,
+    "age_h": 5.4,
+    "lang": "en",
+    "final": 58,
+    "by": "features+llm",
+    "llm_fit": 65,
+    "why": "The candidate has strong Python, API, and AI agent skills matching the technical requirements, but lacks formal business process consulting experience and specific tools like Make.com or Airtable.",
+    "risks": [
+     "High competition with 168 bids already",
+     "Lacks specific experience in enterprise workflow platforms like Make.com or Airtable",
+     "Vague initial budget range for senior consulting scope"
+    ],
+    "deliverable": "Automated workflow integrations, AI agents, and system architecture documentation."
+   }
+  },
+  {
+   "t": 38.14,
+   "agent": "matcher",
+   "subject": "freelancer:40882546",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "javascript",
+     "rest api"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 199,
+    "age_h": 6.9,
+    "lang": "en",
+    "final": 68,
+    "by": "features+llm",
+    "llm_fit": 85,
+    "why": "The job matches the freelancer's full-stack skill set and experience level, fitting within the requested hourly rate.",
+    "risks": [
+     "High competition with nearly 200 bids already submitted",
+     "Vague scope of responsibilities"
+    ],
+    "deliverable": "Web application features, bug fixes, and maintenance code"
+   }
+  },
+  {
+   "t": 39.6,
+   "agent": "matcher",
+   "subject": "freelancer:40882691",
+   "ms": null,
+   "data": {
+    "score": 49,
+    "skills_hit": [
+     "dashboard",
+     "owasp"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 14.79,
+    "bids": 24,
+    "age_h": 1.9,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires a dedicated mobile app VAPT and cybersecurity expert with formal audit experience and certifications, whereas the freelancer is a full-stack developer with only peripheral security knowledge.",
+    "risks": [
+     "Lack of professional mobile penetration testing certifications (OSCP, CEH, etc.)",
+     "Extremely low budget for a comprehensive multi-platform security audit",
+     "Requires specialized expertise in iOS/Android reverse engineering and cloud server security auditing"
+    ],
+    "deliverable": "Comprehensive VAPT report with severity ratings, proof of concepts, and remediation steps"
+   }
+  },
+  {
+   "t": 42.4,
+   "agent": "matcher",
+   "subject": "freelancer:40882590",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 30.0,
+    "bids": 66,
+    "age_h": 5.2,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget is extremely low for a custom Android and web streaming solution, and the project requires specific Android app development which is not in the core profile.",
+    "risks": [
+     "Extremely low budget ($10-$30)",
+     "Requires Android app development / mobile client configuration",
+     "High competition (66 bids)"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 59.94,
+   "agent": "matcher",
+   "subject": "freelancer:40882617",
+   "ms": null,
+   "data": {
+    "score": 25,
+    "skills_hit": [
+     "php",
+     "telegram bot",
+     "dashboard"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 5000.0,
+    "bids": 195,
+    "age_h": 3.9,
+    "lang": "en",
+    "final": 55,
+    "by": "features+llm",
+    "llm_fit": 85,
+    "why": "The project aligns well with the freelancer's full-stack expertise (Laravel/React), payment gateway integration capabilities, and Telegram bot experience, though the scope is broad for a single developer.",
+    "risks": [
+     "Heavy scope for a two-month timeline with 195 competing bids",
+     "Complex third-party ID verification and Stripe/Mollie European payment integrations"
+    ],
+    "deliverable": "Functional, mobile-responsive classified ads platform with payment processing, moderation dashboard, and Telegram bot integration."
+   }
+  },
+  {
+   "t": 63.46,
+   "agent": "matcher",
+   "subject": "freelancer:40882753",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 141,
+    "age_h": 0.5,
+    "lang": "en",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job is strictly for UI/UX design, whereas the profile is focused on full-stack development, backend, and data tools.",
+    "risks": [
+     "Role requires UI/UX design expertise rather than full-stack development",
+     "High competition with 141 existing bids"
+    ],
+    "deliverable": "UI/UX design screens and visual layout for the property records web application"
+   }
+  },
+  {
+   "t": 70.23,
+   "agent": "matcher",
+   "subject": "freelancer:40882595",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [
+     "dashboard"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 59.17,
+    "bids": 70,
+    "age_h": 5.1,
+    "lang": "en",
+    "final": 10,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a WordPress and WooCommerce expert, whereas the freelancer's stack is focused on Python, Laravel, and React without WordPress experience.",
+    "risks": [
+     "Extremely low budget for a comprehensive e-commerce build",
+     "Requires a CMS/Platform (WordPress) outside of the freelancer's stated tech stack",
+     "High competition with 70+ bids already placed"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 91.94,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40882583",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "150 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 128,
+      "fixes": [
+       "Remove unverified claims about replicating complex financial formulas without relevant stock market or spreadsheet reverse-engineering experience in facts.",
+       "Address the requirement to review the attached spreadsheet before bidding rather than asking for it in the proposal.",
+       "Include relevant Python or data processing experience from the fact list."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 159,
+      "fixes": [
+       "Remove reference to token survival metrics and crypto launchpad dashboard as it is irrelevant to Indian stock market screening.",
+       "Address the client's request to review the Excel file and decode columns before selection instead of just proposing it as a step.",
+       "Remove AI-sounding phrasing like 'It sounds like you need to reverse engineer...'"
+      ]
+     },
+     {
+      "round": 2,
+      "words": 151,
+      "fixes": [
+       "Remove claims about reviewing the attached file structure since none of the facts mention Indian stock market spreadsheets.",
+       "Remove AI-sounding phrasing and generic restructuring of the client's own prompt.",
+       "Incorporate actual relevant facts such as experience building dashboards and handling complex data logic."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove claims about reviewing the attached file structure since none of the facts mention Indian stock market spreadsheets.",
+     "Remove AI-sounding phrasing and generic restructuring of the client's own prompt.",
+     "Incorporate actual relevant facts such as experience building dashboards and handling complex data logic."
+    ]
+   }
+  },
+  {
+   "t": 139.07,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40882546",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "20.0 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 133,
+      "fixes": [
+       "Remove generic opening text that could fit any job",
+       "Replace vague technical steps with concrete examples from the facts list, such as past web app or API experience",
+       "Tailor the proposal to specifically mention how background in building analytics dashboards or backend tools fits web application development"
+      ]
+     },
+     {
+      "round": 1,
+      "words": 133,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 167.77,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40882588",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "20.0 USD per hour",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 149,
+      "fixes": [
+       "Remove the claim about completing the setup within two weeks, as it is not supported by the facts.",
+       "Remove the general claim about being a reliable technical partner to audit administrative bottlenecks, as it sounds generic and AI-driven.",
+       "Align the proposal tone more directly with the specific requirements of the AI Automation Architect role using concrete project experience."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 153,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 192.83,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40882617",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "4500 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 141,
+      "fixes": [
+       "Remove the irrelevant comparison to the Solana token Telegram bot as it does not match classified ads platform notifications.",
+       "Add a concrete technical stack plan matching the project needs instead of generic phrasing."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 142,
+      "fixes": [
+       "Remove claims about building an international classified ads platform, as it contradicts the facts list.",
+       "Remove mention of using FastAPI and PostgreSQL since they are not in the facts list.",
+       "Remove claims about integrating Stripe, Mollie, GDPR compliance, and ID verification, as there is no experience with these in the facts list.",
+       "Remove generic timeline and project management text that fits any job."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 127,
+      "fixes": [
+       "Remove the irrelevant comparison to the Solana token monitoring bot since it does not match a classified ads platform.",
+       "Add a concrete implementation plan addressing Stripe/Mollie payments, VAT invoicing, and third-party ID verification.",
+       "Remove AI-sounding or generic phrasing.",
+       "Ensure the proposal directly addresses the classified ads scope instead of sounding like generic template text."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove the irrelevant comparison to the Solana token monitoring bot since it does not match a classified ads platform.",
+     "Add a concrete implementation plan addressing Stripe/Mollie payments, VAT invoicing, and third-party ID verification.",
+     "Remove AI-sounding or generic phrasing.",
+     "Ensure the proposal directly addresses the classified ads scope instead of sounding like generic template text."
+    ]
+   }
+  }
+ ]
+}
