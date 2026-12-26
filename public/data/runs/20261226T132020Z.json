@@ -1,0 +1,915 @@
+{
+ "summary": {
+  "run_at": "2026-12-26T13:20:20.943459+00:00",
+  "duration_s": 152.3,
+  "fetched": 162,
+  "new": 21,
+  "blocked": 1,
+  "misfit": 1,
+  "llm_calls": 35,
+  "llm_tokens": 24469,
+  "drafts": 4,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 87
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 7
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.35,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4351,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.14,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5137,
+   "data": {
+    "ok": true,
+    "jobs": 87
+   }
+  },
+  {
+   "t": 5.14,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5137,
+   "data": {
+    "ok": true,
+    "jobs": 7
+   }
+  },
+  {
+   "t": 5.14,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5134,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.14,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 162,
+    "new": 21
+   }
+  },
+  {
+   "t": 5.15,
+   "agent": "guard",
+   "subject": "projects.co.id:8a6d1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.15,
+   "agent": "guard",
+   "subject": "projects.co.id:c06a1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.15,
+   "agent": "guard",
+   "subject": "projects.co.id:a86a1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.15,
+   "agent": "guard",
+   "subject": "freelancer:40884107",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.15,
+   "agent": "guard",
+   "subject": "freelancer:40884009",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.15,
+   "agent": "guard",
+   "subject": "freelancer:40614844",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.15,
+   "agent": "guard",
+   "subject": "freelancer:40883952",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.15,
+   "agent": "guard",
+   "subject": "freelancer:40884158",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 15.59,
+   "agent": "guard",
+   "subject": "freelancer:40884015",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate request for a Telegram customer service bot.",
+     "LLM: No suspicious download links, external chat redirection, or malware vectors mentioned.",
+     "LLM: Clear project scope involving building a standard software product."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 16.27,
+   "agent": "guard",
+   "subject": "freelancer:40883993",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard business integration job for WhatsApp and AI sales agent",
+     "LLM: No requests to run untrusted code or download suspicious installers",
+     "LLM: Communication remains on-platform to discuss technical stack and timeline",
+     "LLM: No upfront fees, KYC requests, or credential phishing"
+    ],
+    "misfit": [
+     "sales or marketing role"
+    ],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 19.99,
+   "agent": "guard",
+   "subject": "freelancer:40884304",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard e-commerce development project request",
+     "LLM: No suspicious links, file downloads, or malware vectors",
+     "LLM: No requests for off-platform communication, fees, or account manipulation"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 20.0,
+   "agent": "guard",
+   "subject": "freelancer:40884198",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.61,
+   "agent": "guard",
+   "subject": "freelancer:40884199",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate job post for Android app development and Google Play publishing",
+     "LLM: No requests for upfront downloads of untrusted binaries, malware, or running custom installers",
+     "LLM: No scam indicators such as pay-to-apply fees, off-platform communication demands, or seed phrase requests"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 20.61,
+   "agent": "guard",
+   "subject": "freelancer:40884012",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.61,
+   "agent": "guard",
+   "subject": "freelancer:40883961",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.61,
+   "agent": "guard",
+   "subject": "freelancer:40883953",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 29.53,
+   "agent": "guard",
+   "subject": "freelancer:40884271",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 2,
+    "reasons": [
+     "commission-only, no guaranteed pay",
+     "LLM: Legitimate job posting looking for a B2B sales broker to sell an existing platform.",
+     "LLM: Commission-based compensation explicitly handled through the platform.",
+     "LLM: No suspicious requests for upfront fees, malware execution, wallet connections, or off-platform communication."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 30.21,
+   "agent": "guard",
+   "subject": "freelancer:40884171",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate web development project request for a cashback shopping website.",
+     "LLM: No suspicious download links, executable files, or requests to run untrusted code.",
+     "LLM: No attempts to move communication off-platform or requests for sensitive financial information like wallet seed phrases."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 30.21,
+   "agent": "guard",
+   "subject": "freelancer:40884138",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 30.21,
+   "agent": "guard",
+   "subject": "freelancer:40884275",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 30.21,
+   "agent": "guard",
+   "subject": "freelancer:40884237",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 31.33,
+   "agent": "matcher",
+   "subject": "freelancer:40884107",
+   "ms": null,
+   "data": {
+    "score": 80,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 9,
+    "age_h": 3.7,
+    "lang": "en",
+    "final": 40,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires advanced theoretical astrophysics modeling, quantum mechanics, and relativity, which are completely outside the freelancer's software development and data tool profile.",
+    "risks": [
+     "Requires domain expertise in theoretical physics and astrophysics",
+     "Extremely low budget for complex scientific modeling and a 15-20 page report",
+     "Vague scope with unspecified physical phenomena"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 43.56,
+   "agent": "matcher",
+   "subject": "freelancer:40883952",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "laravel",
+     "php",
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 116,
+    "age_h": 6.4,
+    "lang": "en",
+    "final": 78,
+    "by": "features+llm",
+    "llm_fit": 90,
+    "why": "The freelancer lists strong Laravel and PHP skills with experience in deployment, making them well-suited to debug and recover a broken Laravel website.",
+    "risks": [
+     "High competition with 116 bids already placed",
+     "Very low budget limit (~$148 max)"
+    ],
+    "deliverable": "A fully recovered and operational Laravel website with errors resolved and deployment fixed."
+   }
+  },
+  {
+   "t": 47.99,
+   "agent": "matcher",
+   "subject": "freelancer:40884199",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "javascript",
+     "dashboard",
+     "rest api"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 72,
+    "age_h": 2.3,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires native Android app development using Java or Kotlin and Android Studio, which are outside the freelancer's core skill set.",
+    "risks": [
+     "Requires native Android development (Java/Kotlin) and Play Console publishing experience",
+     "High competition with 72 existing bids",
+     "Low budget for a full mobile app development and publishing lifecycle"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 51.69,
+   "agent": "matcher",
+   "subject": "freelancer:40884138",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [
+     "dashboard",
+     "data processing",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 14.79,
+    "bids": 33,
+    "age_h": 2.9,
+    "lang": "en",
+    "final": 75,
+    "by": "features+llm",
+    "llm_fit": 90,
+    "why": "The job requires standard Excel data cleaning and consolidation, which matches the freelancer's Excel and data processing skills, though the budget is very low.",
+    "risks": [
+     "Extremely low budget for the scope of work",
+     "High competition with 33 existing bids"
+    ],
+    "deliverable": "A finalized, clean, and consolidated Excel file ready for reporting."
+   }
+  },
+  {
+   "t": 55.08,
+   "agent": "matcher",
+   "subject": "projects.co.id:8a6d1d",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 46.01,
+    "bids": 30,
+    "age_h": 4.9,
+    "lang": "id",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires graphic design skills for e-commerce feeds and banners (Canva/Photoshop), which is completely outside the freelancer's software development and technical profile.",
+    "risks": [
+     "Mismatch in core skills (graphic design vs. full-stack development)",
+     "Extremely crowded bidding (30 bids already)"
+    ],
+    "deliverable": "Not applicable"
+   }
+  },
+  {
+   "t": 55.75,
+   "agent": "matcher",
+   "subject": "projects.co.id:a86a1d",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 18.4,
+    "bids": 3,
+    "age_h": 371.1,
+    "lang": "id",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires buying or acquiring an already monetized Facebook page, which does not match any of the freelancer's software development, bot-building, or data tool skills.",
+    "risks": [
+     "Job is an asset acquisition request, not a freelance development task",
+     "Extremely low budget",
+     "Completely outside of profile scope"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 60.12,
+   "agent": "matcher",
+   "subject": "freelancer:40884171",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 72,
+    "age_h": 2.6,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget of ~$148 is severely underpriced for a full cashback platform with user tracking and admin panels, and high competition (72 bids) makes it a poor use of time.",
+    "risks": [
+     "Extremely low budget for a complex multi-user platform with affiliate tracking logic",
+     "High competition with 72 bids already placed",
+     "Integration with affiliate networks and complex payout logic is underscoped"
+    ],
+    "deliverable": "A basic prototype of a cashback shopping website with user and admin dashboards"
+   }
+  },
+  {
+   "t": 67.63,
+   "agent": "matcher",
+   "subject": "freelancer:40884275",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 50,
+    "age_h": 1.0,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires specialized research and OSINT on Israeli GDS and flight ticketing consolidators, which falls outside the freelancer's core technical development and data tooling profile.",
+    "risks": [
+     "High competition with 50 existing bids",
+     "Requires niche knowledge of the Israeli travel and GDS market",
+     "Scope is vague and research-oriented rather than development-focused"
+    ],
+    "deliverable": "A research report detailing flight APIs, host agencies, and competitor analysis."
+   }
+  },
+  {
+   "t": 73.82,
+   "agent": "matcher",
+   "subject": "freelancer:40884237",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 46,
+    "age_h": 1.6,
+    "lang": "en",
+    "final": 48,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The project requires building a custom mobile or web app interacting with a third-party dating streaming API, which aligns somewhat with frontend and API integration skills, but the vague requirements and high competition make it a risky fit.",
+    "risks": [
+     "Vague project scope and API documentation details",
+     "High competition with 46 bids already",
+     "Unclear whether mobile app is needed which is outside primary stack"
+    ],
+    "deliverable": "A staff login and chat room client application interfacing with the streaming API."
+   }
+  },
+  {
+   "t": 74.81,
+   "agent": "matcher",
+   "subject": "freelancer:40884009",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "python",
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 233,
+    "age_h": 5.5,
+    "lang": "en",
+    "final": 70,
+    "by": "features+llm",
+    "llm_fit": 90,
+    "why": "The freelancer has strong Python skills and experience troubleshooting various Python tools and scripts.",
+    "risks": [
+     "High number of bids increases competition",
+     "Desktop GUI frameworks or specific dependencies in the script are not explicitly stated"
+    ],
+    "deliverable": "A fully functional, debugged Python script that launches successfully."
+   }
+  },
+  {
+   "t": 78.5,
+   "agent": "matcher",
+   "subject": "freelancer:40614844",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 148,
+    "age_h": 5.0,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job explicitly expects WordPress or Shopify setup and content configuration, which does not align with the freelancer's custom full-stack Python/Laravel/React profile.",
+    "risks": [
+     "High competition with 148 bids already placed",
+     "Requires CMS architecture (WordPress/WooCommerce or Shopify) rather than custom development",
+     "Low budget-to-scope ratio given the detailed mobile product management requirements"
+    ],
+    "deliverable": "Not recommended to bid; if completed, it would be a CMS-based business website and webshop configured with mobile management plugins."
+   }
+  },
+  {
+   "t": 85.23,
+   "agent": "matcher",
+   "subject": "freelancer:40884012",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 134,
+    "age_h": 5.5,
+    "lang": "en",
+    "final": 68,
+    "by": "features+llm",
+    "llm_fit": 95,
+    "why": "The freelancer is a full-stack developer with React and deployment skills, perfectly equipped to build a professional portfolio website.",
+    "risks": [
+     "High competition with 134 bids already placed",
+     "Low budget (~$444 USD)"
+    ],
+    "deliverable": "A responsive, modern personal portfolio website showcasing skills, education, resume, and projects."
+   }
+  },
+  {
+   "t": 89.63,
+   "agent": "matcher",
+   "subject": "freelancer:40883953",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 275,
+    "age_h": 6.4,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The budget is extremely low for building both a web page and a mobile app from scratch, and competition is fierce with 275 bids.",
+    "risks": [
+     "Unrealistic budget for both a web page and mobile app",
+     "High competition (275+ bids)",
+     "Vague project scope without specific functional requirements"
+    ],
+    "deliverable": "A basic web page and simple mobile app"
+   }
+  },
+  {
+   "t": 93.55,
+   "agent": "matcher",
+   "subject": "freelancer:40884015",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 8.0,
+    "bids": 11,
+    "age_h": 5.4,
+    "lang": "id",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget of $2 to $8 is extremely low and unrealistic for building a semantic-matching Telegram bot.",
+    "risks": [
+     "Extremely low budget (below minimum wage)",
+     "High number of existing bids (11) increases competition"
+    ],
+    "deliverable": "A Telegram bot that answers customer questions using a provided Q&A list with fuzzy/semantic matching, plus a short usage guide."
+   }
+  },
+  {
+   "t": 94.24,
+   "agent": "matcher",
+   "subject": "freelancer:40884304",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 4.73,
+    "bids": 40,
+    "age_h": 0.2,
+    "lang": "en",
+    "final": 15,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget of ~$4.73 for a complete e-commerce website and mobile app is completely unrealistic, and the project requires mobile app development beyond the freelancer's primary stack.",
+    "risks": [
+     "Extremely underpaid budget",
+     "Unrealistic scope for web and mobile app",
+     "High competition with 40 bids already"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 103.18,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40883952",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "1500-12500 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 158,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 123.91,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40884138",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "900 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 104,
+      "fixes": [
+       "Remove AI-sounding phrasing from the opening sentence.",
+       "Add specific mention of data processing and Excel skills from the list."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 107,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 131.71,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40884009",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "350 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 125,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 151.7,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40884012",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "25000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 117,
+      "fixes": [
+       "Remove AI-sounding phrasing and generic opening statement.",
+       "Tailor the proposal specifically to the candidate's actual projects (e.g., Solana bot, launchpad dashboard, Laravel app) rather than speaking generally about th"
+      ]
+     },
+     {
+      "round": 1,
+      "words": 117,
+      "fixes": [
+       "Remove AI-sounding phrasing ('puts your resume, education, and complex projects front and center')",
+       "Tailor the project showcases to mention specific relevant experience from the facts list, such as the Laravel web app or Python dashboards"
+      ]
+     },
+     {
+      "round": 2,
+      "words": 121,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  }
+ ]
+}
