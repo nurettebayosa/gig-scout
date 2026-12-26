@@ -36,3 +36,9 @@ def test_dashboard_sends_security_headers():
     assert r.status_code == 200
     assert "frame-ancestors 'none'" in r.headers["content-security-policy"]
     assert r.headers["x-content-type-options"] == "nosniff"
+
+
+def test_mcp_refuses_a_body_that_is_not_a_request():
+    for body in ([1], "x", {"id": 1, "method": "ping", "params": [1]}):
+        r = c.post("/mcp", json=body)
+        assert r.status_code == 400 and r.json()["error"]["code"] == -32600

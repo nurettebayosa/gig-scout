@@ -134,6 +134,8 @@ async def mcp(request: Request):
         msg = await request.json()
     except ValueError:
         return JSONResponse({"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": "parse error"}}, status_code=400)
+    if not isinstance(msg, dict) or not isinstance(msg.get("params") or {}, dict):
+        return JSONResponse({"jsonrpc": "2.0", "id": None, "error": {"code": -32600, "message": "invalid request"}}, status_code=400)
     method, rid, params = msg.get("method"), msg.get("id"), msg.get("params") or {}
     if rid is None:  # notification, e.g. notifications/initialized
         return JSONResponse(None, status_code=202)

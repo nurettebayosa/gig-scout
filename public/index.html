@@ -245,6 +245,7 @@ function showLive(html) { $("#live-out").innerHTML = html; }
 
 async function checkPost() {
   const text = $("#post").value.trim();
+  if (text.length > 8000) return showLive(`<p class="note">That post is too long (8,000 characters at most). Paste the part that describes the job and the pay.</p>`);
   if (text.length < 20) return showLive(`<p class="note">Paste a longer post (20+ characters).</p>`);
   showLive(`<p class="note">Agents are working...</p>`);
   try {
@@ -264,11 +265,15 @@ async function checkChat() {
   const messages = $("#chat").value.split("\n").map(l => l.trim()).filter(Boolean).map(l => {
     const m = l.match(/^(client|me)\s*:\s*(.*)$/i); return m ? {from: m[1].toLowerCase(), text: m[2]} : {from: "client", text: l}; });
   if (!messages.length) return showLive(`<p class="note">Paste the chat first.</p>`);
+  if (messages.length > 60 || messages.some(m => m.text.length > 4000)) return showLive(`<p class="note">That chat is too long (60 lines of 4,000 characters at most). Paste the latest part.</p>`);
+  showLive(`<p class="note">Reading the chat...</p>`);
+  try {
   const r = await fetch("/api/check-thread", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({messages})});
   const d = await r.json();
   if (!r.ok) return showLive(`<p class="note">${esc(d.error || "Request failed")}</p>`);
   showLive(`<article class="card"><div class="meta"><span class="tag ${d.level === "high" ? "bad" : d.level === "medium" ? "warn" : ""}">Risk: ${esc(d.level)} (${d.risk_score})</span>${d.pay_questions_dodged ? `<span>pay questions dodged: ${d.pay_questions_dodged}</span>` : ""}</div>
     <p class="why">${esc(d.advice)}</p>${d.signals.length ? `<ul class="r">${d.signals.map(s => `<li>${esc(s.replace(/_/g, " "))}</li>`).join("")}</ul>` : ""}</article>`);
+  } catch (e) { showLive(`<p class="note">Network error, try again.</p>`); }
 }
 
 document.addEventListener("click", e => {
@@ -279,7 +284,7 @@ document.addEventListener("click", e => {
   }
   if (t.dataset.p) { page += +t.dataset.p; renderList(); scrollTo({top: $("nav").offsetTop - 10}); }
   if (t.dataset.b) { bpage += +t.dataset.b; renderBlocked(); }
-  if (t.dataset.copy != null) { navigator.clipboard.writeText(t.dataset.copy); t.textContent = "Copied"; setTimeout(() => t.textContent = "Copy", 1500); }
+  if (t.dataset.copy != null) { navigator.clipboard.writeText(t.dataset.copy).then(() => "Copied", () => "Copy blocked: select the text").then(m => { t.textContent = m; setTimeout(() => t.textContent = "Copy", 1800); }); }
   if (t.id === "go-post") checkPost();
   if (t.id === "go-chat") checkChat();
 });
