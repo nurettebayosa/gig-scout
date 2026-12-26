@@ -25,10 +25,12 @@ WRITER = """You write short freelance proposals for {name}. Rules:
   ("1. ...") separated by newlines, the rest as 2-3 short paragraphs. The "proposal" text itself must end with the question.
 - Use ONLY these facts about the freelancer; never invent clients, years, numbers or tools she did not use:
 {facts}
+- Skills she works with: {skills}. You may say she works with one of these; never attach a project, client or
+  number to a skill unless a fact above says so, and never say she lacks a skill on this list.
 - No em dashes, no emoji, no headings, no "I hope this finds you well", no buzzwords.
 Return JSON: {{"proposal": "...", "price_suggestion": "...", "question": "the closing question"}}"""
 
-REVIEWER = """You review a freelance proposal before it is sent. Flag: claims not supported by the facts list,
+REVIEWER = """You review a freelance proposal before it is sent. Flag: claims supported by neither the facts nor the skills list,
 generic text that could fit any job, wrong language, AI-sounding phrasing, missing concrete plan, and anything
 that over-promises. Return JSON: {"ok": true|false, "fixes": [short instructions]}."""
 
@@ -62,7 +64,8 @@ def lint(text: str, lang: str, facts: list[str]) -> list[str]:
 
 def write_and_review(job: dict, profile: dict, lang: str, llm: LLM, trace=None, rounds: int = 2) -> dict:
     lang_name = "Indonesian" if lang == "id" else "English"
-    system = WRITER.format(name=profile["name"], lang_name=lang_name, facts="\n".join("  * " + f for f in profile["facts"]))
+    system = WRITER.format(name=profile["name"], lang_name=lang_name, facts="\n".join("  * " + f for f in profile["facts"]),
+                           skills=", ".join(profile["skills"]["strong"]))
     job_text = (f"JOB on {job.get('source')}: {job.get('title')}\nbudget: {job.get('budget_min')}-{job.get('budget_max')} "
                 f"{job.get('currency')}\n\n{job.get('description', '')[:3500]}")
     history, fixes = [], []
@@ -83,7 +86,7 @@ def write_and_review(job: dict, profile: dict, lang: str, llm: LLM, trace=None, 
         fixes = lint(text, lang, profile["facts"])
         if not fixes:
             try:
-                rv = llm.json(REVIEWER, f"FACTS:\n{profile['facts']}\n\nJOB:\n{job_text[:1500]}\n\nPROPOSAL:\n{text}",
+                rv = llm.json(REVIEWER, f"FACTS:\n{profile['facts']}\n\nSKILLS:\n{profile['skills']['strong']}\n\nJOB:\n{job_text[:1500]}\n\nPROPOSAL:\n{text}",
                               required=("ok",))
                 if not rv.get("ok"):
                     fixes = [str(x)[:160] for x in rv.get("fixes", [])][:4] or ["make it more specific to this job"]

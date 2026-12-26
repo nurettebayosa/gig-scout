@@ -199,3 +199,19 @@ def test_budget_from_pasted_text():
     assert budget_from_text("gaji 8,5 juta per bulan") == (8500000, "IDR")
     assert budget_from_text("Fee 2.5jt") == (2500000, "IDR")
     assert budget_from_text("Python 3.12 dan Django 5") == (None, None)
+
+
+def test_writer_and_reviewer_see_the_same_skills_as_the_matcher():
+    # A Laravel job once scored 100 for skills, then got a draft saying she doesn't work with Laravel.
+    from gigscout.agents.writer import write_and_review
+    seen = []
+
+    class FakeLLM:
+        def json(self, system, prompt, required=(), temperature=0):
+            seen.append(system + prompt)
+            return {"ok": True} if required == ("ok",) else {"proposal": "word " * 60 + "ok?"}
+
+    profile = {"name": "A", "facts": ["Built a bot."], "skills": {"strong": ["laravel", "php"], "some": []}}
+    out = write_and_review({"title": "Laravel fix"}, profile, "en", FakeLLM())
+    assert out["status"] == "ready" and len(seen) == 2
+    assert all("php" in s for s in seen)

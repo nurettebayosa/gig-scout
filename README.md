@@ -10,7 +10,7 @@ Gig Scout is a team of agents that looks for paid freelance work and stops scams
 
 | Criterion | Where to look |
 |---|---|
-| Technical Architecture & Engineering Depth (35%) | [How it works](#how-it-works) (eight agents, one diagram) and [Reliability](#reliability): an LLM budget per run, model fallback, validated JSON, a trace of every step, [state, memory and latency](#state-memory-and-latency) measured on 41 real runs, and 32 tests with real scam messages as fixtures |
+| Technical Architecture & Engineering Depth (35%) | [How it works](#how-it-works) (eight agents, one diagram) and [Reliability](#reliability): an LLM budget per run, model fallback, validated JSON, a trace of every step, [state, memory and latency](#state-memory-and-latency) measured on 41 real runs, and 33 tests with real scam messages as fixtures |
 | Innovation & Originality (25%) | Scam checkers already exist (Bitdefender Scamio, the JobVerify MCP server, an "AI Job Scam Checker" on Apify): you paste one post or message and get a verdict. Gig Scout differs in three ways. It screens every post before you see it, as one step of finding the work. It attacks itself: the Red Team writes new scam variants every day, and the Rule-smith turns each miss into a regex that must pass all 52 legit jobs before a human can merge it. And the thread guard reads a whole client chat across turns, where the build-it-first and pay-later traps show up |
 | Real-World Utility & Scalability (25%) | [Why](#why) (scams I received), [Does the Guard work?](#does-the-guard-work) (0 of 52 real jobs wrongly blocked), the MCP server any assistant can call, and [Limits](#limits) (what multi-user would take) |
 | Execution & Demo Clarity (15%) | The live dashboard, the video, and [Try it](#try-it): "Check a post or chat" runs the agents live on text you paste |
@@ -142,7 +142,7 @@ No key is needed for the tests or for a rules-only run. The variables the code r
 
 ```bash
 pip install -r requirements.txt pytest uvicorn
-python -m pytest -q                              # 32 tests, real scam messages as fixtures
+python -m pytest -q                              # 33 tests, real scam messages as fixtures
 GEMINI_API_KEY=... python -m gigscout.evals --redteam  # Guard report: labeled set + red team
 GEMINI_API_KEY=... python -m gigscout.orchestrator # one full run, writes public/data
 python -m gigscout.orchestrator --no-llm         # rules and features only, no key needed
