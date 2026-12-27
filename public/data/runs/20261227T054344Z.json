@@ -1,0 +1,1005 @@
+{
+ "summary": {
+  "run_at": "2026-12-27T05:43:44.665707+00:00",
+  "duration_s": 184.2,
+  "fetched": 165,
+  "new": 20,
+  "blocked": 0,
+  "misfit": 0,
+  "llm_calls": 48,
+  "llm_tokens": 43947,
+  "drafts": 4,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 90
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 7
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.38,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4376,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.13,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5131,
+   "data": {
+    "ok": true,
+    "jobs": 90
+   }
+  },
+  {
+   "t": 5.13,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5131,
+   "data": {
+    "ok": true,
+    "jobs": 7
+   }
+  },
+  {
+   "t": 5.13,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5130,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.13,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 165,
+    "new": 20
+   }
+  },
+  {
+   "t": 5.74,
+   "agent": "guard",
+   "subject": "projects.co.id:966d1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate request for Google Play 14-day closed testing",
+     "LLM: No malware, phishing, or payment scams detected",
+     "LLM: App is a legitimate utility for agriculture and farming",
+     "LLM: No off-platform payment redirection or suspicious file downloads requested"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 9.43,
+   "agent": "guard",
+   "subject": "projects.co.id:aa681d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard graphic design request for a company logo and branding assets",
+     "LLM: No suspicious downloads, external messaging platforms, or malware indicators",
+     "LLM: Explicitly asks not to use AI or templates, which is common for legitimate design briefs"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 9.43,
+   "agent": "guard",
+   "subject": "projects.co.id:306a1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 10.04,
+   "agent": "guard",
+   "subject": "freelancer:40884975",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard professional job posting for a security architect and engineer",
+     "LLM: No suspicious requests such as downloading external executables, paying fees, or moving off-platform",
+     "LLM: Describes legitimate technical responsibilities related to cloud security and IAM"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 13.9,
+   "agent": "guard",
+   "subject": "freelancer:40884958",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate request for building a custom trading bot using a standard broker API (Flattrade).",
+     "LLM: No suspicious links, file downloads, or malware vectors mentioned.",
+     "LLM: No requests for upfront fees, wallet connections, or moving off-platform to avoid escrow."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 14.71,
+   "agent": "guard",
+   "subject": "freelancer:40885039",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate freelance job posting for a custom Laravel development project.",
+     "LLM: No requests for malware execution, upfront fees, wallet connections, or off-platform communication evasion.",
+     "LLM: Mentions payment gateway integration (CCBill) as the product feature being built, which is expected for this type of platform."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 14.72,
+   "agent": "guard",
+   "subject": "freelancer:40884996",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 14.72,
+   "agent": "guard",
+   "subject": "freelancer:40884995",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 14.72,
+   "agent": "guard",
+   "subject": "freelancer:40884948",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 19.03,
+   "agent": "guard",
+   "subject": "freelancer:40884892",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard React Native FinTech mobile application development job description",
+     "LLM: Requires normal professional skills like TypeScript, React Native, and API integration",
+     "LLM: No requests for malware execution, fake escrow, wallet draining, or off-platform scams"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 20.02,
+   "agent": "guard",
+   "subject": "freelancer:40884807",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate software development project description detailing a complex iOS and backend architecture.",
+     "LLM: No scam indicators such as requests to run untrusted binaries, pay fees, or move off-platform.",
+     "LLM: Standard technical specification for a subscription-based mobile and backend platform."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 20.02,
+   "agent": "guard",
+   "subject": "freelancer:40884977",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.73,
+   "agent": "guard",
+   "subject": "freelancer:40884956",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard web development project for an inventory management system",
+     "LLM: No suspicious requests like downloading unknown executables, paying fees, or moving off-platform for scams",
+     "LLM: Open to standard tech stacks and normal deliverables"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 20.73,
+   "agent": "guard",
+   "subject": "freelancer:40884901",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 21.75,
+   "agent": "guard",
+   "subject": "freelancer:40884850",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate request for a development estimate and proposal for a custom business management platform.",
+     "LLM: No suspicious links, requests to download external installers, or attempts to move off-platform prematurely.",
+     "LLM: Describes typical software requirements without red flags for malware, malware deployment, or fee scams."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 22.57,
+   "agent": "guard",
+   "subject": "freelancer:40885000",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate fintech development job post",
+     "LLM: Uses platform escrow for milestones",
+     "LLM: No requests for malware downloads, advance fees, or off-platform communication"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 30.65,
+   "agent": "guard",
+   "subject": "freelancer:40884946",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard detailed project description for a live streaming and gaming app development",
+     "LLM: No requests for malicious file downloads, upfront fees, wallet connections, or moving off-platform"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 31.41,
+   "agent": "guard",
+   "subject": "freelancer:40884942",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Detailed specification for a complex application (live streaming, gaming, chat).",
+     "LLM: No requests to download suspicious executables or run untrusted code before hiring.",
+     "LLM: Normal project scoping questions requested at the end (cost, timeline, APIs)."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 31.42,
+   "agent": "guard",
+   "subject": "devpost:30455",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 31.42,
+   "agent": "guard",
+   "subject": "devpost:32067",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 35.84,
+   "agent": "matcher",
+   "subject": "freelancer:40884975",
+   "ms": null,
+   "data": {
+    "score": 90,
+    "skills_hit": [
+     "python",
+     "fastapi",
+     "data processing"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 25,
+    "age_h": 1.5,
+    "lang": "en",
+    "final": 55,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The role requires senior-level Zero Trust architecture, enterprise identity management, AWS, Kubernetes, and Terraform experience that exceeds the freelancer's current profile.",
+    "risks": [
+     "Requires deep AWS and Kubernetes infrastructure security expertise which is outside the freelancer's core stack",
+     "Demands senior security architect experience for complex distributed microservices",
+     "High competition with 25 existing bids"
+    ],
+    "deliverable": "Zero Trust security architecture design docs and Terraform scripts"
+   }
+  },
+  {
+   "t": 36.9,
+   "agent": "matcher",
+   "subject": "freelancer:40884958",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "python",
+     "php",
+     "rest api",
+     "data processing",
+     "ai agent"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 355.03,
+    "bids": 27,
+    "age_h": 1.8,
+    "lang": "en",
+    "final": 52,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The project requires local Indian broker integration (Flattrade) with geographic preferences, while the budget is very low and the freelancer lacks specific Indian market API experience.",
+    "risks": [
+     "Specific to Indian stock market APIs and broker regulations (Flattrade)",
+     "Low budget for complex real-time tick-by-tick order-flow analysis bot",
+     "Geographic location preference does not match"
+    ],
+    "deliverable": "A working Python-based automated trading bot for Flattrade with REST/WebSocket integration and strategy logic."
+   }
+  },
+  {
+   "t": 37.99,
+   "agent": "matcher",
+   "subject": "freelancer:40884807",
+   "ms": null,
+   "data": {
+    "score": 75,
+    "skills_hit": [
+     "react",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 1905.0,
+    "bids": 44,
+    "age_h": 6.9,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a heavy distributed Rust, Swift, and AWS EKS/Terraform architecture that completely falls outside the freelancer's core stack.",
+    "risks": [
+     "Requires Rust microservices, Axum, Tonic, and event-sourcing with Redpanda",
+     "Requires native Swift 6 and SwiftUI iOS development",
+     "Requires complex AWS EKS, Terraform, and Go/Rust DevOps infrastructure"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 38.73,
+   "agent": "matcher",
+   "subject": "freelancer:40884946",
+   "ms": null,
+   "data": {
+    "score": 75,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 30,
+    "age_h": 2.3,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget is extremely low for a massive, complex live streaming and gaming platform from scratch, and the scope requires mobile app development (Flutter/Android) with extensive real-time media and 10-15 working games, which far exceeds the freelancer's primary stack and capacity.",
+    "risks": [
+     "Massive scope (live streaming, audio/video party rooms, WebRTC calls, 10-15 functional games) for a tiny budget",
+     "Requires full mobile application development and Play Store publishing support",
+     "High competition with over 30 bids already submitted"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 54.19,
+   "agent": "matcher",
+   "subject": "freelancer:40884942",
+   "ms": null,
+   "data": {
+    "score": 75,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 39,
+    "age_h": 2.4,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The project requires building a massive live-streaming, multi-guest party, real-time chat, and multi-game casino/gaming platform with mobile app delivery for ~$440, which drastically exceeds the budget and scope capabilities of a solo web/bot developer.",
+    "risks": [
+     "Extremely underbudgeted for a complex multi-tab social and gaming app",
+     "Requires specialized mobile app development (Android APK/AAB) and SDK integration",
+     "High complexity real-time video/audio streaming and WebRTC/party room infrastructure"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 69.98,
+   "agent": "matcher",
+   "subject": "projects.co.id:306a1d",
+   "ms": null,
+   "data": {
+    "score": 74,
+    "skills_hit": [
+     "automation",
+     "ai agent"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 736.2,
+    "bids": 14,
+    "age_h": 5.0,
+    "lang": "id",
+    "final": 64,
+    "by": "features+llm",
+    "llm_fit": 55,
+    "why": "The project requires IoT (sensors, ESP32) and voice AI assistants, which match some of the freelancer's secondary skills, though hardware integration on projects.co.id can carry logistical hurdles.",
+    "risks": [
+     "Requires physical sensor and ESP32 hardware integration remotely",
+     "High competition with 14 bids already",
+     "Vague hardware specifications could lead to scope creep"
+    ],
+    "deliverable": "An automated agricultural watering web/mobile application with smoke detection and an interactive voice/text AI assistant for farm monitoring."
+   }
+  },
+  {
+   "t": 70.7,
+   "agent": "matcher",
+   "subject": "projects.co.id:966d1d",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 36.81,
+    "bids": 5,
+    "age_h": 3.0,
+    "lang": "id",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires recruiting 12 human Android testers for Google Play closed testing, which does not match the developer's technical profile.",
+    "risks": [
+     "Requires managing a group of human testers rather than software development",
+     "Extremely low budget for recruiting and coordinating 12 people"
+    ],
+    "deliverable": "A list of 12 confirmed active testers for the Android application"
+   }
+  },
+  {
+   "t": 71.92,
+   "agent": "matcher",
+   "subject": "freelancer:40884892",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "react",
+     "javascript",
+     "typescript",
+     "rest api"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 887.57,
+    "bids": 70,
+    "age_h": 3.8,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The project requires advanced React Native mobile app development and native iOS/Android SDK integration, which are outside the freelancer's listed skill set.",
+    "risks": [
+     "Lack of React Native experience",
+     "Inability to handle native Android/iOS SDKs and App Store deployments",
+     "High competition with 70 existing bids and low budget for heavy scope"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 73.08,
+   "agent": "matcher",
+   "subject": "freelancer:40884901",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 22,
+    "age_h": 3.5,
+    "lang": "id",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires graphic design and brand identity creation, which falls completely outside the freelancer's software development and technical skill set.",
+    "risks": [
+     "Lack of professional graphic design skills and portfolio",
+     "High competition with 22 existing bids from specialized designers"
+    ],
+    "deliverable": "Not applicable"
+   }
+  },
+  {
+   "t": 73.85,
+   "agent": "matcher",
+   "subject": "freelancer:40884948",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "react",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 62,
+    "age_h": 2.1,
+    "lang": "en",
+    "final": 48,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The budget is extremely low for a dual-audience React web app, and the required Supabase/FlutterFlow stack does not align well with her core Laravel/FastAPI/MySQL background.",
+    "risks": [
+     "Extremely low budget (~$148) for a dual-audience React web application",
+     "High competition with 62 existing bids",
+     "Client mentions Supabase and FlutterFlow which are not primary strengths in her profile"
+    ],
+    "deliverable": "A responsive React frontend for internal staff and customer use."
+   }
+  },
+  {
+   "t": 74.76,
+   "agent": "matcher",
+   "subject": "freelancer:40884850",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "dashboard",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 30.0,
+    "bids": 101,
+    "age_h": 5.6,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget of 10-30 USD is extremely low and unrealistic for providing a comprehensive custom software development estimate and architecture for a massive enterprise platform with 101 competing bids.",
+    "risks": [
+     "Extremely underpaid scope of work for writing a project estimate",
+     "High competition with 101 existing bids",
+     "Vague requirements lacking architectural specifics for quotation"
+    ],
+    "deliverable": "A preliminary development cost estimate and proposal document for a private business collaboration platform."
+   }
+  },
+  {
+   "t": 76.11,
+   "agent": "matcher",
+   "subject": "freelancer:40884996",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "laravel",
+     "react",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 1500.0,
+    "bids": 134,
+    "age_h": 1.2,
+    "lang": "en",
+    "final": 58,
+    "by": "features+llm",
+    "llm_fit": 65,
+    "why": "The freelancer has solid React and full-stack dashboard experience which fits the technical requirements, but lacks explicit PWA and children's UI/UX development experience.",
+    "risks": [
+     "High competition with 134+ bids already",
+     "No direct portfolio examples for children's educational apps or PWA audio/video streaming games",
+     "Strict UI constraints regarding uppercase/lowercase letters require careful frontend logic"
+    ],
+    "deliverable": "A responsive PWA containing the A-Z phonics lessons, interactive audio games, video player, parent dashboard, and admin panel with full source code and documentation."
+   }
+  },
+  {
+   "t": 82.95,
+   "agent": "matcher",
+   "subject": "freelancer:40884995",
+   "ms": null,
+   "data": {
+    "score": 49,
+    "skills_hit": [
+     "react",
+     "node"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 62,
+    "age_h": 1.2,
+    "lang": "en",
+    "final": 67,
+    "by": "features+llm",
+    "llm_fit": 85,
+    "why": "The project is a standard React and Node.js web app focusing on CRUD, bug fixing, mobile responsiveness, and deployment, which matches the freelancer's full-stack skill set despite Node.js being in 'some' rather than 'strong'.",
+    "risks": [
+     "High competition with 62 existing bids",
+     "MongoDB is used in the project while the freelancer's primary database experience is MySQL"
+    ],
+    "deliverable": "A fully functional, bug-free, mobile-responsive PlacePro placement management website deployed live with a working database and login system."
+   }
+  },
+  {
+   "t": 83.81,
+   "agent": "matcher",
+   "subject": "freelancer:40885000",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 106,
+    "age_h": 0.0,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires full-scale fintech platform completion including iOS and Android apps, banking integrations, and security compliance, which far exceeds the budget and mobile experience in the profile.",
+    "risks": [
+     "Massively underbudgeted for a complete fintech platform launch",
+     "Requires iOS and Android native app development which is only a weak skill",
+     "Heavy compliance, banking, and payment integration scope"
+    ],
+    "deliverable": "Fully operational commercial fintech platform with source code and apps published"
+   }
+  },
+  {
+   "t": 84.81,
+   "agent": "matcher",
+   "subject": "devpost:30455",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 1700.0,
+    "bids": 4598,
+    "age_h": null,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is an online hackathon with thousands of competitors and no guaranteed compensation, which does not fit a freelance job profile.",
+    "risks": [
+     "Extremely high competition (thousands of bids/participants)",
+     "No guaranteed pay or client contract",
+     "Hackathon submission requirements rather than client deliverables"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 92.75,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40884995",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "25000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 102,
+      "fixes": [
+       "Remove claim of experience with Node.js and MongoDB as they are missing from the skills list and facts.",
+       "Add specific mention of relevant past project experience such as the Laravel/MySQL dashboard project."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 121,
+      "fixes": [
+       "Remove claim of experience with Node.js and MongoDB as they are not in the skills list or facts",
+       "Ensure the concrete plan directly addresses the React, Node.js, and MongoDB stack mentioned in the job description"
+      ]
+     },
+     {
+      "round": 2,
+      "words": 117,
+      "fixes": [
+       "Remove claim about fixing Node.js and MongoDB since neither is in the skills list or facts.",
+       "Add mention of relevant full-stack or web app experience based on the Laravel project fact."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove claim about fixing Node.js and MongoDB since neither is in the skills list or facts.",
+     "Add mention of relevant full-stack or web app experience based on the Laravel project fact."
+    ]
+   }
+  },
+  {
+   "t": 137.27,
+   "agent": "writer+reviewer",
+   "subject": "projects.co.id:306a1d",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "10000000 IDR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 127,
+      "fixes": [
+       "Remove claims about building agricultural sensor and irrigation automation systems as they are not supported by facts or skills.",
+       "Add a concrete implementation plan mentioning FastAPI and Python based on the voice AI receptionist project.",
+       "Ensure the tone is direct and avoids AI-sounding conversational filler."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 130,
+      "fixes": [
+       "Remove AI-sounding phrasing and overly formal generic greeting.",
+       "Add specific mention of experience with Python, FastAPI, and voice/audio integrations from the skills and facts.",
+       "Ensure the proposal directly addresses the agricultural sensor requirements with concrete technical steps.",
+       "Verify that the timeline and promises align strictly with the candidate's actual background."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 137,
+      "fixes": [
+       "Remove or replace unsupported claims regarding smart agriculture, smoke sensors, and hardware integration which are missing from the facts and skills list.",
+       "Address the budget and specific sensor hardware requirements more concretely.",
+       "Ensure the proposal does not over-promise on hardware integration experience since the candidate's background is primarily in software, bots, dashboards, and a "
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove or replace unsupported claims regarding smart agriculture, smoke sensors, and hardware integration which are missing from the facts and skills list.",
+     "Address the budget and specific sensor hardware requirements more concretely.",
+     "Ensure the proposal does not over-promise on hardware integration experience since the candidate's background is primarily in software, bots, dashboards, and a "
+    ]
+   }
+  },
+  {
+   "t": 150.54,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40884996",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "900.0 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 170,
+      "fixes": [
+       "Remove claims about building continuous video players and admin panels, as these are not supported by the facts or skills list.",
+       "Remove references to building a robust backend from scratch since there is no backend framework listed in the skills list other than Laravel, and the proposal s",
+       "Add specific mention of relevant skills like React and TypeScript where applicable.",
+       "Ensure the concrete plan only includes features supported by the user's actual project experience."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 171,
+      "fixes": [
+       "Remove Laravel from the tech stack as it is not listed in the candidate's skills",
+       "Remove the claim about building interactive listening games as it is not supported by the facts or skills",
+       "Remove the claim about building a parent dashboard and management panel since none of the facts support experience with parent dashboards or CMS media upload pa",
+       "Make the proposal more specific to the job instead of using generic full-stack agency phrasing"
+      ]
+     },
+     {
+      "round": 2,
+      "words": 173,
+      "fixes": [
+       "Remove mention of SQLite as it is not in the skills list",
+       "Remove mention of Python and FastAPI since building a React PWA frontend with audio does not need a FastAPI backend based on the facts",
+       "Remove mention of an activity log since the facts only show an activity log built in Laravel for a different project context, not relevant here",
+       "Remove generic AI phrasing and ensure the plan directly addresses the PWA and phonics requirements using React and TypeScript"
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove mention of SQLite as it is not in the skills list",
+     "Remove mention of Python and FastAPI since building a React PWA frontend with audio does not need a FastAPI backend based on the facts",
+     "Remove mention of an activity log since the facts only show an activity log built in Laravel for a different project context, not relevant here",
+     "Remove generic AI phrasing and ensure the plan directly addresses the PWA and phonics requirements using React and TypeScript"
+    ]
+   }
+  },
+  {
+   "t": 183.63,
+   "agent": "writer",
+   "subject": "freelancer:40884975",
+   "ms": null,
+   "data": {
+    "status": "error",
+    "error": "gemini-flash-lite-latest: HTTP 429",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 152,
+      "fixes": [
+       "Remove claim to be a Zero Trust security architecture expert as it contradicts the skills and facts list.",
+       "Remove mention of Terraform and AWS since they are not present in the skills or facts.",
+       "Remove promises regarding Auth0 and complex enterprise security infrastructure implementation.",
+       "Ensure the proposal targets a job matching the candidate's actual backend, Python, and API development experience rather than senior enterprise security archite"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
