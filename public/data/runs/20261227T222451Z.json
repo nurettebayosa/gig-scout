@@ -1,0 +1,1159 @@
+{
+ "summary": {
+  "run_at": "2026-12-27T22:24:51.871367+00:00",
+  "duration_s": 158.9,
+  "fetched": 170,
+  "new": 30,
+  "blocked": 2,
+  "misfit": 3,
+  "llm_calls": 52,
+  "llm_tokens": 39497,
+  "drafts": 5,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 96
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 6
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.26,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4262,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5857,
+   "data": {
+    "ok": true,
+    "jobs": 96
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5857,
+   "data": {
+    "ok": true,
+    "jobs": 6
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5857,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 170,
+    "new": 30
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "guard",
+   "subject": "projects.co.id:b46d1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 3,
+    "reasons": [
+     "account trading (violates platform terms)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 7.27,
+   "agent": "guard",
+   "subject": "freelancer:40885972",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Detailed and legitimate technical job post for a full-stack web and mobile marketplace platform",
+     "LLM: Clear scope of work involving Next.js, Flutter, and PostGIS",
+     "LLM: No red flags such as malware downloads, upfront fees, off-platform redirection, or credential harvesting"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 9.07,
+   "agent": "guard",
+   "subject": "freelancer:40885615",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate project description for an AI automation system for a vending machine business",
+     "LLM: Clear step-by-step task breakdown with emphasis on planning, open-source software, and client ownership of accounts",
+     "LLM: No requests to run untrusted third-party binaries, pay fees, or move off-platform inappropriately"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 10.33,
+   "agent": "guard",
+   "subject": "freelancer:40885836",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate freelance request for a Python web scraping and Telegram notification bot",
+     "LLM: No suspicious links, file downloads, malware execution requests, or off-platform payment demands",
+     "LLM: Clear project scope involving standard development tasks (scraping, APIs, fuzzy matching)"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 11.06,
+   "agent": "guard",
+   "subject": "freelancer:40885969",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard commission-based sales partner or affiliate job post",
+     "LLM: No upfront fees requested",
+     "LLM: No suspicious downloads, off-platform steering, or wallet connections required",
+     "LLM: Explicitly states communication will comply with platform policies"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 12.15,
+   "agent": "guard",
+   "subject": "freelancer:40885859",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard UI/UX design project for Figma mini-game interfaces",
+     "LLM: No requests for upfront payments, running suspicious code, or moving off-platform to avoid escrow",
+     "LLM: Clear deliverables focused on design assets and documentation"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 13.22,
+   "agent": "guard",
+   "subject": "freelancer:40885746",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate automation development project involving browser tabs and AI integration",
+     "LLM: No requests for malware execution, upfront fees, off-platform communication, or credential theft"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 14.06,
+   "agent": "guard",
+   "subject": "freelancer:40885882",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard lead generation or networking request for finding investors",
+     "LLM: No requests for upfront fees, wallet connections, or running suspicious code",
+     "LLM: Discusses sharing verified performance records rather than a scammy download"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 15.13,
+   "agent": "guard",
+   "subject": "freelancer:40885715",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard marketing and promotion task for an online course",
+     "LLM: No suspicious links, software downloads, or off-platform payment requests",
+     "LLM: No request for sensitive information like wallet keys or KYC verification"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 15.13,
+   "agent": "guard",
+   "subject": "freelancer:40886069",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 15.14,
+   "agent": "guard",
+   "subject": "freelancer:40886065",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [
+     "sales or marketing role"
+    ],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 15.14,
+   "agent": "guard",
+   "subject": "freelancer:40886026",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 18.37,
+   "agent": "guard",
+   "subject": "freelancer:40886017",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard web development request for a user signup feature",
+     "LLM: No suspicious download links, installers, or requests to run untrusted code",
+     "LLM: No requests for off-platform communication or payments"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 18.37,
+   "agent": "guard",
+   "subject": "freelancer:40885977",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 19.12,
+   "agent": "guard",
+   "subject": "freelancer:40885632",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Client is asking to bypass official integrations to interact with Ticketmaster user accounts using raw credentials.",
+     "LLM: Goal is to automate requesting OTPs for ticket transfers, which is a common pattern for unauthorized account access and ticket scalping/fraud automation."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "credential stuffing / account takeover",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 20.2,
+   "agent": "guard",
+   "subject": "freelancer:40885858",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: The text is a standard portfolio project description showcasing previous work (a dental clinic website).",
+     "LLM: There are no requests to download suspicious files, run external code, pay fees, or move off-platform.",
+     "LLM: No scam indicators present."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 20.2,
+   "agent": "guard",
+   "subject": "freelancer:40885848",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.2,
+   "agent": "guard",
+   "subject": "freelancer:40885847",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.2,
+   "agent": "guard",
+   "subject": "freelancer:40885841",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [
+     "sales or marketing role"
+    ],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.2,
+   "agent": "guard",
+   "subject": "freelancer:40885832",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.2,
+   "agent": "guard",
+   "subject": "freelancer:40885827",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.2,
+   "agent": "guard",
+   "subject": "freelancer:40885776",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 20.99,
+   "agent": "guard",
+   "subject": "freelancer:40885778",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 2,
+    "reasons": [
+     "commission-only, no guaranteed pay",
+     "LLM: Standard commission-based affiliate sales job posting",
+     "LLM: No requests for upfront fees, downloads, or wallet connections",
+     "LLM: Transparent payment terms and clear tracking link structure"
+    ],
+    "misfit": [
+     "sales or marketing role"
+    ],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 22.2,
+   "agent": "guard",
+   "subject": "freelancer:40886034",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard SaaS development job post for a multi-tenant restaurant platform",
+     "LLM: No requests for upfront downloads, running installers, off-platform communication, or suspicious wallet connections"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 22.2,
+   "agent": "guard",
+   "subject": "freelancer:40885894",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 22.2,
+   "agent": "guard",
+   "subject": "freelancer:40885895",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 22.2,
+   "agent": "guard",
+   "subject": "freelancer:40885682",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 22.2,
+   "agent": "guard",
+   "subject": "freelancer:40885649",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 22.2,
+   "agent": "guard",
+   "subject": "freelancer:40885950",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 22.2,
+   "agent": "guard",
+   "subject": "devpost:31924",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 23.54,
+   "agent": "matcher",
+   "subject": "freelancer:40885895",
+   "ms": null,
+   "data": {
+    "score": 75,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 2958.58,
+    "bids": 52,
+    "age_h": 3.8,
+    "lang": "en",
+    "final": 48,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The project requires building complex cross-platform mobile apps for iOS and Android, whereas the freelancer only has limited Flutter experience and lacks a proven track record in mobile app deployment.",
+    "risks": [
+     "Requires dual mobile apps (passenger and driver) with real-time location tracking, which exceeds the freelancer's primar",
+     "High competition with 52 bids already",
+     "Budget is relatively fixed for a massive scope"
+    ],
+    "deliverable": "Passenger mobile app, driver mobile app, and admin dashboard source code"
+   }
+  },
+  {
+   "t": 24.22,
+   "agent": "matcher",
+   "subject": "freelancer:40885858",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "php",
+     "javascript",
+     "vercel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 86,
+    "age_h": 4.4,
+    "lang": "en",
+    "final": 75,
+    "by": "features+llm",
+    "llm_fit": 85,
+    "why": "The job is a straightforward frontend landing page development using JavaScript and Vercel hosting, which easily matches the freelancer's strong React and JavaScript stack.",
+    "risks": [
+     "High competition with 86 bids already submitted",
+     "Low budget relative to the number of bidders"
+    ],
+    "deliverable": "A responsive landing page hosted on Vercel with WhatsApp integration, interactive service cards, and appointment forms."
+   }
+  },
+  {
+   "t": 25.5,
+   "agent": "matcher",
+   "subject": "freelancer:40885882",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 11,
+    "age_h": 4.0,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires investor outreach and capital acquisition rather than software development or technical implementation.",
+    "risks": [
+     "Role is sales and capital raising, outside the freelancer's technical profile",
+     "Unclear compensation structure relying solely on profit sharing"
+    ],
+    "deliverable": "Qualified investor introductions and capital partner outreach"
+   }
+  },
+  {
+   "t": 26.72,
+   "agent": "matcher",
+   "subject": "freelancer:40885859",
+   "ms": null,
+   "data": {
+    "score": 59,
+    "skills_hit": [
+     "react",
+     "typescript",
+     "next.js"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 96,
+    "age_h": 4.4,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires professional UI/UX design and Figma asset creation for mobile mini-games, whereas the profile is strictly for a full-stack developer focusing on Python, Laravel, and React.",
+    "risks": [
+     "Candidate lacks UI/UX design and Figma game asset creation experience",
+     "Requires slot game portfolio pieces which the freelancer does not have",
+     "Scope is purely design-focused rather than coding or data processing"
+    ],
+    "deliverable": "Not applicable"
+   }
+  },
+  {
+   "t": 55.2,
+   "agent": "matcher",
+   "subject": "freelancer:40886034",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 1775.15,
+    "bids": 98,
+    "age_h": 0.8,
+    "lang": "en",
+    "final": 55,
+    "by": "features",
+    "llm_error": "gemini-flash-lite-latest: HTTP 429"
+   }
+  },
+  {
+   "t": 62.34,
+   "agent": "matcher",
+   "subject": "freelancer:40885894",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 2958.58,
+    "bids": 74,
+    "age_h": 3.8,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The project requires two distinct mobile apps (iOS and Android) for passengers and drivers with real-time location tracking, which falls outside the freelancer's primary web and backend skill set.",
+    "risks": [
+     "Mobile app development (iOS and Android) is listed only under 'some' (Flutter), lacking deep native production experienc",
+     "Real-time location tracking and mapping integration are complex requirements not strongly evidenced in the profile",
+     "High competition with 74 existing bids"
+    ],
+    "deliverable": "Not recommended to undertake."
+   }
+  },
+  {
+   "t": 69.43,
+   "agent": "matcher",
+   "subject": "freelancer:40885972",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "python",
+     "fastapi",
+     "typescript",
+     "dashboard",
+     "next.js",
+     "node",
+     "flutter"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 129,
+    "age_h": 2.5,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 25,
+    "why": "The project requires both Next.js and Flutter development alongside a complex PostGIS matching engine and payment integrations, which vastly exceeds the low budget and high competition.",
+    "risks": [
+     "Massive scope encompassing web, mobile app, complex PostGIS routing/matching, and billing systems for a $750 budget",
+     "High bid count (129 bids) indicating severe competition",
+     "Requires specific geospatial and marketplace experience which is limited in the profile"
+    ],
+    "deliverable": "Incomplete source code for Next.js web app, Flutter mobile app, and PostgreSQL database schema."
+   }
+  },
+  {
+   "t": 70.36,
+   "agent": "matcher",
+   "subject": "freelancer:40885836",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "python",
+     "php",
+     "web scraping",
+     "data processing"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 1080.0,
+    "bids": 121,
+    "age_h": 4.7,
+    "lang": "en",
+    "final": 72,
+    "by": "features+llm",
+    "llm_fit": 95,
+    "why": "The project requires a Python Telegram bot with web scraping, data processing, and API integration, which directly matches the freelancer's core skills and proven experience.",
+    "risks": [
+     "High competition with 121 bids so far",
+     "Vague site targets and scraping anti-bot complexities not specified"
+    ],
+    "deliverable": "A custom Python script/bot for web scraping and Telegram alerts with error handling."
+   }
+  },
+  {
+   "t": 71.36,
+   "agent": "matcher",
+   "subject": "freelancer:40885746",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "php",
+     "javascript",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 169,
+    "age_h": 6.1,
+    "lang": "en",
+    "final": 62,
+    "by": "features+llm",
+    "llm_fit": 75,
+    "why": "The freelancer has strong Python automation and Telegram bot experience matching the core requirements, though browser tab manipulation and AI integration are slightly outside her exact listed projects.",
+    "risks": [
+     "High competition with 169 bids already",
+     "Controlling three active browser tabs locally adds complexity",
+     "Facebook Marketplace anti-bot measures"
+    ],
+    "deliverable": "A Python automation script or tool that monitors Facebook Marketplace, extracts vehicle details/VINs, queries via AI, and sends Telegram alerts."
+   }
+  },
+  {
+   "t": 72.2,
+   "agent": "matcher",
+   "subject": "freelancer:40885649",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "dashboard",
+     "data processing"
+    ],
+    "avoid_hit": [
+     "sales"
+    ],
+    "budget_usd": 810.0,
+    "bids": 55,
+    "age_h": 7.4,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires a Power BI dashboard, which is not listed in the freelancer's primary skills.",
+    "risks": [
+     "Lack of specific Power BI experience",
+     "High competition with 55 bids"
+    ],
+    "deliverable": "Cleaned sales data and a Power BI dashboard"
+   }
+  },
+  {
+   "t": 73.25,
+   "agent": "matcher",
+   "subject": "freelancer:40886017",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 107,
+    "age_h": 1.3,
+    "lang": "en",
+    "final": 70,
+    "by": "features+llm",
+    "llm_fit": 95,
+    "why": "The job requires a basic user signup and authentication web feature, which matches the freelancer's strong full-stack skills in Laravel, React, and FastAPI.",
+    "risks": [
+     "Very low budget of $15-$25 for the scope",
+     "High competition with over 100 bids"
+    ],
+    "deliverable": "Clean source code for the signup/auth feature, basic setup instructions, and post-testing bug fixes"
+   }
+  },
+  {
+   "t": 74.33,
+   "agent": "matcher",
+   "subject": "freelancer:40885950",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 5917.16,
+    "bids": 59,
+    "age_h": 2.7,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "Building a multi-portal OTA platform with multiple travel APIs, mobile apps, and enterprise features for B2B, B2C, and corporate sectors is a massive enterprise scope far beyond a single developer's profile and the given budget.",
+    "risks": [
+     "Massive scope requiring a large development team",
+     "Complex third-party travel API integrations (flights, hotels, insurance, etc.)",
+     "Mobile app requirement for multiple divisions",
+     "High competition with 59 existing bids"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 75.16,
+   "agent": "matcher",
+   "subject": "freelancer:40885776",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 154,
+    "age_h": 5.6,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The project asks for a comprehensive cloud-based yard management platform with complex logistics workflows, which is severely under-budget at $750 for such an enterprise scope.",
+    "risks": [
+     "Massive scope for a very low budget of $750",
+     "High competition with over 154 bids",
+     "Lack of direct domain experience in container depot/yard management logistics"
+    ],
+    "deliverable": "A basic prototype or modular web portal for container check-in and inventory tracking."
+   }
+  },
+  {
+   "t": 76.28,
+   "agent": "matcher",
+   "subject": "freelancer:40885715",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 17.75,
+    "bids": 13,
+    "age_h": 6.5,
+    "lang": "en",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires digital marketing and student outreach, whereas the freelancer's profile is strictly technical full-stack development, bots, and data tools.",
+    "risks": [
+     "Extremely low budget for international marketing execution",
+     "Completely outside the freelancer's technical and development skill set",
+     "Vague expectation of driving measurable sales through social media channels"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 77.21,
+   "agent": "matcher",
+   "subject": "freelancer:40886026",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 100,
+    "age_h": 1.2,
+    "lang": "en",
+    "final": 58,
+    "by": "features+llm",
+    "llm_fit": 80,
+    "why": "The job requires full-stack web app improvements, bug fixes, and UX refinement which aligns well with the freelancer's Laravel, React, and general web development skills.",
+    "risks": [
+     "High competition with 100 bids already placed",
+     "Vague scope regarding the specific tech stack and exact nature of the web app",
+     "Budget is relatively low for extensive UX and feature overhauls"
+    ],
+    "deliverable": "Updated source files and concise notes covering the implemented changes, bug fixes, and maintenance instructions."
+   }
+  },
+  {
+   "t": 82.96,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40885858",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "25000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 136,
+      "fixes": [
+       "Remove claims or implications of using HTML5, CSS3, or vanilla JavaScript as they are missing from the skills list.",
+       "Add mention of actual skills from the list such as React, TypeScript, or JavaScript if applicable to frontend work."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 137,
+      "fixes": [
+       "Remove mention of React as it is not present in the candidate's skills list.",
+       "Ensure the proposal relies strictly on the provided skills (HTML/CSS are not listed, only JS/Vercel/Laravel/etc.)."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 135,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 129.16,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40885836",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "250 EUR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 112,
+      "fixes": [
+       "Translate the proposal into Italian to match the job posting's language."
+      ]
+     },
+     {
+      "round": 1,
+      "reviewer_error": "gemini-flash-lite-latest: HTTP 429"
+     },
+     {
+      "round": 1,
+      "words": 137,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 137.78,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40886017",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "20.0 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 113,
+      "fixes": [
+       "Remove AI-sounding phrasing and generic filler text.",
+       "Explicitly mention relevant technical skills from the list such as Laravel, PHP, React, or FastAPI to demonstrate specific capability for this web feature."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 122,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 152.3,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40885746",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "$120",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 136,
+      "fixes": [
+       "Remove the claim about monitoring active browser tabs as it is not supported by the facts or skills list.",
+       "Remove the mention of extracting VIN numbers from photos using OCR/AI since no computer vision or image processing fact is relevant to Facebook Marketplace imag",
+       "Clarify how browser tabs will be managed programmatically, as standard Python automation typically uses API requests or headless browsers rather than controllin"
+      ]
+     },
+     {
+      "round": 1,
+      "words": 136,
+      "fixes": [
+       "Remove the claim about managing multiple browser tabs since it is not mentioned in the facts or skills.",
+       "Remove the assumption about extracting VINs from photos using OCR or AI, as image processing is not in the skills list and the intern project was YOLO object so"
+      ]
+     },
+     {
+      "round": 2,
+      "words": 148,
+      "fixes": [
+       "Remove the comparison to the Solana token Telegram bot as it is irrelevant to Facebook Marketplace automation.",
+       "Address the client's explicit requirement for browser tab management/control (e.g., Selenium, Playwright, or browser automation), which is currently missing fro",
+       "Ensure the proposal focuses on local browser automation skills instead of blockchain references."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove the comparison to the Solana token Telegram bot as it is irrelevant to Facebook Marketplace automation.",
+     "Address the client's explicit requirement for browser tab management/control (e.g., Selenium, Playwright, or browser automation), which is currently missing fro",
+     "Ensure the proposal focuses on local browser automation skills instead of blockchain references."
+    ]
+   }
+  },
+  {
+   "t": 158.64,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40886026",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "$350",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 140,
+      "fixes": [
+       "Remove AI-sounding phrasing from the opening paragraph.",
+       "Add specific mentions of relevant frontend/backend experience (e.g., React, Laravel) to avoid a generic template."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 154,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  }
+ ]
+}
