@@ -1,5 +1,36 @@
 [
  {
+  "id": "20261229T015849Z",
+  "run_at": "2026-12-29T01:58:49.656663+00:00",
+  "duration_s": 97.6,
+  "fetched": 178,
+  "new": 26,
+  "blocked": 2,
+  "misfit": 1,
+  "llm_calls": 29,
+  "llm_tokens": 20303,
+  "drafts": 2,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 105
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 5
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ {
   "id": "20261228T165215Z",
   "run_at": "2026-12-28T16:52:15.433393+00:00",
   "duration_s": 311.9,
