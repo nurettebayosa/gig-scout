@@ -1,0 +1,900 @@
+{
+ "summary": {
+  "run_at": "2026-12-29T07:04:54.259446+00:00",
+  "duration_s": 178.8,
+  "fetched": 169,
+  "new": 20,
+  "blocked": 0,
+  "misfit": 0,
+  "llm_calls": 34,
+  "llm_tokens": 25844,
+  "drafts": 3,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 96
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 5
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.07,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4066,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5858,
+   "data": {
+    "ok": true,
+    "jobs": 96
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5858,
+   "data": {
+    "ok": true,
+    "jobs": 5
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5855,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.86,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 169,
+    "new": 20
+   }
+  },
+  {
+   "t": 6.65,
+   "agent": "guard",
+   "subject": "projects.co.id:e76d1d",
+   "ms": null,
+   "data": {
+    "verdict": "review",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: asks to register multiple game accounts using different emails",
+     "LLM: potential for fake account creation, botting, or identity manipulation",
+     "LLM: vague project description requiring direct message"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "account creation or kyc",
+    "llm_confidence": 0.8
+   }
+  },
+  {
+   "t": 6.65,
+   "agent": "guard",
+   "subject": "projects.co.id:ff6d1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 7.68,
+   "agent": "guard",
+   "subject": "freelancer:40888035",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Clear project scope involving standard backend development (Python/FastAPI)",
+     "LLM: No suspicious requests to download external untrusted code, installers, or files",
+     "LLM: No requests for off-platform payment, fees, account rentals, or wallet seed phrases"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 13.26,
+   "agent": "guard",
+   "subject": "freelancer:40888004",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate job description for a Frappe/ERPNext developer with specific Singapore government API integrations (Singpass, SSG).",
+     "LLM: No scam indicators such as malware download requests, fee demands, or attempts to move off-platform inappropriately."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 13.26,
+   "agent": "guard",
+   "subject": "freelancer:40887836",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 18.97,
+   "agent": "guard",
+   "subject": "freelancer:40887739",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate QA testing task for a web-based educational game built with standard technologies (React/Vite).",
+     "LLM: Clear and reasonable scope specifying desktop and mobile testing, bug reporting, and session recording.",
+     "LLM: No requests for running malicious installers, pay-to-apply fees, off-platform communication evasion, or credential theft."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 24.68,
+   "agent": "guard",
+   "subject": "freelancer:40888065",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard full stack software development job post",
+     "LLM: No requests for malware execution, upfront fees, off-platform communication, or wallet interactions"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 25.66,
+   "agent": "guard",
+   "subject": "freelancer:40888056",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard graphic design task for vectorizing a church logo with common deliverables",
+     "LLM: No requests for external downloads, upfront fees, off-platform communication, or suspicious actions"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 31.21,
+   "agent": "guard",
+   "subject": "freelancer:40888023",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard commission-based business development and lead generation job post",
+     "LLM: No requests for upfront fees, downloads, or off-platform scams",
+     "LLM: Clearly outlines services and commission structure"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 32.03,
+   "agent": "guard",
+   "subject": "freelancer:40887995",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate freelance web design and WordPress project description",
+     "LLM: No requests for downloads, malware, external messaging, or upfront fees"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1
+   }
+  },
+  {
+   "t": 37.64,
+   "agent": "guard",
+   "subject": "freelancer:40887991",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard lead generation and outreach task",
+     "LLM: No requests for malware, up-front fees, or off-platform communication"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 37.64,
+   "agent": "guard",
+   "subject": "freelancer:40887862",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 37.65,
+   "agent": "guard",
+   "subject": "freelancer:40887861",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 37.65,
+   "agent": "guard",
+   "subject": "freelancer:40887805",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 37.65,
+   "agent": "guard",
+   "subject": "freelancer:40887770",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 43.81,
+   "agent": "guard",
+   "subject": "freelancer:40887946",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 2,
+    "reasons": [
+     "commission-only, no guaranteed pay",
+     "LLM: Legitimate commission-based sales partnership for a software product",
+     "LLM: No upfront fees, pay-to-apply, or financial requirements",
+     "LLM: No requests to download malicious files or run untrusted code",
+     "LLM: Standard B2B sales outreach role asking for realistic domain experience"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 43.81,
+   "agent": "guard",
+   "subject": "freelancer:40887781",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 43.81,
+   "agent": "guard",
+   "subject": "devpost:31641",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 43.81,
+   "agent": "guard",
+   "subject": "devpost:32470",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 43.81,
+   "agent": "guard",
+   "subject": "devpost:32062",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 51.84,
+   "agent": "matcher",
+   "subject": "freelancer:40888035",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "python",
+     "fastapi",
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 35,
+    "age_h": 0.6,
+    "lang": "en",
+    "final": 58,
+    "by": "features+llm",
+    "llm_fit": 30,
+    "why": "The budget of under $18 USD is extremely low and insulting for building a reliable live sports polling and alerting backend.",
+    "risks": [
+     "Extremely low budget for backend logic development",
+     "High competition with 35 existing bids",
+     "Potential rate-limiting or integration issues with unknown cricket API services"
+    ],
+    "deliverable": "Python/FastAPI polling logic and notification triggers for cricket scoreboard updates"
+   }
+  },
+  {
+   "t": 56.92,
+   "agent": "matcher",
+   "subject": "freelancer:40888065",
+   "ms": null,
+   "data": {
+    "score": 85,
+    "skills_hit": [
+     "mysql",
+     "react",
+     "dashboard",
+     "rest api"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 887.57,
+    "bids": 58,
+    "age_h": 0.1,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The project strictly requires Java 17 and Spring Boot microservices, which are completely absent from the freelancer's skill set.",
+    "risks": [
+     "Lacks Java and Spring Boot experience",
+     "Requires microservices architecture experience which is missing"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 94.33,
+   "agent": "matcher",
+   "subject": "freelancer:40888004",
+   "ms": null,
+   "data": {
+    "score": 75,
+    "skills_hit": [
+     "python",
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 22.5,
+    "bids": 53,
+    "age_h": 1.0,
+    "lang": "en",
+    "final": 75,
+    "by": "features",
+    "llm_error": "gemini-flash-lite-latest: HTTP 503"
+   }
+  },
+  {
+   "t": 98.96,
+   "agent": "matcher",
+   "subject": "freelancer:40887861",
+   "ms": null,
+   "data": {
+    "score": 73,
+    "skills_hit": [
+     "dashboard",
+     "node",
+     "esp32"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 1775.15,
+    "bids": 40,
+    "age_h": 2.5,
+    "lang": "en",
+    "final": 46,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "While the freelancer has minor IoT/ESP32 experience listed under 'some', the core requirements demand deep embedded systems expertise in industrial ESP-IDF firmware development, interrupt-driven pulse counting, and robust offline SD/Flash buffering, which do not align with their primary full-stack w",
+    "risks": [
+     "Limited production-grade embedded C/C++ experience for industrial ESP32-S3 firmware",
+     "High risk of concurrency/debounce issues on interrupt-driven hardware pulse counters",
+     "Missing required portfolio examples of deployed industrial MQTT/ESP32 projects"
+    ],
+    "deliverable": "Incomplete ESP32-S3 firmware and partial MQTT pipeline configuration."
+   }
+  },
+  {
+   "t": 105.28,
+   "agent": "matcher",
+   "subject": "freelancer:40887739",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [
+     "react"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 16.0,
+    "bids": 14,
+    "age_h": 4.8,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires manual QA testing in Brazilian Portuguese for a web game, which is completely outside the freelancer's profile of full-stack development, data tools, and bots.",
+    "risks": [
+     "Extremely low budget ($16 total)",
+     "Role is manual QA/testing, not software development",
+     "Requires native-level understanding of Brazilian Portuguese gaming terminology"
+    ],
+    "deliverable": "A video of the testing session and a bug report document."
+   }
+  },
+  {
+   "t": 106.25,
+   "agent": "matcher",
+   "subject": "projects.co.id:ff6d1d",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 3067.48,
+    "bids": 25,
+    "age_h": 2.8,
+    "lang": "id",
+    "final": 72,
+    "by": "features+llm",
+    "llm_fit": 85,
+    "why": "The project is a standard web-based MVP marketplace matching full-stack skill sets (Laravel/React/MySQL), though high competition and mobile-first focus introduce minor scope friction.",
+    "risks": [
+     "High number of existing bids (25)",
+     "Requires handling payment gateways and local logistics integration",
+     "Mobile-first requirement needs strong responsive design"
+    ],
+    "deliverable": "A working web-based MVP marketplace for preloved sports gear with user authentication, product listing, search/filter, and transaction features."
+   }
+  },
+  {
+   "t": 110.77,
+   "agent": "matcher",
+   "subject": "freelancer:40887836",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [
+     "react",
+     "javascript",
+     "dashboard",
+     "node"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 355.03,
+    "bids": 139,
+    "age_h": 3.1,
+    "lang": "en",
+    "final": 40,
+    "by": "features+llm",
+    "llm_fit": 30,
+    "why": "The job requires the MERN stack (MongoDB, Express, React, Node), whereas the freelancer's primary stack is Python, Laravel, and MySQL.",
+    "risks": [
+     "MongoDB and Express are not in the freelancer's strong skill set",
+     "High competition with 139 bids",
+     "Relatively low budget"
+    ],
+    "deliverable": "MERN-based admin dashboard and authentication system"
+   }
+  },
+  {
+   "t": 116.56,
+   "agent": "matcher",
+   "subject": "projects.co.id:e76d1d",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 15.34,
+    "bids": 14,
+    "age_h": 2.8,
+    "lang": "en",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires manual account registration and data entry, which is completely misaligned with a full-stack developer profile focused on building software, bots, and data tools.",
+    "risks": [
+     "Extremely low budget",
+     "Menial manual task instead of software development",
+     "Platform requires paid membership to bid on projects in some cases"
+    ],
+    "deliverable": "15-20 registered gaming accounts"
+   }
+  },
+  {
+   "t": 122.98,
+   "agent": "matcher",
+   "subject": "freelancer:40887995",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 16.25,
+    "bids": 313,
+    "age_h": 0.7,
+    "lang": "en",
+    "final": 15,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a WordPress/UX specialist with Blocksy and Figma experience, whereas the freelancer is a full-stack Python/Laravel/React developer without WordPress or UI/UX design expertise.",
+    "risks": [
+     "Mismatched tech stack (WordPress/Blocksy vs Python/Laravel/React)",
+     "Extremely low budget for a full website design and build scope",
+     "High competition with over 300 bids"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 128.19,
+   "agent": "matcher",
+   "subject": "freelancer:40887781",
+   "ms": null,
+   "data": {
+    "score": 24,
+    "skills_hit": [
+     "php",
+     "typescript",
+     "node"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 6500.0,
+    "bids": 179,
+    "age_h": 4.2,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The project requires building a Node.js/TypeScript enterprise payment gateway with specific Dealertrack/Opentrack integration, whereas the freelancer's primary backend stacks are Python and Laravel with only peripheral Node.js experience.",
+    "risks": [
+     "Primary backend stack mismatch (Node.js/TypeScript required vs Python/Laravel primary)",
+     "Domain-specific integration with Dealertrack DMS and Opentrack lacks direct experience",
+     "High competition with 179 existing bids",
+     "Enterprise-grade payment gateway carries high compliance and security risk"
+    ],
+    "deliverable": "Working Node.js/TypeScript API platform with Opentrack connectivity, processor adapters, failover logic, and documentation."
+   }
+  },
+  {
+   "t": 129.03,
+   "agent": "matcher",
+   "subject": "freelancer:40888056",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 129,
+    "age_h": 0.3,
+    "lang": "en",
+    "final": 10,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is a graphic design project requiring vector illustration skills, which are outside the freelancer's software development and data-focused skill set.",
+    "risks": [
+     "Freelancer lacks graphic design and vector illustration expertise",
+     "High competition with 129 existing bids"
+    ],
+    "deliverable": "Vector logo file package in EPS, SVG, PDF, and PNG formats"
+   }
+  },
+  {
+   "t": 134.58,
+   "agent": "matcher",
+   "subject": "freelancer:40887991",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [
+     "web scraping"
+    ],
+    "avoid_hit": [
+     "marketing",
+     "lead generation"
+    ],
+    "budget_usd": 443.79,
+    "bids": 14,
+    "age_h": 1.1,
+    "lang": "en",
+    "final": 20,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires B2B email research and cold outreach support, which falls outside the freelancer's core software engineering, bot-building, and data dashboard profile.",
+    "risks": [
+     "Low alignment with core technical skills",
+     "Administrative/sales outreach tasks rather than development"
+    ],
+    "deliverable": "A list of verified partner contacts and outreach tracking data."
+   }
+  },
+  {
+   "t": 140.11,
+   "agent": "matcher",
+   "subject": "devpost:31641",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 0.0,
+    "bids": 128,
+    "age_h": null,
+    "lang": "en",
+    "final": 10,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is an unpaid online hackathon (Devpost) with a zero budget and 128 competing submissions, which offers no guaranteed compensation for development work.",
+    "risks": [
+     "Zero financial compensation or budget",
+     "High competition with 128+ participants",
+     "Time-consuming for an uncertain reward"
+    ],
+    "deliverable": "A hackathon project submission."
+   }
+  },
+  {
+   "t": 140.95,
+   "agent": "matcher",
+   "subject": "devpost:32470",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 0.0,
+    "bids": 78,
+    "age_h": null,
+    "lang": "en",
+    "final": 10,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is an unpaid hackathon event rather than a freelance job, offering zero budget with a high number of competing participants.",
+    "risks": [
+     "No financial compensation (0.0 USD budget)",
+     "Time-consuming event with low probability of winning against 78+ other teams",
+     "Not a direct client-freelance engagement"
+    ],
+    "deliverable": "A hackathon project submission for VentureForge"
+   }
+  },
+  {
+   "t": 142.03,
+   "agent": "matcher",
+   "subject": "devpost:32062",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 0.0,
+    "bids": 226,
+    "age_h": null,
+    "lang": "en",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The project is a zero-budget hackathon with a massive participant pool, diverting from paid freelance work.",
+    "risks": [
+     "Zero financial compensation with high competition (226+ bids/participants)",
+     "Healthcare/Oncology domain requires specialized knowledge outside core profile",
+     "Hackathon projects have high failure/abandonment rates"
+    ],
+    "deliverable": "A hackathon submission prototype in oncology education or health"
+   }
+  },
+  {
+   "t": 158.67,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40888004",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 154,
+      "fixes": [
+       "Remove claim of experience with Frappe/ERPNext 15, as it is missing from the skills list and facts.",
+       "Remove irrelevant project examples (Voice AI) that do not match the required Frappe/ERPNext tech stack.",
+       "Ensure the proposal addresses the specific Singapore SSG/Singpass FAPI 2.0 requirements using actual relevant experience rather than generic backend work."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 151,
+      "fixes": [
+       "Remove the claim about taking over and maintaining the training management system, as candidate lacks the mandatory Frappe/ERPNext experience.",
+       "Remove the proposal entirely as the candidate does not possess the mandatory Frappe/ERPNext skills required for this job."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 0,
+      "fixes": [
+       "too short (0 words), add a concrete plan",
+       "end with one specific question for the client"
+      ]
+     }
+    ],
+    "open_fixes": [
+     "too short (0 words), add a concrete plan",
+     "end with one specific question for the client"
+    ]
+   }
+  },
+  {
+   "t": 171.56,
+   "agent": "writer+reviewer",
+   "subject": "projects.co.id:ff6d1d",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "15000000 IDR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 100,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  },
+  {
+   "t": 178.2,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40888035",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "1200 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 119,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  }
+ ]
+}
