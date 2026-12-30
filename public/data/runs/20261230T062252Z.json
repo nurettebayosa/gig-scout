@@ -1,0 +1,830 @@
+{
+ "summary": {
+  "run_at": "2026-12-30T06:22:52.058577+00:00",
+  "duration_s": 93.4,
+  "fetched": 162,
+  "new": 20,
+  "blocked": 1,
+  "misfit": 0,
+  "llm_calls": 25,
+  "llm_tokens": 17688,
+  "drafts": 1,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 89
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 5
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.25,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4246,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.78,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5776,
+   "data": {
+    "ok": true,
+    "jobs": 89
+   }
+  },
+  {
+   "t": 5.78,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5776,
+   "data": {
+    "ok": true,
+    "jobs": 5
+   }
+  },
+  {
+   "t": 5.78,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5772,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.78,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 162,
+    "new": 20
+   }
+  },
+  {
+   "t": 6.54,
+   "agent": "guard",
+   "subject": "projects.co.id:c46c1d",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Asking a freelancer to create a financial account (Stripe) for an individual/business entity they do not own or control.",
+     "LLM: Potential proxy account creation or identity circumvention scam."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "KYC/account selling or proxy setup",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 7.67,
+   "agent": "guard",
+   "subject": "freelancer:40889158",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard technical job post for a backend engineer",
+     "LLM: Clear project context involving Azure, Python, and SQL Server",
+     "LLM: No suspicious requests for external file downloads, malware execution, or off-platform communication"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 7.68,
+   "agent": "guard",
+   "subject": "freelancer:40889156",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 7.68,
+   "agent": "guard",
+   "subject": "freelancer:40889152",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 7.68,
+   "agent": "guard",
+   "subject": "freelancer:40889414",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.63,
+   "agent": "guard",
+   "subject": "freelancer:40889257",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard virtual assistant or community moderator job post for Telegram",
+     "LLM: No requests for external file downloads, malware, wallet connections, or upfront fees",
+     "LLM: Requires normal qualifications such as communication skills and availability"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 9.57,
+   "agent": "guard",
+   "subject": "freelancer:40889180",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard bot development request for game statistics and historical analysis.",
+     "LLM: No requests for malware, external downloads, wallet connections, or off-platform communication."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 9.57,
+   "agent": "guard",
+   "subject": "freelancer:40889378",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 9.57,
+   "agent": "guard",
+   "subject": "freelancer:40889362",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 17.19,
+   "agent": "guard",
+   "subject": "freelancer:40889297",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard software development project for an ad-watching platform.",
+     "LLM: No requests for malware execution, upfront fees, off-platform communication, or credential harvesting."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 17.19,
+   "agent": "guard",
+   "subject": "freelancer:40889326",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 21.44,
+   "agent": "guard",
+   "subject": "freelancer:40889264",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard WordPress enhancement project",
+     "LLM: Clear and detailed scope of work for an existing educational website",
+     "LLM: No requests for malware, external messaging, or upfront fees"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 21.44,
+   "agent": "guard",
+   "subject": "freelancer:40889234",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 21.44,
+   "agent": "guard",
+   "subject": "freelancer:40889217",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 21.44,
+   "agent": "guard",
+   "subject": "freelancer:40889133",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 22.2,
+   "agent": "guard",
+   "subject": "freelancer:40889359",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate software development project description",
+     "LLM: Asks for typical proposal details like portfolio, tech stack, and timeline",
+     "LLM: No red flags such as malware downloads, upfront fees, off-platform redirection, or wallet connections"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 22.2,
+   "agent": "guard",
+   "subject": "freelancer:40889150",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 23.52,
+   "agent": "guard",
+   "subject": "freelancer:40889132",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard freelance web development project posting",
+     "LLM: Clearly defines deliverables, requirements, and provided assets",
+     "LLM: No red flags such as malware downloads, upfront fees, or moving off-platform suspiciously"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 23.52,
+   "agent": "guard",
+   "subject": "devpost:32423",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 23.53,
+   "agent": "guard",
+   "subject": "devpost:32483",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 24.34,
+   "agent": "matcher",
+   "subject": "freelancer:40889257",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 9,
+    "age_h": 2.2,
+    "lang": "en",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is a virtual assistant/community manager role requiring voice notes and general chat handling, which does not match the technical software engineering profile.",
+    "risks": [
+     "Role is administrative rather than development",
+     "Requires voice notes which may not fit the technical scope",
+     "Low budget"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 25.57,
+   "agent": "matcher",
+   "subject": "freelancer:40889180",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "python",
+     "javascript",
+     "telegram bot",
+     "data processing",
+     "node"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 73,
+    "age_h": 4.1,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a prediction bot for a gambling game (Lucky Jet) with an unrealistically low budget and high competition.",
+    "risks": [
+     "Gambling prediction bots for specific games like Lucky Jet are often associated with scams or impossible API integration",
+     "Extremely low budget ($15-$25)",
+     "High competition (73 bids)"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 26.48,
+   "agent": "matcher",
+   "subject": "freelancer:40889414",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [
+     "react",
+     "javascript",
+     "dashboard",
+     "node"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 14.79,
+    "bids": 32,
+    "age_h": 0.0,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires the MERN stack (MongoDB, Express, React, Node), whereas the freelancer specializes in Laravel/PHP and Python/FastAPI with MySQL, and the budget is extremely low.",
+    "risks": [
+     "Requires MongoDB and Express.js stack which is only in the freelancer's secondary/some skills or absent from primary str",
+     "Extremely low budget (~$15) for a full MERN application with auth and dashboard",
+     "High competition with 32 bids already"
+    ],
+    "deliverable": "MERN stack application with authentication and admin dashboard"
+   }
+  },
+  {
+   "t": 38.5,
+   "agent": "matcher",
+   "subject": "freelancer:40889132",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "javascript",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 75,
+    "age_h": 5.2,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget of ~$148 is extremely low for a complex platform requiring multiple pages, custom quizzes, AI-powered PDF report generation, e-commerce, and dual payment gateways.",
+    "risks": [
+     "Extremely low budget for a massive scope",
+     "High competition with 75+ bids",
+     "Requires extensive custom features (shop, quizzes, AI reports) within a micro-budget"
+    ],
+    "deliverable": "Complete Noodly website source code and admin access"
+   }
+  },
+  {
+   "t": 39.36,
+   "agent": "matcher",
+   "subject": "freelancer:40889156",
+   "ms": null,
+   "data": {
+    "score": 49,
+    "skills_hit": [
+     "python",
+     "computer vision"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 108,
+    "age_h": 4.9,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires 4+ years of professional experience in advanced computer vision, OCR, and document AI with PyTorch, which exceeds the freelancer's intern-level computer vision experience.",
+    "risks": [
+     "High competition with 108 bids",
+     "Requires senior-level expertise in CV/Document AI which is only in the freelancer's 'some' skills list",
+     "Vague enterprise scope for a very low budget"
+    ],
+    "deliverable": "Computer vision pipeline for parsing engineering drawings"
+   }
+  },
+  {
+   "t": 46.85,
+   "agent": "matcher",
+   "subject": "freelancer:40889297",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 14.79,
+    "bids": 21,
+    "age_h": 1.2,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The project involves building an automated ad-watching bot and platform with an extremely low budget of roughly $15, which violates platform terms of service and is financially unviable.",
+    "risks": [
+     "Extremely low budget (~$15) for a full multi-user platform with ad streaming and tracking",
+     "Building automated ad-clicking/viewing bots typically violates ad network terms of service",
+     "High competition with 21 bids already"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 48.02,
+   "agent": "matcher",
+   "subject": "devpost:32423",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 2500.0,
+    "bids": 704,
+    "age_h": null,
+    "lang": "en",
+    "final": 22,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is an online AR/VR hackathon requiring specialised augmented reality skills which are not present in the freelancer's profile.",
+    "risks": [
+     "Requires AR/VR development expertise",
+     "High competition with over 700 bids",
+     "Hackathon format offers no guaranteed compensation"
+    ],
+    "deliverable": "An AR application submission for the hackathon"
+   }
+  },
+  {
+   "t": 48.77,
+   "agent": "matcher",
+   "subject": "freelancer:40889378",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 1950.0,
+    "bids": 206,
+    "age_h": 0.6,
+    "lang": "en",
+    "final": 52,
+    "by": "features+llm",
+    "llm_fit": 65,
+    "why": "The freelancer has strong React and JavaScript skills to build the catalog website and experience with LLMs/APIs to integrate Claude AI.",
+    "risks": [
+     "High competition with 206 bids already placed",
+     "Requires strong UI/UX design focus which is secondary in the profile"
+    ],
+    "deliverable": "A furniture showcase website with a product catalog and integrated Claude AI recommendation feature."
+   }
+  },
+  {
+   "t": 51.05,
+   "agent": "matcher",
+   "subject": "freelancer:40889362",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [
+     "php",
+     "mysql"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 5917.16,
+    "bids": 92,
+    "age_h": 0.9,
+    "lang": "en",
+    "final": 65,
+    "by": "features+llm",
+    "llm_fit": 95,
+    "why": "The project requires PHP, MySQL, and local server setups like XAMPP, which perfectly matches the freelancer's strong Laravel/PHP and MySQL stack.",
+    "risks": [
+     "High number of existing bids increases competition",
+     "Scope requires careful requirement gathering for role-based permissions"
+    ],
+    "deliverable": "A fully functional work process management and project scheduling website running locally on XAMPP with role-based access control."
+   }
+  },
+  {
+   "t": 64.43,
+   "agent": "matcher",
+   "subject": "freelancer:40889326",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 65,
+    "age_h": 1.2,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The job requires a senior software engineer with US Eastern hours availability and a specific external GitHub application link, which may not match the freelancer's exact experience level or specific application instructions.",
+    "risks": [
+     "Unverified external link required for application",
+     "Ambiguous long-term scope and senior-level expectations",
+     "High competition with 65+ bids"
+    ],
+    "deliverable": "Software development and maintenance services for US-based clients."
+   }
+  },
+  {
+   "t": 74.45,
+   "agent": "matcher",
+   "subject": "freelancer:40889133",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 93,
+    "age_h": 5.2,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The project is a standard news CMS that the freelancer can technically build with Laravel or React, but the budget is extremely low.",
+    "risks": [
+     "Extremely low budget for a comprehensive news site",
+     "High competition with 93 bids already"
+    ],
+    "deliverable": "A web-based news site with content management, search, and media embedding capabilities."
+   }
+  },
+  {
+   "t": 75.15,
+   "agent": "matcher",
+   "subject": "devpost:32483",
+   "ms": null,
+   "data": {
+    "score": 35,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": null,
+    "bids": 19,
+    "age_h": null,
+    "lang": "en",
+    "final": 18,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is an unpaid hackathon with a zero-dollar budget and no guarantee of compensation.",
+    "risks": [
+     "Zero financial return",
+     "High time investment required for competition"
+    ],
+    "deliverable": "Hackathon project submission"
+   }
+  },
+  {
+   "t": 76.22,
+   "agent": "matcher",
+   "subject": "freelancer:40889152",
+   "ms": null,
+   "data": {
+    "score": 34,
+    "skills_hit": [
+     "python",
+     "llm"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 144,
+    "age_h": 4.9,
+    "lang": "en",
+    "final": 24,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The role requires 5+ years of software engineering and 2+ years specifically building production LLM applications, which exceeds the candidate's junior-to-mid profile experience level.",
+    "risks": [
+     "Requires 5+ years of general software engineering and 2+ years of dedicated production LLM experience",
+     "High competition with 144 bids already",
+     "Requires complex evaluation frameworks for non-deterministic AI systems beyond current production track record"
+    ],
+    "deliverable": "LLM-powered construction scheduling pipeline and agentic workflows"
+   }
+  },
+  {
+   "t": 80.72,
+   "agent": "matcher",
+   "subject": "freelancer:40889158",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.0,
+    "bids": 190,
+    "age_h": 4.9,
+    "lang": "en",
+    "final": 25,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The job requires deep Azure cloud infrastructure, IaC, and SQL Server expertise which are outside the freelancer's listed stack.",
+    "risks": [
+     "Requires Azure platform and IaC experience which the freelancer lacks",
+     "Requires enterprise SQL Server and heavy data pipeline background",
+     "High competition with 190 bids"
+    ],
+    "deliverable": "Azure-hosted Python backend APIs, data pipelines, and database schemas"
+   }
+  },
+  {
+   "t": 81.46,
+   "agent": "matcher",
+   "subject": "freelancer:40889264",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 1500.0,
+    "bids": 308,
+    "age_h": 2.1,
+    "lang": "en",
+    "final": 15,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a WordPress, Elementor, and Kadence theme expert, but the freelancer's profile lacks WordPress experience entirely.",
+    "risks": [
+     "No WordPress or Elementor experience listed in the profile",
+     "Heavy competition with over 300 bids",
+     "Requires specific theme knowledge (Kadence)"
+    ],
+    "deliverable": "Enhanced multi-page WordPress educational website"
+   }
+  },
+  {
+   "t": 92.86,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40889362",
+   "ms": null,
+   "data": {
+    "status": "ready",
+    "price_suggestion": "350000 INR",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 108,
+      "fixes": []
+     }
+    ],
+    "open_fixes": []
+   }
+  }
+ ]
+}
