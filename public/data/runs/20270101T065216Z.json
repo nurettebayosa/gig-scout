@@ -1,0 +1,794 @@
+{
+ "summary": {
+  "run_at": "2027-01-01T06:52:16.988857+00:00",
+  "duration_s": 83.8,
+  "fetched": 168,
+  "new": 16,
+  "blocked": 0,
+  "misfit": 1,
+  "llm_calls": 27,
+  "llm_tokens": 23002,
+  "drafts": 1,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 95
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 5
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.06,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4056,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.7,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5695,
+   "data": {
+    "ok": true,
+    "jobs": 95
+   }
+  },
+  {
+   "t": 5.7,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5695,
+   "data": {
+    "ok": true,
+    "jobs": 5
+   }
+  },
+  {
+   "t": 5.7,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5691,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.7,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 168,
+    "new": 16
+   }
+  },
+  {
+   "t": 5.7,
+   "agent": "guard",
+   "subject": "projects.co.id:536e1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.7,
+   "agent": "guard",
+   "subject": "projects.co.id:596e1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 8.06,
+   "agent": "guard",
+   "subject": "freelancer:40891977",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Job post describes building a legitimate Windows installer and test suite as the product deliverable, not as a malicious prerequisite for the freelancer to run.",
+     "LLM: Scope of work is clear, technical, and adheres to standard software development tasks (Playwright testing, form handling, packaging).",
+     "LLM: No red flags such as requests for upfront fees, wallet connections, off-platform communication demands, or suspicious file downloads."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 9.57,
+   "agent": "guard",
+   "subject": "freelancer:40891888",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard lead generation and customer outreach job post",
+     "LLM: No requests for upfront payments, external downloads, or off-platform redirection"
+    ],
+    "misfit": [
+     "sales or marketing role"
+    ],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 12.45,
+   "agent": "guard",
+   "subject": "freelancer:40891837",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate business requirement for a custom ERP and B2B portal",
+     "LLM: Detailed and industry-specific functional requirements for optical lens distribution",
+     "LLM: No red flags such as malware installers, upfront fees, or off-platform communication requests"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 12.45,
+   "agent": "guard",
+   "subject": "freelancer:40891798",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 12.45,
+   "agent": "guard",
+   "subject": "freelancer:40891972",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 14.8,
+   "agent": "guard",
+   "subject": "freelancer:40891892",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard full-stack website development project for a subscription-based gaming platform.",
+     "LLM: Uses standard payment processor (Stripe) integration.",
+     "LLM: No requests for malware downloads, off-platform escrow evasion, or credential harvesting."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 17.69,
+   "agent": "guard",
+   "subject": "freelancer:40891886",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard detailed WordPress development job description",
+     "LLM: No requests for upfront downloads, malware, off-platform payments, or credential theft",
+     "LLM: Project scope focuses on standard web development tasks such as custom plugins, AI API integration, and themes"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 17.69,
+   "agent": "guard",
+   "subject": "freelancer:40891958",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 17.69,
+   "agent": "guard",
+   "subject": "freelancer:40891866",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 19.12,
+   "agent": "guard",
+   "subject": "freelancer:40891830",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Legitimate technical inquiry regarding payment gateway behavior and device fingerprinting.",
+     "LLM: Explicitly asks for authorized diagnostic methods and a root-cause report.",
+     "LLM: No requests for malware, off-platform movement, fake escrow, or payment circumvention."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 19.12,
+   "agent": "guard",
+   "subject": "superteam:6140795e-615e-4398-a7dd-32cd19f54860",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [
+     "listing does not accept AI-agent submissions: a human must write and submit"
+    ],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 19.12,
+   "agent": "guard",
+   "subject": "devpost:31134",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 19.12,
+   "agent": "guard",
+   "subject": "devpost:32031",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 19.12,
+   "agent": "guard",
+   "subject": "devpost:32209",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 21.38,
+   "agent": "matcher",
+   "subject": "projects.co.id:536e1d",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 429.45,
+    "bids": 11,
+    "age_h": 1.0,
+    "lang": "id",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The project requires Python LangGraph and RAG workflows which are outside the freelancer's primary stack, though she has some experience with LLMs and Python.",
+    "risks": [
+     "LangGraph and RAG expertise are listed under 'some' rather than 'strong' skills",
+     "Projects.co.id requires a local Indonesian platform account and the budget is relatively low for a 30-day prototype"
+    ],
+    "deliverable": "A Python prototype chatbot script using LangGraph for RAG with Indonesian document search."
+   }
+  },
+  {
+   "t": 22.95,
+   "agent": "matcher",
+   "subject": "projects.co.id:596e1d",
+   "ms": null,
+   "data": {
+    "score": 70,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 122.7,
+    "bids": 10,
+    "age_h": 4.9,
+    "lang": "id",
+    "final": 35,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires acting as an e-commerce live streaming consultant for TikTok and Shopee, which falls completely outside the freelancer's software development and data tool profile.",
+    "risks": [
+     "Role requires e-commerce live-streaming expertise rather than software development",
+     "Geographic preference for Jakarta region",
+     "Very low budget for consulting scope"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 23.71,
+   "agent": "matcher",
+   "subject": "freelancer:40891972",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 118,
+    "age_h": 0.2,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget of up to $250 is completely unrealistic for building a complex, end-to-end proxy and eSIM reselling platform with multiple supplier API integrations and crypto payments.",
+    "risks": [
+     "Extremely low budget for a massive scope",
+     "High complexity involving third-party proxy/eSIM supplier APIs and crypto payment gateways",
+     "High competition with 118 bids already"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 25.57,
+   "agent": "matcher",
+   "subject": "freelancer:40891886",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "javascript",
+     "dashboard",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 104,
+    "age_h": 2.2,
+    "lang": "en",
+    "final": 45,
+    "by": "features+llm",
+    "llm_fit": 25,
+    "why": "The job requires a dedicated WordPress expert and custom theme/plugin development, whereas the freelancer's profile is centered around Laravel, FastAPI, and React rather than heavy WordPress CMS site building.",
+    "risks": [
+     "Primary stack mismatch (WordPress/PHP CMS architecture vs. Laravel/FastAPI background)",
+     "High competition (over 100 bids already)",
+     "Low budget for a massive scope including custom AI curation plugins and full publishing platform"
+    ],
+    "deliverable": "Fully functional Culivox WordPress platform with custom AI plugins and editorial dashboard"
+   }
+  },
+  {
+   "t": 28.23,
+   "agent": "matcher",
+   "subject": "freelancer:40891830",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "php",
+     "mysql",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 74,
+    "age_h": 3.5,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job requires a payment systems and anti-fraud specialist to diagnose device-fingerprint and merchant-side transaction velocity blocks, which falls completely outside the freelancer's profile of full-stack development, bots, and data tools.",
+    "risks": [
+     "Requires niche expertise in payment gateways, anti-fraud rules, and device fingerprinting which the freelancer lacks",
+     "High competition (74 bids)",
+     "Scope extends into payment architecture and vendor integrations outside core skills"
+    ],
+    "deliverable": "A detailed root-cause technical report on payment failures and troubleshooting recommendations."
+   }
+  },
+  {
+   "t": 30.3,
+   "agent": "matcher",
+   "subject": "freelancer:40891866",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 22,
+    "age_h": 2.6,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The project requires .NET Core integration, which is entirely outside the freelancer's stated tech stack of Python, Laravel, and React.",
+    "risks": [
+     "Tech stack mismatch (.NET Core required vs Python/Laravel/React profile)",
+     "Extremely low budget (~$17.75)",
+     "Domain-specific health tech (ABDM) integration complexity"
+    ],
+    "deliverable": "Completed and tested ABDM module in .NET Core API"
+   }
+  },
+  {
+   "t": 31.53,
+   "agent": "matcher",
+   "subject": "freelancer:40891977",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "python",
+     "automation"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 84,
+    "age_h": 0.1,
+    "lang": "en",
+    "final": 62,
+    "by": "features+llm",
+    "llm_fit": 70,
+    "why": "The job requires Python and Playwright development which aligns with the freelancer's strong Python skills, though packaging a Windows installer for non-technical users falls slightly outside the typical web and data tool focus.",
+    "risks": [
+     "High competition with 84 existing bids",
+     "Requires specific experience shipping Windows software to non-technical users",
+     "Need to package Python and Playwright into a standalone Windows installer"
+    ],
+    "deliverable": "Improved Playwright test engine handling conditional fields/frames, regression tests, verified test runs, and a tested standalone Windows installer with documentation."
+   }
+  },
+  {
+   "t": 35.61,
+   "agent": "matcher",
+   "subject": "freelancer:40891958",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 270.0,
+    "bids": 29,
+    "age_h": 0.6,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The project requires specialized expertise in Sanskrit/Kannada Vedic swara audio synthesis, which is completely outside the freelancer's skillset.",
+    "risks": [
+     "Language and linguistic barrier for Kannada Vedic swaras",
+     "Extremely low budget for complex audio generation AI pipeline",
+     "High competition with 29 existing bids"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 37.21,
+   "agent": "matcher",
+   "subject": "freelancer:40891798",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 443.79,
+    "bids": 100,
+    "age_h": 4.8,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget is extremely low for building both a responsive web application and a mobile app from scratch.",
+    "risks": [
+     "Extremely low budget for a full-stack web and mobile application",
+     "High competition with 100+ bids already placed",
+     "Vague project scope lacking specific technical requirements"
+    ],
+    "deliverable": "Responsive web and mobile app interfaces with user flows and learning functionality."
+   }
+  },
+  {
+   "t": 38.19,
+   "agent": "matcher",
+   "subject": "freelancer:40891892",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 92,
+    "age_h": 2.0,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The project scope is massive (subscription gaming platform, Stripe billing, 4 user roles, custom game SDK/integration system) and completely unrealistic for a $750 budget.",
+    "risks": [
+     "Massive enterprise-level scope for a tiny budget",
+     "Requires building a custom SDK/plugin system for third-party games",
+     "Complex multi-tier subscription and credit ledger system"
+    ],
+    "deliverable": "Incomplete web platform with partial admin dashboard and user authentication."
+   }
+  },
+  {
+   "t": 45.79,
+   "agent": "matcher",
+   "subject": "devpost:32031",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 680.0,
+    "bids": 22,
+    "age_h": null,
+    "lang": "en",
+    "final": 42,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The job is a hackathon with an AI/Health theme which does not guarantee a payout, and competition with 22+ bids makes it high risk for a guaranteed deliverable.",
+    "risks": [
+     "Hackathons are contest-based with no guaranteed compensation despite the listed budget",
+     "Health and Machine Learning are only secondary/some skills for the profile",
+     "High competition with 22 bids already"
+    ],
+    "deliverable": "A hackathon project submission related to healthcare and AI."
+   }
+  },
+  {
+   "t": 46.59,
+   "agent": "matcher",
+   "subject": "devpost:31134",
+   "ms": null,
+   "data": {
+    "score": 25,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 10000.0,
+    "bids": 609,
+    "age_h": null,
+    "lang": "en",
+    "final": 12,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "Hackathons require building projects from scratch with high competition and uncertain returns rather than direct freelance delivery.",
+    "risks": [
+     "Massive competition with 609+ bids/participants",
+     "No guaranteed payout",
+     "Requires speculative development within a strict timeframe"
+    ],
+    "deliverable": "A hackathon submission project with source code and presentation."
+   }
+  },
+  {
+   "t": 47.58,
+   "agent": "matcher",
+   "subject": "devpost:32209",
+   "ms": null,
+   "data": {
+    "score": 20,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 0.0,
+    "bids": 65,
+    "age_h": null,
+    "lang": "en",
+    "final": 10,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is a zero-budget online hackathon requiring submissions within a competitive team/solo event context rather than a freelance client job.",
+    "risks": [
+     "No budget or client pay",
+     "High time investment with uncertain reward",
+     "Competitive hackathon format"
+    ],
+    "deliverable": "Hackathon project submission"
+   }
+  },
+  {
+   "t": 67.69,
+   "agent": "matcher",
+   "subject": "superteam:6140795e-615e-4398-a7dd-32cd19f54860",
+   "ms": null,
+   "data": {
+    "score": 10,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 1000,
+    "bids": 1122,
+    "age_h": null,
+    "lang": "en",
+    "final": 5,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job is a creator/marketing challenge requiring content creation rather than technical development.",
+    "risks": [
+     "Requires content creation/marketing skills rather than coding",
+     "Extremely high competition with over 1000 bids"
+    ],
+    "deliverable": "Marketing or promotional content"
+   }
+  },
+  {
+   "t": 69.72,
+   "agent": "matcher",
+   "subject": "freelancer:40891837",
+   "ms": null,
+   "data": {
+    "score": 5,
+    "skills_hit": [
+     "python",
+     "dashboard"
+    ],
+    "avoid_hit": [
+     "sales",
+     "marketing"
+    ],
+    "budget_usd": 443.79,
+    "bids": 89,
+    "age_h": 3.3,
+    "lang": "en",
+    "final": 2,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget is extremely low for a comprehensive custom B2B ERP and ordering portal, and the massive scope requires an enterprise team rather than a solo developer.",
+    "risks": [
+     "Unrealistic budget for a complex ERP system",
+     "Massive scope spanning accounting, GST, inventory, and B2B portals",
+     "Requires domain-specific optical lens pricing and RX order logic"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 83.23,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40891977",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "USD 450",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 191,
+      "fixes": [
+       "Remove the claim about shipping Windows software to nontechnical users since it is not supported by the facts or skills list.",
+       "Replace the irrelevant YOLO internship project with Python automation or testing experience if available, as object sorting does not match Playwright form testi",
+       "Remove the specific bid amount of 450 USD since pricing is not part of the requested factual alignment for this review."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 132,
+      "fixes": [
+       "The proposal claims experience with Windows installers and packaging software for nontechnical users, which is not supported by the facts or skills list.",
+       "The proposal lacks relevant project examples from the candidate's actual fact list, such as the YOLO sorting station or web apps, failing to answer the job's re"
+      ]
+     },
+     {
+      "round": 2,
+      "words": 165,
+      "fixes": [
+       "Remove mention of Playwright in the skills list or proposal since it is not present in the facts and skills",
+       "Remove the fabricated anecdote about diagnosing a sorting failure with frame rates",
+       "Remove Windows installer or desktop software packaging claims since they are not supported by the facts",
+       "Remove AI-sounding transition and phrasing"
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove mention of Playwright in the skills list or proposal since it is not present in the facts and skills",
+     "Remove the fabricated anecdote about diagnosing a sorting failure with frame rates",
+     "Remove Windows installer or desktop software packaging claims since they are not supported by the facts",
+     "Remove AI-sounding transition and phrasing"
+    ]
+   }
+  }
+ ]
+}
