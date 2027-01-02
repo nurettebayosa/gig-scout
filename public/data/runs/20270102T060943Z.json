@@ -1,0 +1,830 @@
+{
+ "summary": {
+  "run_at": "2027-01-02T06:09:43.425213+00:00",
+  "duration_s": 82.3,
+  "fetched": 156,
+  "new": 16,
+  "blocked": 1,
+  "misfit": 0,
+  "llm_calls": 33,
+  "llm_tokens": 27654,
+  "drafts": 2,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 83
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 5
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ "trace": [
+  {
+   "t": 4.05,
+   "agent": "scout",
+   "subject": "projects.co.id",
+   "ms": 4052,
+   "data": {
+    "ok": true,
+    "jobs": 50
+   }
+  },
+  {
+   "t": 5.94,
+   "agent": "scout",
+   "subject": "freelancer",
+   "ms": 5941,
+   "data": {
+    "ok": true,
+    "jobs": 83
+   }
+  },
+  {
+   "t": 5.94,
+   "agent": "scout",
+   "subject": "superteam",
+   "ms": 5941,
+   "data": {
+    "ok": true,
+    "jobs": 5
+   }
+  },
+  {
+   "t": 5.94,
+   "agent": "scout",
+   "subject": "devpost",
+   "ms": 5937,
+   "data": {
+    "ok": true,
+    "jobs": 18
+   }
+  },
+  {
+   "t": 5.94,
+   "agent": "orchestrator",
+   "subject": "dedupe",
+   "ms": null,
+   "data": {
+    "fetched": 156,
+    "new": 16
+   }
+  },
+  {
+   "t": 5.95,
+   "agent": "guard",
+   "subject": "projects.co.id:7d6e1d",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 5.96,
+   "agent": "guard",
+   "subject": "freelancer:40892889",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.96,
+   "agent": "guard",
+   "subject": "freelancer:40892796",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Freelancer proposing a legitimate project development approach",
+     "LLM: Offers clear milestones starting with user flow and screen designs",
+     "LLM: No suspicious links, file downloads, or requests for upfront fees",
+     "LLM: No attempt to move away from escrow or platform terms"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 6.96,
+   "agent": "guard",
+   "subject": "freelancer:40892919",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.96,
+   "agent": "guard",
+   "subject": "freelancer:40893025",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.96,
+   "agent": "guard",
+   "subject": "freelancer:40892984",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 6.96,
+   "agent": "guard",
+   "subject": "freelancer:40892937",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 11.19,
+   "agent": "guard",
+   "subject": "freelancer:40892865",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard software usability testing task for project managers",
+     "LLM: No requests to download untrusted executables or malicious files",
+     "LLM: No requests for upfront payments, fees, or off-platform communication to bypass escrow",
+     "LLM: Testing a web app via provided account invite within a normal scope"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 11.19,
+   "agent": "guard",
+   "subject": "freelancer:40892823",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 11.73,
+   "agent": "guard",
+   "subject": "freelancer:40892801",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: legitimate request to build a web application/interface",
+     "LLM: no suspicious file downloads or malware vectors mentioned",
+     "LLM: no requests for off-platform payment or fee scams"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 0.9
+   }
+  },
+  {
+   "t": 11.73,
+   "agent": "guard",
+   "subject": "freelancer:40892799",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 13.75,
+   "agent": "guard",
+   "subject": "freelancer:40893059",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate web development project description",
+     "LLM: Asks for portfolio, costs, and timeline which is normal for proposals",
+     "LLM: No suspicious download links, wallet connections, or off-platform payment requests"
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 13.75,
+   "agent": "guard",
+   "subject": "freelancer:40893051",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 14.98,
+   "agent": "guard",
+   "subject": "freelancer:40892890",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Standard legitimate software development job post for an e-commerce marketplace.",
+     "LLM: Requests normal proposal details like portfolio, timeline, and milestone-based payments.",
+     "LLM: Mentions NDA and standard professional project conditions without any scam indicators such as malware execution, upfront fees, or off-platform redirection."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "none",
+    "llm_confidence": 1.0
+   }
+  },
+  {
+   "t": 16.12,
+   "agent": "guard",
+   "subject": "freelancer:40892862",
+   "ms": null,
+   "data": {
+    "verdict": "block",
+    "scam_score": 0,
+    "reasons": [
+     "LLM: Project involves '91 Club', a notorious online color-trading and gambling platform associated with financial scams and illegal operations.",
+     "LLM: Building admin panels or integrating backends for unregulated gambling/color trading platforms violates platform safety policies and is high risk."
+    ],
+    "misfit": [],
+    "notes": [],
+    "by": "rules+llm",
+    "llm_family": "gambling scam / illegal platform",
+    "llm_confidence": 0.95
+   }
+  },
+  {
+   "t": 16.12,
+   "agent": "guard",
+   "subject": "superteam:33b93316-956c-436d-ad73-856aa8986a32",
+   "ms": null,
+   "data": {
+    "verdict": "allow",
+    "scam_score": 0,
+    "reasons": [],
+    "misfit": [],
+    "notes": [
+     "listing does not accept AI-agent submissions: a human must write and submit"
+    ],
+    "by": "rules"
+   }
+  },
+  {
+   "t": 18.89,
+   "agent": "matcher",
+   "subject": "freelancer:40893051",
+   "ms": null,
+   "data": {
+    "score": 80,
+    "skills_hit": [
+     "dashboard"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 6,
+    "age_h": 0.3,
+    "lang": "en",
+    "final": 40,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget of under $18 is extremely low and the job requires domain-specific Unity LevelPlay ad network payout expertise which is not in the freelancer's skillset.",
+    "risks": [
+     "Unrealistic budget for investigative accounting/ad network support",
+     "Requires platform-specific access to Unity LevelPlay / ironSource billing internals"
+    ],
+    "deliverable": "Investigation report on missing ad network payouts"
+   }
+  },
+  {
+   "t": 22.93,
+   "agent": "matcher",
+   "subject": "projects.co.id:7d6e1d",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 613.5,
+    "bids": 30,
+    "age_h": 1.8,
+    "lang": "id",
+    "final": 75,
+    "by": "features+llm",
+    "llm_fit": 85,
+    "why": "The job requires a web-based IT Inventory system with role-based access, Excel export/import, real-time data, and reporting, which matches the freelancer's Laravel, MySQL, and dashboard skills.",
+    "risks": [
+     "Integrating live CCTV feeds into a web app can be scope-heavy depending on the camera protocols.",
+     "High competition with 30 bids already submitted on a local platform."
+    ],
+    "deliverable": "A web-based IT Inventory application with admin and officer roles, real-time tracking, Excel export/import, reporting, and CCTV integration."
+   }
+  },
+  {
+   "t": 25.92,
+   "agent": "matcher",
+   "subject": "freelancer:40892865",
+   "ms": null,
+   "data": {
+    "score": 65,
+    "skills_hit": [
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 25.4,
+    "bids": 38,
+    "age_h": 4.3,
+    "lang": "en",
+    "final": 40,
+    "by": "features+llm",
+    "llm_fit": 15,
+    "why": "The job requires project management and PMO experience, which are outside the freelancer's technical development and data tools profile.",
+    "risks": [
+     "Unrelated core discipline (Project Management vs Full-stack development)",
+     "Extremely low budget"
+    ],
+    "deliverable": "Completed Excel checklist and feedback report with screenshots"
+   }
+  },
+  {
+   "t": 29.63,
+   "agent": "matcher",
+   "subject": "freelancer:40892984",
+   "ms": null,
+   "data": {
+    "score": 60,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 17.75,
+    "bids": 14,
+    "age_h": 1.2,
+    "lang": "en",
+    "final": 30,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget is extremely low (~$17.75) and the required native Android call recording app for Android 10-15 with vendor-specific audio routing is outside the freelancer's stated mobile skills (which only include Flutter).",
+    "risks": [
+     "Extremely low budget",
+     "Android call recording restrictions and API limitations across Android 10-15",
+     "Lack of deep native Android/Kotlin development experience in profile"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 32.6,
+   "agent": "matcher",
+   "subject": "freelancer:40892889",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "python",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 250.0,
+    "bids": 106,
+    "age_h": 3.5,
+    "lang": "en",
+    "final": 75,
+    "by": "features+llm",
+    "llm_fit": 95,
+    "why": "The job requires converting a large Excel grid into a precise 300 DPI TIFF, which aligns well with Python (openpyxl/Pillow) and Excel skills, and explicitly mentions a preference for a Python script solution.",
+    "risks": [
+     "Conditional formatting evaluation in python can sometimes differ slightly from Excel's native rendering engine",
+     "Handling exact font scaling and padding for small cells programmatically may require fine-tuning"
+    ],
+    "deliverable": "A lossless LZW-compressed 300 DPI TIFF file, a high-res vector PDF backup, and the Python script used to generate them."
+   }
+  },
+  {
+   "t": 35.88,
+   "agent": "matcher",
+   "subject": "freelancer:40892799",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "php",
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 106,
+    "age_h": 6.2,
+    "lang": "en",
+    "final": 48,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The job description is extremely vague and lacks specific technical requirements, while facing heavy competition with 106 bids.",
+    "risks": [
+     "Vague scope",
+     "High competition",
+     "Language barrier if client insists on French for communication"
+    ],
+    "deliverable": "A functional website based on unspecified requirements."
+   }
+  },
+  {
+   "t": 39.57,
+   "agent": "matcher",
+   "subject": "freelancer:40892890",
+   "ms": null,
+   "data": {
+    "score": 55,
+    "skills_hit": [
+     "dashboard",
+     "excel"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 1775.15,
+    "bids": 76,
+    "age_h": 3.5,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The project requires building a massive B2B/B2C multi-vendor automotive marketplace with mobile apps, complex TecDoc API integrations, and industry-specific databases which completely exceeds a single solo developer's scope and expertise.",
+    "risks": [
+     "Massive multi-vendor marketplace scope requiring web and mobile apps",
+     "Requires specialized automotive/TecDoc database integration which freelancer lacks",
+     "High competition with 76 existing bids and preference for agencies with white-label solutions"
+    ],
+    "deliverable": "Not applicable"
+   }
+  },
+  {
+   "t": 47.48,
+   "agent": "matcher",
+   "subject": "superteam:33b93316-956c-436d-ad73-856aa8986a32",
+   "ms": null,
+   "data": {
+    "score": 50,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": null,
+    "bids": 0,
+    "age_h": null,
+    "lang": "en",
+    "final": 25,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The profile belongs to a developer, but the job is an unspecified internship for startups rather than a direct freelance engineering task matching her specific data tool and bot skills.",
+    "risks": [
+     "Vague scope regarding what the startup internship entails",
+     "Fixed budget of $1000 for an internship program of unknown duration"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 50.12,
+   "agent": "matcher",
+   "subject": "freelancer:40893025",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "javascript"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 10000.0,
+    "bids": 58,
+    "age_h": 0.6,
+    "lang": "en",
+    "final": 38,
+    "by": "features+llm",
+    "llm_fit": 30,
+    "why": "The job requires specialized frontend CSS scrolling animations, whereas the freelancer's profile is heavily focused on full-stack Python/Laravel/React development, data tools, and bots.",
+    "risks": [
+     "Freelancer's core strength is backend and full-stack logic, not pure CSS animation design",
+     "High competition with 58 bids"
+    ],
+    "deliverable": "Clean CSS code for scroll-triggered image animations with minimal HTML adjustments and reuse guidance."
+   }
+  },
+  {
+   "t": 50.7,
+   "agent": "matcher",
+   "subject": "freelancer:40892937",
+   "ms": null,
+   "data": {
+    "score": 45,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 147.93,
+    "bids": 105,
+    "age_h": 2.1,
+    "lang": "en",
+    "final": 32,
+    "by": "features+llm",
+    "llm_fit": 20,
+    "why": "The budget is extremely low and the role emphasizes UI/UX design and CMS setup rather than the full-stack development and data tools expertise of the freelancer.",
+    "risks": [
+     "Very low budget (approx $150 max) for a comprehensive website",
+     "High competition with 105 bids already",
+     "Focus on design and CMS rather than backend or automation skills"
+    ],
+    "deliverable": "An industrial products website showcasing catalog items and technical specifications."
+   }
+  },
+  {
+   "t": 51.57,
+   "agent": "matcher",
+   "subject": "freelancer:40892801",
+   "ms": null,
+   "data": {
+    "score": 40,
+    "skills_hit": [
+     "php"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 8.0,
+    "bids": 27,
+    "age_h": 6.1,
+    "lang": "en",
+    "final": 20,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The budget of $8 is completely unrealistic for building a custom web application with real-time signals.",
+    "risks": [
+     "Extremely low budget",
+     "Vague requirements for the signal logic"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 52.59,
+   "agent": "matcher",
+   "subject": "freelancer:40892796",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [
+     "python"
+    ],
+    "avoid_hit": [],
+    "budget_usd": 750.0,
+    "bids": 133,
+    "age_h": 6.2,
+    "lang": "en",
+    "final": 15,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "The job posting is from a freelancer pitching their own services rather than a client offering a project.",
+    "risks": [
+     "Job description is a freelancer proposal, not a client project",
+     "No actual client requirements or technical stack provided"
+    ],
+    "deliverable": "None"
+   }
+  },
+  {
+   "t": 68.01,
+   "agent": "matcher",
+   "subject": "freelancer:40892823",
+   "ms": null,
+   "data": {
+    "score": 30,
+    "skills_hit": [],
+    "avoid_hit": [],
+    "budget_usd": 8.88,
+    "bids": 34,
+    "age_h": 5.3,
+    "lang": "en",
+    "final": 20,
+    "by": "features+llm",
+    "llm_fit": 10,
+    "why": "The budget of under $10 for a 60-day mentoring internship program is extremely unviable and the platform is likely paid-membership or exploitative.",
+    "risks": [
+     "Extremely low budget (approx. $8.88 total)",
+     "Long-term 60-day commitment for negligible pay",
+     "High competition with 34 existing bids"
+    ],
+    "deliverable": "Student mentorship, code reviews, and project guidance over a 60-day period"
+   }
+  },
+  {
+   "t": 68.78,
+   "agent": "matcher",
+   "subject": "freelancer:40893059",
+   "ms": null,
+   "data": {
+    "score": 15,
+    "skills_hit": [
+     "php",
+     "dashboard"
+    ],
+    "avoid_hit": [
+     "marketing"
+    ],
+    "budget_usd": 1500.0,
+    "bids": 132,
+    "age_h": 0.1,
+    "lang": "en",
+    "final": 28,
+    "by": "features+llm",
+    "llm_fit": 40,
+    "why": "The project requires complex local South African payment integrations and legal compliance (POPIA) which is outside the freelancer's specific regional expertise, though the core stack is a fit.",
+    "risks": [
+     "Integration with South African specific payment gateways",
+     "POPIA legal compliance requirements",
+     "High competition with 132 bids already"
+    ],
+    "deliverable": "A full-stack booking and directory platform with user profiles, admin dashboard, and payment integration."
+   }
+  },
+  {
+   "t": 69.66,
+   "agent": "matcher",
+   "subject": "freelancer:40892919",
+   "ms": null,
+   "data": {
+    "score": 9,
+    "skills_hit": [
+     "react",
+     "node"
+    ],
+    "avoid_hit": [
+     "sales",
+     "marketing",
+     "lead generation"
+    ],
+    "budget_usd": 2958.58,
+    "bids": 6,
+    "age_h": 2.3,
+    "lang": "en",
+    "final": 4,
+    "by": "features+llm",
+    "llm_fit": 0,
+    "why": "This is a sales and lead generation job, whereas the freelancer's profile is strictly technical full-stack development and data engineering.",
+    "risks": [
+     "Role is entirely sales/outreach focused rather than technical development",
+     "Commission-only compensation structure",
+     "Outside the freelancer's core skills and experience"
+    ],
+    "deliverable": "Not applicable"
+   }
+  },
+  {
+   "t": 75.72,
+   "agent": "writer+reviewer",
+   "subject": "projects.co.id:7d6e1d",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "IDR 3.500.000",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 128,
+      "fixes": [
+       "Remove the reference to a CCTV menu as it is not supported by the candidate's facts or skills list.",
+       "Remove the claim about automated data pulling (menarik data otomatis) as there is no evidence of this specific capability in the facts."
+      ]
+     },
+     {
+      "round": 1,
+      "words": 123,
+      "fixes": [
+       "Remove mention of CCTV and real-time data since the candidate lacks computer vision/live streaming integration experience beyond a past YOLO project, and ensure"
+      ]
+     },
+     {
+      "round": 2,
+      "words": 117,
+      "fixes": [
+       "Remove the CCTV feature mention since it is not supported by the skills list or facts",
+       "Add an Indonesian context or greeting matching the job post language"
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove the CCTV feature mention since it is not supported by the skills list or facts",
+     "Add an Indonesian context or greeting matching the job post language"
+    ]
+   }
+  },
+  {
+   "t": 81.73,
+   "agent": "writer+reviewer",
+   "subject": "freelancer:40892889",
+   "ms": null,
+   "data": {
+    "status": "needs_human",
+    "price_suggestion": "50.0 USD",
+    "rounds": [
+     {
+      "round": 0,
+      "words": 146,
+      "fixes": [
+       "Remove claims about data processing tools and script rendering since there is no evidence of handling complex Excel conditional formatting or high-res graphic g",
+       "Remove the 3-day delivery timeline as it is an over-promise without relevant experience in prepress/TIFF generation.",
+       "Rewrite the proposal to match the candidate's actual skills (Python, data processing, automation) and acknowledge the lack of direct prepress experience while m"
+      ]
+     },
+     {
+      "round": 1,
+      "words": 139,
+      "fixes": [
+       "Remove claims about Python and data processing since this job requires specific prepress and Excel-to-raster rendering expertise which is not strongly supported",
+       "Add a concrete plan for handling Excel conditional formatting evaluation, which is notoriously difficult to parse programmatically.",
+       "Remove AI-sounding phrasing and structure the proposal to directly address the 300 DPI TIFF and Excel rendering constraints."
+      ]
+     },
+     {
+      "round": 2,
+      "words": 139,
+      "fixes": [
+       "Remove claims or implication of having prepress, design, or specialized Excel-to-image rendering skills which are absent from the skills list.",
+       "Add a concrete plan using Python or data processing skills to handle the conversion programmatically since graphic design/prepress is not listed."
+      ]
+     }
+    ],
+    "open_fixes": [
+     "Remove claims or implication of having prepress, design, or specialized Excel-to-image rendering skills which are absent from the skills list.",
+     "Add a concrete plan using Python or data processing skills to handle the conversion programmatically since graphic design/prepress is not listed."
+    ]
+   }
+  }
+ ]
+}

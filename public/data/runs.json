@@ -1,5 +1,36 @@
 [
  {
+  "id": "20270102T060943Z",
+  "run_at": "2027-01-02T06:09:43.425213+00:00",
+  "duration_s": 82.3,
+  "fetched": 156,
+  "new": 16,
+  "blocked": 1,
+  "misfit": 0,
+  "llm_calls": 33,
+  "llm_tokens": 27654,
+  "drafts": 2,
+  "rechecked": 0,
+  "sources": {
+   "projects.co.id": {
+    "ok": true,
+    "jobs": 50
+   },
+   "freelancer": {
+    "ok": true,
+    "jobs": 83
+   },
+   "superteam": {
+    "ok": true,
+    "jobs": 5
+   },
+   "devpost": {
+    "ok": true,
+    "jobs": 18
+   }
+  }
+ },
+ {
   "id": "20270101T234901Z",
   "run_at": "2027-01-01T23:49:01.852089+00:00",
   "duration_s": 138.3,
@@ -1817,37 +1848,6 @@
    "freelancer": {
     "ok": true,
     "jobs": 115
-   },
-   "superteam": {
-    "ok": true,
-    "jobs": 8
-   },
-   "devpost": {
-    "ok": true,
-    "jobs": 18
-   }
-  }
- },
- {
-  "id": "20261211T234034Z",
-  "run_at": "2026-12-11T23:40:34.354591+00:00",
-  "duration_s": 110.5,
-  "fetched": 185,
-  "new": 34,
-  "blocked": 0,
-  "misfit": 1,
-  "llm_calls": 44,
-  "llm_tokens": 34398,
-  "drafts": 2,
-  "rechecked": 0,
-  "sources": {
-   "projects.co.id": {
-    "ok": true,
-    "jobs": 50
-   },
-   "freelancer": {
-    "ok": true,
-    "jobs": 109
    },
    "superteam": {
     "ok": true,
